@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Ambulance Service in Delhi | 24/7 ICU, ALS & Emergency Ambulance';
-$page_desc = 'Book an ambulance in Delhi 24/7: emergency, ICU, ALS, BLS, cardiac and ventilator ambulances, hospital transfers and patient transport. Call +91 7317564794.';
+$page_desc = 'Book an ambulance in Delhi 24/7: emergency, ICU, ALS, BLS, cardiac and ventilator ambulances, hospital transfers and patient transport. Call +91 99110 02994.';
 $page_tagline = 'Ambulance Service · Delhi';
 $page_canonical = '/ambulance-service/delhi/';
 include __DIR__ . '/../../header.php';
@@ -100,7 +100,7 @@ include __DIR__ . '/../../header.php';
               </label>
               <label style="display:grid;gap:7px">
                 <span style="font-size:13px;font-weight:700;color:var(--ink)">Mobile Number</span>
-                <input name="mobile" type="tel" required placeholder="+91 7317564794" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-size:16px" style-focus="outline:none;border-color:var(--purple-400);box-shadow:0 0 0 4px rgba(139,92,246,.14)">
+                <input name="mobile" type="tel" required placeholder="+91 99110 02994" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-size:16px" style-focus="outline:none;border-color:var(--purple-400);box-shadow:0 0 0 4px rgba(139,92,246,.14)">
               </label>
               <label style="display:grid;gap:7px">
                 <span style="font-size:13px;font-weight:700;color:var(--ink)">Pickup Location</span>

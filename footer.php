@@ -103,10 +103,16 @@ $AREAS = $GLOBALS['AREAS'] ?? (isset($areas_state) ? loc_areas_for_state($areas_
 </footer>
 
 <?php if (!$static_page): ?><sc-if value="{{ showFloatingCta }}" hint-placeholder-val="{{ true }}"><?php endif; ?>
-  <a data-hide-mobile href="tel:<?= PHONE_TEL ?>" style="position:fixed;right:24px;bottom:24px;z-index:70;display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;background:linear-gradient(180deg,#EF4444 0%,#DC2626 100%);color:#fff;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 20px 46px -16px rgba(220,38,38,.95)" style-hover="transform:translateY(-2px)">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5V8.5a1 1 0 0 1 1-1h9v9"></path><path d="M13 10.5h3.6l3.4 3.6v2.4h-2.6"></path><circle cx="7.5" cy="17.5" r="2"></circle><circle cx="16.5" cy="17.5" r="2"></circle><path d="M6 11h4M8 9v4"></path></svg>
-    Call Ambulance
-  </a>
+  <div data-hide-mobile style="position:fixed;right:24px;bottom:24px;z-index:70;display:flex;align-items:center;gap:12px">
+    <a href="<?= wa_href() ?>" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:999px;background:#25D366;color:#fff;font-weight:800;font-size:15px;text-decoration:none;box-shadow:0 18px 40px -14px rgba(37,211,102,.85)" style-hover="transform:translateY(-2px);background:#20bd5a" aria-label="WhatsApp Us">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"/></svg>
+      WhatsApp
+    </a>
+    <a href="tel:<?= PHONE_TEL ?>" style="display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;background:linear-gradient(180deg,#EF4444 0%,#DC2626 100%);color:#fff;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 20px 46px -16px rgba(220,38,38,.95)" style-hover="transform:translateY(-2px)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5V8.5a1 1 0 0 1 1-1h9v9"></path><path d="M13 10.5h3.6l3.4 3.6v2.4h-2.6"></path><circle cx="7.5" cy="17.5" r="2"></circle><circle cx="16.5" cy="17.5" r="2"></circle><path d="M6 11h4M8 9v4"></path></svg>
+      Call Ambulance
+    </a>
+  </div>
 <?php if (!$static_page): ?></sc-if><?php endif; ?>
 
 <div data-show-mobile style="position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:8px">
@@ -126,7 +132,7 @@ $AREAS = $GLOBALS['AREAS'] ?? (isset($areas_state) ? loc_areas_for_state($areas_
 
 <?php if (!$static_page): ?>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;brandName&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;NCR Ambulance&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;phone&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;+91 7317564794&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;+91 7317564794&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;showFloatingCta&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Conversion&quot;},&quot;showTestimonials&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Conversion&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;brandName&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;NCR Ambulance&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;phone&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;+91 99110 02994&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;+91 99110 02994&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;showFloatingCta&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Conversion&quot;},&quot;showTestimonials&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Conversion&quot;}}">
 class Component extends DCLogic {
   state = { menuOpen: false, sent: false };
 
@@ -161,8 +167,8 @@ class Component extends DCLogic {
 
   renderVals() {
     const brand = this.props.brandName ?? 'NCR Ambulance';
-    const phone = this.props.phone ?? '+91 7317564794';
-    const wa = this.props.whatsappNumber ?? '+91 7317564794';
+    const phone = this.props.phone ?? '+91 99110 02994';
+    const wa = this.props.whatsappNumber ?? '+91 99110 02994';
     const digits = (s) => String(s).replace(/[^0-9+]/g, '');
     const waDigits = String(wa).replace(/[^0-9]/g, '');
     return {

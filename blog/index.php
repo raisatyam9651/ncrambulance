@@ -71,7 +71,10 @@ include __DIR__ . '/../header.php';
       <div class="bp-alert" role="note">
         <span class="bp-alert__icon"><?= blog_icon('alert', 22) ?></span>
         <p><strong>Emergency happening now?</strong> Don't read first. Call <a href="tel:112">112</a> or our 24/7 helpline <a href="<?= BLOG_TEL ?>"><?= blog_e(BLOG_PHONE) ?></a>, then open the guide you need. The dispatcher can talk you through it.</p>
-        <a class="bp-btn bp-btn--red bp-alert__btn" href="<?= BLOG_TEL ?>"><?= blog_icon('phone', 18) ?> Call Ambulance</a>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="bp-btn bp-btn--red bp-alert__btn" href="<?= BLOG_TEL ?>"><?= blog_icon('phone', 18) ?> Call Ambulance</a>
+          <a class="bp-btn bp-btn--ghost bp-alert__btn" href="<?= BLOG_WA ?>" target="_blank" rel="noopener"><?= blog_icon('wa', 18) ?> WhatsApp</a>
+        </div>
       </div>
     </div>
   </section>

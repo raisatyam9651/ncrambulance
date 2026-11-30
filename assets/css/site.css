@@ -7,9 +7,9 @@ section[id], div[id] { scroll-margin-top: 96px; }
 img, svg { display: block; }
 input, select, textarea, button { font-family: var(--font-sans); }
 [data-show-mobile] { display: none; }
-#header-call-btn { display: inline-flex; }
+#header-call-btn, #header-wa-btn { display: inline-flex; }
 @media (max-width: 1080px) { [data-nav-desktop] { display: none !important; } [data-nav-toggle] { display: inline-flex !important; } }
-@media (max-width: 860px) { [data-show-mobile] { display: flex; } #header-call-btn, #header-phone-text { display: none !important; } [data-hide-mobile] { display: none !important; } }
+@media (max-width: 860px) { [data-show-mobile] { display: flex; } #header-call-btn, #header-wa-btn, #header-phone-text { display: none !important; } [data-hide-mobile] { display: none !important; } }
 [data-faq] summary::-webkit-details-marker { display: none; }
 [data-faq] summary::marker { content: ''; }
 [data-faq][open] summary [data-chev] { transform: rotate(180deg); }

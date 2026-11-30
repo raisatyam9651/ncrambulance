@@ -69,7 +69,7 @@ if (!isset($page_schema)) {
 <script src="/_ds/ethical-healthcare-community-design-syst-6ce9bd81-787b-44c9-bdfb-94df1770d8a1/_ds_bundle.js"></script>
 <script src="/image-slot.js"></script>
 <style>
-#header-call-btn { display: inline-flex; } @media (max-width: 860px) { #header-call-btn, #header-phone-text { display: none !important; } }
+#header-call-btn, #header-wa-btn { display: inline-flex; } @media (max-width: 860px) { #header-call-btn, #header-wa-btn, #header-phone-text { display: none !important; } }
 html { scroll-behavior: smooth; overflow-x: hidden; }
 body { margin: 0; background: var(--canvas); overflow-x: hidden; }
 section[id], div[id] { scroll-margin-top: 96px; }
@@ -118,6 +118,10 @@ input, select, textarea, button { font-family: var(--font-sans); }
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
         Call Emergency
       </a>
+      <a id="header-wa-btn" href="<?= wa_href() ?>" target="_blank" rel="noopener" style="align-items:center;gap:8px;padding:12px 16px;border-radius:16px;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#047857;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap" title="WhatsApp Us">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"/></svg>
+        <span>WhatsApp</span>
+      </a>
       <button data-nav-toggle type="button" onclick="var m = document.getElementById('mobile-menu'); m.style.display = m.style.display === 'none' ? 'block' : 'none';" aria-label="Open menu" style="display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;flex:none">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
       </button>
@@ -130,7 +134,11 @@ input, select, textarea, button { font-family: var(--font-sans); }
       <a href="/#about" onclick="document.getElementById('mobile-menu').style.display='none'" style="padding:12px 4px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-soft)">About Us</a>
       <a href="/ambulance-service/" style="padding:12px 4px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-soft)">Locations</a>
       <a href="/blog/" style="padding:12px 4px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-soft)">Blog</a>
-      <a href="/contact" style="padding:12px 4px;font-weight:600;color:var(--ink);text-decoration:none">Contact</a>
+      <a href="/contact" style="padding:12px 4px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-soft)">Contact</a>
+      <a href="<?= wa_href() ?>" target="_blank" rel="noopener" style="padding:12px 4px;font-weight:700;color:#047857;text-decoration:none;display:flex;align-items:center;gap:8px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"/></svg>
+        WhatsApp Us (24/7)
+      </a>
     </div>
   </div>
 </header>

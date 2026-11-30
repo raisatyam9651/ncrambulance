@@ -97,7 +97,7 @@ include __DIR__ . '/header.php';
               </label>
               <label style="display:grid;gap:7px">
                 <span style="font-size:13px;font-weight:700;color:var(--ink)">Mobile Number</span>
-                <input name="mobile" type="tel" required placeholder="+91 7317564794" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-size:16px" style-focus="outline:none;border-color:var(--purple-400);box-shadow:0 0 0 4px rgba(139,92,246,.14)">
+                <input name="mobile" type="tel" required placeholder="+91 99110 02994" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-size:16px" style-focus="outline:none;border-color:var(--purple-400);box-shadow:0 0 0 4px rgba(139,92,246,.14)">
               </label>
               <label style="display:grid;gap:7px">
                 <span style="font-size:13px;font-weight:700;color:var(--ink)">Pickup Location</span>

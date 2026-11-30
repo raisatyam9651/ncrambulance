@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/config.php';
-$page_title = 'Contact Us | 24/7 Ambulance Helpline +91 7317564794' . ' | ' . BRAND;
+$page_title = 'Contact Us | 24/7 Ambulance Helpline ' . PHONE_DISPLAY . ' | ' . BRAND;
 $page_desc = 'Contact our 24/7 ambulance booking helpline by phone or WhatsApp for emergency, ICU, ventilator and patient transfer ambulances.';
 $page_canonical = '/contact';
 include __DIR__ . '/header.php';
@@ -23,7 +23,7 @@ include __DIR__ . '/header.php';
           </div>
           <div>
             <p style="margin:0;font-size:13px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.05em;">24/7 Helpline</p>
-            <a href="tel:+917317564794" style="font-size:18px;font-weight:800;color:var(--ink);text-decoration:none;">+91 7317564794</a>
+            <a href="tel:<?= PHONE_TEL ?>" style="font-size:18px;font-weight:800;color:var(--ink);text-decoration:none;"><?= e(PHONE_DISPLAY) ?></a>
           </div>
         </div>
 
@@ -33,7 +33,7 @@ include __DIR__ . '/header.php';
           </div>
           <div>
             <p style="margin:0;font-size:13px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.05em;">WhatsApp</p>
-            <a href="https://wa.me/917317564794" target="_blank" style="font-size:18px;font-weight:800;color:var(--ink);text-decoration:none;">Message Us</a>
+            <a href="<?= wa_href() ?>" target="_blank" rel="noopener" style="font-size:18px;font-weight:800;color:var(--ink);text-decoration:none;">Message Us (<?= e(PHONE_DISPLAY) ?>)</a>
           </div>
         </div>
 

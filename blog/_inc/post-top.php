@@ -99,7 +99,10 @@ include dirname(blog_dir()) . '/header.php';
       <div class="bp-alert" role="note">
         <span class="bp-alert__icon"><?= blog_icon('alert', 22) ?></span>
         <p><strong>Is this happening right now?</strong> Call for help first: dial <a href="tel:112">112</a> or our 24/7 ambulance helpline <a href="<?= BLOG_TEL ?>"><?= blog_e(BLOG_PHONE) ?></a>. Put the phone on speaker and follow the steps below while you wait.</p>
-        <a class="bp-btn bp-btn--red bp-alert__btn" href="<?= BLOG_TEL ?>"><?= blog_icon('phone', 18) ?> Call Ambulance</a>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="bp-btn bp-btn--red bp-alert__btn" href="<?= BLOG_TEL ?>"><?= blog_icon('phone', 18) ?> Call Ambulance</a>
+          <a class="bp-btn bp-btn--ghost bp-alert__btn" href="<?= BLOG_WA ?>" target="_blank" rel="noopener"><?= blog_icon('wa', 18) ?> WhatsApp</a>
+        </div>
       </div>
     </div>
   </section>
