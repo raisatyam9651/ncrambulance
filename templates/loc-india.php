@@ -8,13 +8,28 @@ $page_title   = 'Ambulance Service in India - 9911002994 | 24/7 ICU';
 $page_desc    = '24/7 Ambulance Service across Delhi NCR, ' . implode(', ', array_map(fn($s) => $s['name'], $live)) . '. Call or WhatsApp +91 99110 02994 for emergency, ICU, cardiac & air ambulance.';
 $page_tagline = '24/7 Ambulance · Locations';
 
-$crumbs = p_crumbs([['Home', '/'], ['Locations', $url]], $schemaCrumbs);
-$page_schema = [$schemaCrumbs];
-
 $ncr = [
     ['/ambulance-service/delhi/', 'Delhi'], ['/ambulance-service/delhi/dwarka/', 'Dwarka, Delhi'], ['/ambulance-service/noida/', 'Noida'],
     ['/ambulance-service/greater-noida/', 'Greater Noida'], ['/ambulance-service/ghaziabad/', 'Ghaziabad'],
     ['/ambulance-service/gurgaon/', 'Gurgaon'], ['/ambulance-service/faridabad/', 'Faridabad'],
+];
+
+$listItems = [];
+$pos = 1;
+foreach ($live as $s) {
+    $listItems[] = ['@type' => 'ListItem', 'position' => $pos++, 'name' => 'Ambulance Service in ' . $s['name'], 'url' => abs_url(url_state($s))];
+}
+foreach ($ncr as [$h, $t]) {
+    $listItems[] = ['@type' => 'ListItem', 'position' => $pos++, 'name' => 'Ambulance Service in ' . $t, 'url' => abs_url($h)];
+}
+
+$crumbs = p_crumbs([['Home', '/'], ['Locations', $url]], $schemaCrumbs);
+$page_schema = [
+    schema_webpage($url, $page_title, $page_desc, 'CollectionPage', '/assets/img/emergency-ambulance.webp', [
+        'mainEntity' => ['@type' => 'ItemList', 'itemListElement' => $listItems],
+    ]),
+    $schemaCrumbs,
+    p_service_schema('Ambulance Service', 'India', $url, array_map(fn($s) => $s['name'], array_values($live)), $page_desc),
 ];
 
 include __DIR__ . '/../header.php';

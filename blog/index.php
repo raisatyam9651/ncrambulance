@@ -18,9 +18,13 @@ $page_schema    = [
     [
       '@context' => 'https://schema.org',
       '@type' => 'CollectionPage',
-      'name' => 'First Aid Guides: What to Do Until the Ambulance Arrives',
+      '@id' => $site . '/blog/#webpage',
+      'name' => $page_title,
+      'description' => $page_desc,
       'url' => $site . '/blog/',
       'inLanguage' => 'en-IN',
+      'isPartOf' => ['@id' => $site . '/#website'],
+      'about' => ['@id' => $site . '/#organization'],
       'mainEntity' => [
         '@type' => 'ItemList',
         'itemListElement' => array_values(array_map(function ($p, $i) use ($site) {

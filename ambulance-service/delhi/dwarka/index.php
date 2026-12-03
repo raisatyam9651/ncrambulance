@@ -1,9 +1,16 @@
 <?php
 require_once __DIR__ . '/../../../config.php';
+require_once __DIR__ . '/../../../inc/partials.php';
 $page_title = 'Ambulance Service in Dwarka, Delhi - 9911002994 | 24/7 ICU';
 $page_desc = '24/7 Ambulance Service in Dwarka, Delhi. Call or WhatsApp +91 99110 02994 for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.';
 $page_tagline = 'Ambulance Service · Dwarka';
 $page_canonical = '/ambulance-service/delhi/dwarka/';
+p_crumbs([['Home', '/'], ['Locations', '/ambulance-service/'], ['Delhi', '/ambulance-service/delhi/'], ['Dwarka', $page_canonical]], $_crumbs);
+$page_schema = array_values(array_filter([
+    $_crumbs,
+    p_service_schema('Ambulance Service', 'Dwarka, Delhi', $page_canonical, ['Dwarka Sector 1-23', 'Dwarka Mor', 'Palam', 'Janakpuri', 'Najafgarh', 'IGI Airport'], $page_desc),
+    schema_faq_items(schema_extract_faqs_from_file(__FILE__)),
+]));
 include __DIR__ . '/../../../header.php';
 ?>
 <main style="background:var(--canvas);overflow-x:hidden">

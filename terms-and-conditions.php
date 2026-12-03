@@ -1,8 +1,11 @@
 <?php
 require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/inc/partials.php';
 $page_title = 'Terms & Conditions - 9911002994 | ' . BRAND;
 $page_desc = 'Terms and conditions for using ' . BRAND . ' 24/7 ambulance booking and dispatch helpline (+91 99110 02994) across Delhi NCR, UP & Haryana.';
 $page_canonical = '/terms-and-conditions.php';
+p_crumbs([['Home', '/'], ['Terms & Conditions', '/terms-and-conditions.php']], $_crumbs);
+$page_schema = [schema_webpage('/terms-and-conditions.php', $page_title, $page_desc), $_crumbs];
 include __DIR__ . '/header.php';
 ?>
 <main style='background:var(--canvas);padding:clamp(120px,10vw,160px) clamp(20px,5vw,64px);max-width:800px;margin:0 auto'>

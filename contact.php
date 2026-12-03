@@ -1,8 +1,14 @@
 <?php
 require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/inc/partials.php';
 $page_title = 'Contact ' . BRAND . ' - 9911002994 | 24/7 Helpline';
 $page_desc = 'Call or WhatsApp +91 99110 02994 for 24/7 ambulance booking across Delhi NCR, UP & Haryana — emergency, ICU, ventilator, cardiac & patient transfer ambulances.';
 $page_canonical = '/contact';
+p_crumbs([['Home', '/'], ['Contact', '/contact']], $_crumbs);
+$page_schema = [
+    schema_webpage('/contact', $page_title, $page_desc, 'ContactPage', '/assets/img/emergency-ambulance.webp', ['mainEntity' => ['@id' => SITE_URL . '/#organization']]),
+    $_crumbs,
+];
 include __DIR__ . '/header.php';
 ?>
 <main style="padding:clamp(60px,8vw,100px) clamp(20px,5vw,64px);max-width:1200px;margin:0 auto;min-height:60vh">

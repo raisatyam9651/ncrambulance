@@ -1,8 +1,11 @@
 <?php
 require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/inc/partials.php';
 $page_title = 'Disclaimer - 9911002994 | ' . BRAND;
 $page_desc = 'Disclaimer for ' . BRAND . ' (+91 99110 02994) — a 24/7 ambulance booking and dispatch helpline connecting patients with independent ambulance operators.';
 $page_canonical = '/disclaimer.php';
+p_crumbs([['Home', '/'], ['Disclaimer', '/disclaimer.php']], $_crumbs);
+$page_schema = [schema_webpage('/disclaimer.php', $page_title, $page_desc), $_crumbs];
 include __DIR__ . '/header.php';
 ?>
 <main style='background:var(--canvas);padding:clamp(120px,10vw,160px) clamp(20px,5vw,64px);max-width:800px;margin:0 auto'>

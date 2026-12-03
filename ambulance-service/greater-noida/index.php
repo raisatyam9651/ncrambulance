@@ -1,10 +1,17 @@
 <?php
 require_once __DIR__ . '/../../config.php';
+require_once __DIR__ . '/../../inc/partials.php';
 $page_title = 'Ambulance Service in Greater Noida - 9911002994 | 24/7 ICU';
 $page_desc = '24/7 Ambulance Service in Greater Noida. Call or WhatsApp +91 99110 02994 for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.';
 $page_tagline = 'Ambulance Service · Greater Noida';
 $page_canonical = '/ambulance-service/greater-noida/';
 $areas_state = 'uttar-pradesh';
+p_crumbs([['Home', '/'], ['Locations', '/ambulance-service/'], ['Uttar Pradesh', '/ambulance-service/uttar-pradesh/'], ['Greater Noida', $page_canonical]], $_crumbs);
+$page_schema = array_values(array_filter([
+    $_crumbs,
+    p_service_schema('Ambulance Service', 'Greater Noida, Uttar Pradesh', $page_canonical, ['Pari Chowk', 'Knowledge Park', 'Alpha', 'Beta', 'Gamma', 'Greater Noida West (Noida Extension)'], $page_desc),
+    schema_faq_items(schema_extract_faqs_from_file(__FILE__)),
+]));
 include __DIR__ . '/../../header.php';
 ?>
 <main style="background:var(--canvas);overflow-x:hidden">
@@ -727,10 +734,6 @@ include __DIR__ . '/../../header.php';
         <details data-faq style="background:var(--canvas);border-radius:20px;padding:4px 20px">
           <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;cursor:pointer;font-size:16px;font-weight:700;color:var(--ink);list-style:none">Do you provide ventilator ambulance service?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transition:transform 180ms var(--ease)"><path d="m6 9 6 6 6-6"></path></svg></summary>
           <p style="margin:0 0 18px;font-size:15px;line-height:1.65;color:var(--ink-soft)">Yes. Ventilator-equipped ambulances are available on request. Please mention the patient's condition on the call so the right vehicle and staff are assigned.</p>
-        </details>
-        <details data-faq style="background:var(--canvas);border-radius:20px;padding:4px 20px">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;cursor:pointer;font-size:16px;font-weight:700;color:var(--ink);list-style:none">Can I book an ALS ambulance in Greater Noida?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transition:transform 180ms var(--ease)"><path d="m6 9 6 6 6-6"></path></svg></summary>
-          <p style="margin:0 0 18px;font-size:15px;line-height:1.65;color:var(--ink-soft)">Yes, Advanced Life Support (ALS) ambulances are available round-the-clock for critical patients in Greater Noida.</p>
         </details>
         <details data-faq style="background:var(--canvas);border-radius:20px;padding:4px 20px">
           <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;cursor:pointer;font-size:16px;font-weight:700;color:var(--ink);list-style:none">Can I book an ALS ambulance in Greater Noida?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;transition:transform 180ms var(--ease)"><path d="m6 9 6 6 6-6"></path></svg></summary>

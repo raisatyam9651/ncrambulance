@@ -39,9 +39,9 @@ $schema = [
     'articleSection' => $cat['name'],
     'wordCount' => $words,
     'author' => ['@type' => 'Organization', 'name' => BLOG_AUTHOR, 'url' => $site . '/'],
-    'publisher' => ['@type' => 'Organization', 'name' => 'NCR Ambulance', 'url' => $site . '/'],
-    'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $canonical],
-    'about' => ['@type' => 'Thing', 'name' => $post['topic'] ?? $post['title']],
+    'publisher' => ['@id' => $site . '/#organization'],
+    'mainEntityOfPage' => ['@id' => $canonical . '#webpage'],
+    'about' => ['@type' => 'MedicalCondition', 'name' => $post['topic'] ?? $post['title']],
   ],
   [
     '@context' => 'https://schema.org',

@@ -56,10 +56,14 @@ $faqs = [
 ];
 $faqHtml = p_faq($faqs, $schemaFaq);
 
-$areaList = $localAreas ?: [$city, $st];
+$areaList = array_merge(
+    $localAreas ?: [$city, $st],
+    array_map(fn($h) => $h['name'] . ', Delhi NCR', $meta['delhi_hospitals'])
+);
+$offerList = array_map(fn($t) => $t[0], $types);
 $page_schema = [
     $schemaCrumbs,
-    p_service_schema("$city to Delhi Ambulance", "$fullCity, $st", $url, $areaList, $page_desc),
+    p_service_schema("$city to Delhi Ambulance", "$fullCity, $st to Delhi NCR", $url, $areaList, $page_desc, $offerList),
     $schemaFaq,
 ];
 $AREAS = aiims_areas_context($stateSlug, $R['route_slug']);

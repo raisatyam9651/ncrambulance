@@ -8,6 +8,7 @@
  *   $static_page = true  -> server-rendered page without the design-component runtime (fast, used by location pages).
  */
 require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/inc/schema.php';
 
 $static_page    = !empty($static_page);
 $page_title     = $page_title ?? 'Ambulance Service in Delhi NCR - 9911002994 | 24/7 ICU';
@@ -17,18 +18,21 @@ $page_tagline   = $page_tagline ?? 'Ambulance Service · Delhi NCR';
 $page_og_image  = $page_og_image ?? '/assets/img/emergency-ambulance.webp';
 $page_robots    = $page_robots ?? 'index, follow, max-image-preview:large';
 if (!isset($page_schema)) {
-    $page_schema = [[
-        '@context' => 'https://schema.org',
-        '@type' => 'MedicalBusiness',
-        'name' => BRAND,
-        'url' => SITE_URL . '/',
-        'description' => '24/7 ambulance booking and dispatch helpline — emergency, ICU, ALS, BLS, cardiac, ventilator and air ambulances.',
-        'telephone' => PHONE_DISPLAY,
-        'image' => SITE_URL . '/assets/img/emergency-ambulance.webp',
-        'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Ground Floor, SupremeWork Co-working Space, Plot No. 84, Institutional Area, Sector 32', 'addressLocality' => 'Gurugram', 'addressRegion' => 'Haryana', 'postalCode' => '122001', 'addressCountry' => 'IN'],
-        'areaServed' => ['Delhi', 'Gurugram', 'Noida', 'Ghaziabad', 'Faridabad', 'Greater Noida', 'Haryana', 'Uttar Pradesh'],
-        'openingHoursSpecification' => ['@type' => 'OpeningHoursSpecification', 'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens' => '00:00', 'closes' => '23:59'],
-    ]];
+    $page_schema = [];
+}
+if (strpos((string)$page_robots, 'noindex') === false) {
+    $hasOrg = false; $hasSite = false; $hasPage = false;
+    foreach ($page_schema as $_sc) {
+        $_types = (array)($_sc['@type'] ?? []);
+        if (array_intersect($_types, ['MedicalBusiness', 'EmergencyService', 'Organization'])) $hasOrg = true;
+        if (in_array('WebSite', $_types, true)) $hasSite = true;
+        if (array_intersect($_types, ['WebPage', 'CollectionPage', 'ContactPage', 'MedicalWebPage'])) $hasPage = true;
+    }
+    $baseSchemas = [];
+    if (!$hasOrg)  $baseSchemas[] = schema_organization();
+    if (!$hasSite) $baseSchemas[] = schema_website();
+    if (!$hasPage) $baseSchemas[] = schema_webpage($page_canonical, $page_title, $page_desc, 'WebPage', $page_og_image);
+    $page_schema = array_merge($baseSchemas, $page_schema);
 }
 ?><!DOCTYPE html>
 <html lang="en-IN">

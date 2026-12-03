@@ -3,6 +3,7 @@
  * Reusable HTML blocks for the server-rendered location pages.
  */
 require_once __DIR__ . '/locations.php';
+require_once __DIR__ . '/schema.php';
 
 const ICON_PHONE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>';
 const ICON_WA    = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>';
@@ -22,7 +23,8 @@ function p_crumbs(array $items, &$schema_out) {
         $html .= '<li>' . ($last ? '<span aria-current="page">' . e($text) . '</span>' : '<a href="' . e($href) . '">' . e($text) . '</a>') . '</li>';
         $list[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $text, 'item' => abs_url($href)];
     }
-    $schema_out = ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => $list];
+    $lastHref = $items[count($items) - 1][1] ?? '/';
+    $schema_out = ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', '@id' => abs_url($lastHref) . '#breadcrumb', 'itemListElement' => $list];
     return $html . '</ol></nav>';
 }
 
@@ -101,12 +103,10 @@ function p_steps($place) {
 /** FAQ HTML + FAQPage schema via $schema_out. */
 function p_faq(array $faqs, &$schema_out) {
     $h = '<div class="lp-faq">';
-    $main = [];
     foreach ($faqs as [$q, $a]) {
         $h .= '<details><summary>' . e($q) . ICON_CHEV . '</summary><p>' . e($a) . '</p></details>';
-        $main[] = ['@type' => 'Question', 'name' => $q, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $a]];
     }
-    $schema_out = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $main];
+    $schema_out = schema_faq_items($faqs);
     return $h . '</div>';
 }
 
@@ -132,24 +132,39 @@ function p_disclaimer() {
     return '<p class="lp-note">We are a 24/7 ambulance booking and dispatch helpline. Ambulances are operated by independent partner providers; vehicle type, crew and fare are confirmed on the call before dispatch. For the free government ambulance, dial 108. In a life-threatening emergency, also contact the nearest hospital.</p>';
 }
 
-/** Service schema for a location page, including local areas in areaServed. */
-function p_service_schema($serviceName, $areaName, $url, array $localAreas = [], $desc = '') {
+/** Service schema for a location or route page, including local areas in areaServed. */
+function p_service_schema($serviceName, $areaName, $url, array $localAreas = [], $desc = '', array $offerItems = []) {
     $areaServed = [['@type' => 'AdministrativeArea', 'name' => $areaName . ', India']];
     foreach ($localAreas as $area) {
         $area = trim((string)$area);
         if ($area !== '') {
-            $areaServed[] = ['@type' => 'Place', 'name' => $area . ', ' . $areaName];
+            $areaServed[] = ['@type' => 'Place', 'name' => strpos($area, ',') !== false ? $area : ($area . ', ' . $areaName)];
         }
     }
+    $fullUrl = abs_url($url);
     $schema = [
-        '@context' => 'https://schema.org',
-        '@type' => 'Service',
-        'serviceType' => $serviceName,
-        'name' => $serviceName . ' in ' . $areaName,
-        'url' => abs_url($url),
-        'provider' => ['@type' => 'Organization', 'name' => BRAND, 'telephone' => PHONE_DISPLAY, 'url' => SITE_URL . '/'],
-        'areaServed' => count($areaServed) === 1 ? $areaServed[0] : $areaServed,
-        'availableChannel' => ['@type' => 'ServiceChannel', 'servicePhone' => ['@type' => 'ContactPoint', 'telephone' => PHONE_DISPLAY, 'contactType' => 'emergency', 'hoursAvailable' => '24/7']],
+        '@context'         => 'https://schema.org',
+        '@type'            => 'Service',
+        '@id'              => $fullUrl . '#service',
+        'serviceType'      => $serviceName,
+        'name'             => $serviceName . ' in ' . $areaName,
+        'url'              => $fullUrl,
+        'provider'         => ['@id' => SITE_URL . '/#organization'],
+        'areaServed'       => count($areaServed) === 1 ? $areaServed[0] : $areaServed,
+        'hasOfferCatalog'  => schema_offer_catalog($areaName, $offerItems),
+        'availableChannel' => [
+            '@type'             => 'ServiceChannel',
+            'serviceUrl'        => $fullUrl,
+            'availableLanguage' => ['English', 'Hindi'],
+            'servicePhone'      => [
+                '@type'             => 'ContactPoint',
+                'telephone'         => PHONE_TEL,
+                'contactType'       => 'emergency',
+                'areaServed'        => 'IN',
+                'availableLanguage' => ['English', 'Hindi'],
+                'hoursAvailable'    => schema_hours_24x7(),
+            ],
+        ],
     ];
     if ($desc !== '') $schema['description'] = $desc;
     return $schema;

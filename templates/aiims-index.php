@@ -7,11 +7,23 @@ $page_desc    = '24/7 Ambulance from UP, Bihar & Jharkhand to Delhi NCR. Call or
 $page_tagline = '24/7 Outstation → Delhi NCR';
 $wa           = 'Hi, I need an ambulance to Delhi NCR hospital';
 
-$crumbs = p_crumbs([['Home', '/'], ['Outstation to Delhi Ambulance', $url]], $schemaCrumbs);
-$page_schema = [$schemaCrumbs];
-$AREAS = aiims_areas_context();
-
 $meta = aiims_data();
+$listItems = [];
+$pos = 1;
+foreach (AIIMS_STATES as $stSlug) {
+    $st = loc_state($stSlug);
+    $listItems[] = ['@type' => 'ListItem', 'position' => $pos++, 'name' => $st['name'] . ' to Delhi Ambulance', 'url' => abs_url(aiims_url_state($stSlug))];
+}
+
+$crumbs = p_crumbs([['Home', '/'], ['Outstation to Delhi Ambulance', $url]], $schemaCrumbs);
+$page_schema = [
+    schema_webpage($url, $page_title, $page_desc, 'CollectionPage', '/assets/img/icu-ambulance.webp', [
+        'mainEntity' => ['@type' => 'ItemList', 'itemListElement' => $listItems],
+    ]),
+    $schemaCrumbs,
+    p_service_schema('Outstation to Delhi Ambulance Service', 'Uttar Pradesh, Bihar & Jharkhand to Delhi NCR', $url, array_map(fn($h) => $h['name'] . ', Delhi NCR', $meta['delhi_hospitals']), $page_desc),
+];
+$AREAS = aiims_areas_context();
 include __DIR__ . '/../header.php';
 ?>
 <main>
