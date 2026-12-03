@@ -4,6 +4,7 @@
  * Includes static pages, legacy NCR pages, every location page of PUBLISHED_STATES, and the blog.
  */
 require_once __DIR__ . '/inc/locations.php';
+require_once __DIR__ . '/inc/aiims.php';
 
 header('Content-Type: application/xml; charset=utf-8');
 
@@ -35,6 +36,16 @@ foreach (loc_published_states() as $s) {
         foreach (loc_services() as $slug => $_) {
             if (loc_is_indexable($s['slug'], 'district-service', $d['slug'], $slug)) $add(url_district_service($s, $d, $slug), $locMod, '0.5');
         }
+    }
+}
+
+// District-to-Delhi routes (UP, Bihar, Jharkhand)
+$aiimsMod = date('Y-m-d', max(array_map(fn($f) => filemtime(__DIR__ . '/' . $f), ['data/aiims_routes.php', 'inc/aiims.php', 'templates/aiims-route.php'])));
+$add(aiims_url_index(), $aiimsMod, '0.8');
+foreach (AIIMS_STATES as $stSlug) {
+    $add(aiims_url_state($stSlug), $aiimsMod, '0.8');
+    foreach (aiims_routes_for_state($stSlug) as $r) {
+        $add($r['url'], $aiimsMod, '0.8');
     }
 }
 

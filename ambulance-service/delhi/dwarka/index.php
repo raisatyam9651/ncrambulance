@@ -1,6 +1,7 @@
 <?php
-$page_title = 'Ambulance Service in Dwarka, Delhi | 24/7 ICU, ALS & Emergency Ambulance';
-$page_desc = 'Book an ambulance in Dwarka, Delhi 24/7: emergency, ICU, ALS, BLS, cardiac and ventilator ambulances, hospital transfers and patient transport. Call +91 99110 02994.';
+require_once __DIR__ . '/../../../config.php';
+$page_title = 'Ambulance Service in Dwarka, Delhi - 9911002994 | 24/7 ICU';
+$page_desc = '24/7 Ambulance Service in Dwarka, Delhi. Call or WhatsApp +91 99110 02994 for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.';
 $page_tagline = 'Ambulance Service · Dwarka';
 $page_canonical = '/ambulance-service/delhi/dwarka/';
 include __DIR__ . '/../../../header.php';

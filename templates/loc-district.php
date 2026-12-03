@@ -24,10 +24,10 @@ $body = loc_pick($seed . 'b', [
 ]);
 
 $localAreas = $D['local']['areas'] ?? [];
-$areaSnippet = $localAreas ? ' Covering ' . implode(', ', array_slice($localAreas, 0, 3)) . ' & nearby areas.' : '';
+$areaSnippet = $localAreas ? ' Areas: ' . implode(', ', array_slice($localAreas, 0, 2)) . '.' : '';
 
-$page_title   = "Ambulance Service in $label | 24/7 ICU & Emergency Ambulance";
-$page_desc    = "Need an ambulance in $name, {$S['name']}? Call " . PHONE_DISPLAY . " — 24/7 emergency, ICU, ALS, BLS, cardiac, ventilator & air ambulance.$areaSnippet";
+$page_title   = "Ambulance Service in $label - " . PHONE_NUMBER . " | 24/7 ICU";
+$page_desc    = "24/7 Ambulance Service in $name, {$S['name']}. Call or WhatsApp " . PHONE_DISPLAY . " for emergency, ICU, ALS, BLS, cardiac & ventilator ambulances.$areaSnippet";
 $page_tagline = "24/7 Ambulance · $name";
 $page_og_image = '/assets/img/emergency-ambulance.webp';
 
@@ -80,6 +80,9 @@ include __DIR__ . '/../header.php';
         <li><?= ICON_HOSP ?><span><strong>Referral centres for specialist care:</strong> <?= e(loc_join($hubs)) ?>.</span></li>
         <?php if ($D['airport']): ?><li><?= ICON_PLANE ?><span><strong>Air ambulance:</strong> ground ambulance from <?= e($name) ?> to the nearest airport (<?= e($D['airport']) ?>), then a medical flight to the destination city.</span></li><?php endif; ?>
         <li><?= ICON_PIN ?><span><strong>Nearby districts we also cover:</strong> <?php $i = 0; foreach ($nearby as $n): ?><?= $i++ ? ', ' : '' ?><a href="<?= e(url_district($S, $n)) ?>" style="color:var(--purple-700);font-weight:600"><?= e($n['name']) ?></a><?php endforeach; ?>.</span></li>
+        <?php if ($S['slug'] === 'uttar-pradesh'): require_once __DIR__ . '/../inc/aiims.php'; $_aiims = aiims_routes_for_state('uttar-pradesh')[$D['slug']] ?? null; if ($_aiims): ?>
+        <li><?= ICON_HOSP ?><span><strong>Delhi hospital transfer:</strong> <a href="<?= e($_aiims['url']) ?>" style="color:var(--purple-700);font-weight:700"><?= e($_aiims['city']) ?> to Delhi Ambulance</a> (AIIMS, Safdarjung, RML, Ganga Ram, Apollo, Max &amp; Medanta).</span></li>
+        <?php endif; endif; ?>
       </ul>
       <?= p_disclaimer() ?>
     </div>

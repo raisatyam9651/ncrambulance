@@ -10,6 +10,7 @@ define('SITE_CONFIG_LOADED', true);
 define('SITE_URL', 'https://ncrambulance.in');
 
 define('BRAND', 'NCR Ambulance');
+define('PHONE_NUMBER', '9911002994');
 define('PHONE_DISPLAY', '+91 99110 02994');
 define('PHONE_TEL', '+919911002994');
 define('WHATSAPP_DIGITS', '919911002994');
@@ -25,15 +26,6 @@ define('PUBLISHED_STATES', [
     'uttar-pradesh',
     'haryana',
 ]);
-
-/**
- * Gradual roll-out per state: when a state is listed here, only these districts
- * (and core state-service pages) are indexable & in sitemap.xml; the rest get noindex, follow.
- */
-define('LIVE_DISTRICTS', [
-    'haryana' => ['rohtak', 'hisar', 'karnal', 'panipat'],
-]);
-define('LIVE_STATE_SERVICES', ['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'air-ambulance']);
 
 // Path to the design-system stylesheet shared by every page.
 define('DS_CSS', '/_ds/ethical-healthcare-community-design-syst-6ce9bd81-787b-44c9-bdfb-94df1770d8a1/colors_and_type.css');

@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/config.php';
-$page_title = 'Privacy Policy' . ' | ' . BRAND;
-$page_desc = 'How we collect, use and protect the information you share when booking an ambulance through our helpline or website.';
+$page_title = 'Privacy Policy - 9911002994 | ' . BRAND;
+$page_desc = 'Privacy Policy for ' . BRAND . ' 24/7 ambulance helpline (+91 99110 02994). Learn how we collect, use and protect details shared when booking an ambulance.';
 $page_canonical = '/privacy-policy.php';
 include __DIR__ . '/header.php';
 ?>

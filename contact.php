@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/config.php';
-$page_title = 'Contact Us | 24/7 Ambulance Helpline ' . PHONE_DISPLAY . ' | ' . BRAND;
-$page_desc = 'Contact our 24/7 ambulance booking helpline by phone or WhatsApp for emergency, ICU, ventilator and patient transfer ambulances.';
+$page_title = 'Contact ' . BRAND . ' - 9911002994 | 24/7 Helpline';
+$page_desc = 'Call or WhatsApp +91 99110 02994 for 24/7 ambulance booking across Delhi NCR, UP & Haryana — emergency, ICU, ventilator, cardiac & patient transfer ambulances.';
 $page_canonical = '/contact';
 include __DIR__ . '/header.php';
 ?>

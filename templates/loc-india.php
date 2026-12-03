@@ -4,8 +4,8 @@ $live = loc_published_states();
 $wa   = 'Hi, I need an ambulance';
 $url  = url_india();
 
-$page_title   = 'Ambulance Service Locations | 24/7 Ambulance Booking Across India';
-$page_desc    = '24/7 ambulance booking in Delhi NCR and ' . implode(', ', array_map(fn($s) => $s['name'], $live)) . ' — emergency, ICU, ventilator, cardiac and air ambulances. Call ' . PHONE_DISPLAY . '.';
+$page_title   = 'Ambulance Service in India - 9911002994 | 24/7 ICU';
+$page_desc    = '24/7 Ambulance Service across Delhi NCR, ' . implode(', ', array_map(fn($s) => $s['name'], $live)) . '. Call or WhatsApp +91 99110 02994 for emergency, ICU, cardiac & air ambulance.';
 $page_tagline = '24/7 Ambulance · Locations';
 
 $crumbs = p_crumbs([['Home', '/'], ['Locations', $url]], $schemaCrumbs);
@@ -37,6 +37,18 @@ include __DIR__ . '/../header.php';
 </section>
 
 <section class="lp-section">
+  <div class="lp-wrap">
+    <div class="lp-head"><span class="lp-eyebrow">Outstation to Delhi NCR</span><h2 class="lp-h2">UP, Bihar &amp; Jharkhand to Delhi Ambulance</h2></div>
+    <ul class="lp-links">
+      <li><a href="/ambulance/">All UP, Bihar &amp; Jharkhand to Delhi Routes</a></li>
+      <li><a href="/ambulance/uttar-pradesh/">Uttar Pradesh to Delhi (75 districts)</a></li>
+      <li><a href="/ambulance/bihar/">Bihar to Delhi (38 districts)</a></li>
+      <li><a href="/ambulance/jharkhand/">Jharkhand to Delhi (24 districts)</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="lp-section alt">
   <div class="lp-wrap">
     <div class="lp-head"><span class="lp-eyebrow">Delhi NCR</span><h2 class="lp-h2">Ambulance service in Delhi NCR</h2></div>
     <ul class="lp-links"><?php foreach ($ncr as [$h, $t]): ?><li><a href="<?= e($h) ?>">Ambulance Service in <?= e($t) ?></a></li><?php endforeach; ?></ul>

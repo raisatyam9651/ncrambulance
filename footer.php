@@ -44,6 +44,7 @@ $AREAS = $GLOBALS['AREAS'] ?? (isset($areas_state) ? loc_areas_for_state($areas_
 <?php foreach (loc_published_states() as $_s): ?>
           <li><a href="<?= url_state($_s) ?>" class="foot-link"><?= e($_s['name']) ?></a></li>
 <?php endforeach; ?>
+          <li><a href="/ambulance/" class="foot-link">Outstation to Delhi (UP, Bihar, JH)</a></li>
           <li><a href="/ambulance-service/" class="foot-link" style="font-weight:700;color:#FCD34D">All locations &rarr;</a></li>
         </ul>
       </div>

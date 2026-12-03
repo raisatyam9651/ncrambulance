@@ -10,11 +10,12 @@
 require_once __DIR__ . '/config.php';
 
 $static_page    = !empty($static_page);
-$page_title     = $page_title ?? '24/7 Ambulance Service in Delhi NCR | ICU, ALS, BLS & Cardiac Ambulance | ' . BRAND;
-$page_desc      = $page_desc ?? 'Book an ambulance 24/7 in Delhi, Gurgaon, Noida, Ghaziabad and Faridabad. Emergency, ICU, ALS, BLS, cardiac and ventilator ambulances. Call ' . PHONE_DISPLAY . '.';
+$page_title     = $page_title ?? 'Ambulance Service in Delhi NCR - 9911002994 | 24/7 ICU';
+$page_desc      = $page_desc ?? '24/7 Ambulance Service in Delhi NCR. Call or WhatsApp +91 99110 02994 for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.';
 $page_canonical = $page_canonical ?? strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
 $page_tagline   = $page_tagline ?? 'Ambulance Service · Delhi NCR';
 $page_og_image  = $page_og_image ?? '/assets/img/emergency-ambulance.webp';
+$page_robots    = $page_robots ?? 'index, follow, max-image-preview:large';
 if (!isset($page_schema)) {
     $page_schema = [[
         '@context' => 'https://schema.org',

@@ -9,8 +9,8 @@ $featured = array_values(array_filter($posts, function ($p) { return !empty($p['
 
 // Variables read by /header.php ($static_page = server-rendered, no design-component runtime)
 $static_page    = true;
-$page_title     = 'First Aid Guides: What to Do Until the Ambulance Arrives | ' . BRAND;
-$page_desc      = 'Simple, step-by-step first-aid guides for heart attack, CPR, stroke, road accidents, burns, choking and more. Learn what to do until the ambulance arrives in Delhi NCR.';
+$page_title     = 'First Aid Guides - 9911002994 | Until Ambulance Arrives';
+$page_desc      = 'Step-by-step first-aid guides for heart attack, CPR, stroke, burns, choking & accidents. Need an ambulance 24/7? Call or WhatsApp +91 99110 02994.';
 $page_canonical = '/blog/';
 $page_og_image  = '/assets/blog/blog-cover.jpg';
 $page_robots    = 'index, follow, max-image-preview:large';

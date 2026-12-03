@@ -22,10 +22,10 @@ $lead = loc_pick($seed, [
 ]);
 
 $localAreas = $D['local']['areas'] ?? [];
-$areaSnippet = $localAreas ? ' Covering ' . implode(', ', array_slice($localAreas, 0, 3)) . ' & nearby areas.' : '';
+$areaSnippet = $localAreas ? ' Areas: ' . implode(', ', array_slice($localAreas, 0, 2)) . '.' : '';
 
-$page_title    = "$svName in $label | 24/7 Booking – Call " . PHONE_DISPLAY;
-$page_desc     = "$svName in $name, {$S['name']}: " . rtrim($sv['card'], '.') . ". 24/7 booking, fare confirmed on call.$areaSnippet Call " . PHONE_DISPLAY . ".";
+$page_title    = "$svName in $label - " . PHONE_NUMBER . " | 24/7";
+$page_desc     = "24/7 $svName in $name, {$S['name']}. Call or WhatsApp " . PHONE_DISPLAY . " for fast dispatch, trained crew & fare confirmed on call.$areaSnippet";
 $page_tagline  = "$svName · $name";
 $page_og_image = $sv['image'];
 

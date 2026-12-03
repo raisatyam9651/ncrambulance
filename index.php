@@ -1,4 +1,7 @@
 <?php
+require_once __DIR__ . '/config.php';
+$page_title = 'Ambulance Service in Delhi NCR - 9911002994 | 24/7 ICU';
+$page_desc = '24/7 Ambulance Service in Delhi NCR. Call or WhatsApp +91 99110 02994 for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.';
 $page_canonical = '/';
 include __DIR__ . '/header.php';
 ?>

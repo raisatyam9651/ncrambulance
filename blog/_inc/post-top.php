@@ -65,8 +65,8 @@ if (!empty($post['faqs'])) {
 
 // Variables read by /header.php ($static_page = server-rendered, no design-component runtime)
 $static_page    = true;
-$page_title     = $post['seo_title'] ?? $post['title'];
-$page_desc      = $post['description'];
+$page_title     = ($post['seo_title'] ?? $post['title']) . ' - ' . PHONE_NUMBER;
+$page_desc      = rtrim($post['description'], '.') . '. Call or WhatsApp ' . PHONE_DISPLAY . ' (24/7).';
 $page_canonical = post_url($slug);
 $page_og_image  = post_image($slug, '', 'jpg');
 $page_robots    = 'index, follow, max-image-preview:large';

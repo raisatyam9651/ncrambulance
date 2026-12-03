@@ -6,8 +6,8 @@ $wa    = "Hi, I need an ambulance in $st";
 $url   = url_state($S);
 $capital = preg_replace('/\s*\(.*$/', '', $S['capital']);
 
-$page_title    = "Ambulance Service in $st | 24/7 in All $count Districts";
-$page_desc     = "24/7 ambulance booking across all $count districts of $st — emergency, ICU, ALS, BLS, cardiac, ventilator and air ambulances. Call " . PHONE_DISPLAY . ".";
+$page_title    = "Ambulance Service in $st - " . PHONE_NUMBER . " | 24/7 ICU";
+$page_desc     = "24/7 Ambulance Service in $st (all $count districts). Call or WhatsApp " . PHONE_DISPLAY . " for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.";
 $page_tagline  = "24/7 Ambulance · $st";
 
 $crumbs = p_crumbs([['Home', '/'], ['Locations', url_india()], ["Ambulance Service in $st", $url]], $schemaCrumbs);
@@ -62,6 +62,9 @@ include __DIR__ . '/../header.php';
       <h2 class="lp-h2">Ambulance services across <?= e($st) ?></h2>
     </div>
     <?= p_service_cards($cards) ?>
+    <?php if ($S['slug'] === 'uttar-pradesh'): ?>
+      <p class="lp-p" style="margin-top:24px">Need an intercity patient transfer to AIIMS, Safdarjung, RML, Medanta or other Delhi NCR hospitals? Browse all <a href="/ambulance/uttar-pradesh/" style="color:var(--purple-700);font-weight:700">Uttar Pradesh to Delhi ambulance routes (all 75 districts) &rarr;</a></p>
+    <?php endif; ?>
   </div>
 </section>
 

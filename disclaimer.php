@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/config.php';
-$page_title = 'Disclaimer' . ' | ' . BRAND;
-$page_desc = 'We are an ambulance booking and dispatch helpline that connects patients with independent ambulance operators.';
+$page_title = 'Disclaimer - 9911002994 | ' . BRAND;
+$page_desc = 'Disclaimer for ' . BRAND . ' (+91 99110 02994) — a 24/7 ambulance booking and dispatch helpline connecting patients with independent ambulance operators.';
 $page_canonical = '/disclaimer.php';
 include __DIR__ . '/header.php';
 ?>
