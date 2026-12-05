@@ -1,0 +1,111 @@
+name: Publish Daily Scheduled Blog
+
+on:
+  schedule:
+    # 01:30 UTC every day = 07:00 AM IST (Asia/Kolkata, UTC+05:30)
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+    inputs:
+      force_date:
+        description: 'Optional override date (YYYY-MM-DD in IST) to test/publish early; leave empty for today IST'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Preview which file(s) would publish without committing/pushing'
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: daily-blog-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-due-posts:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Find and publish due blog posts (IST)
+        id: publish
+        shell: bash
+        env:
+          FORCE_DATE: ${{ inputs.force_date }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          TODAY_IST="${FORCE_DATE:-$(TZ=Asia/Kolkata date +%F)}"
+          if [[ ! "$TODAY_IST" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "::error::Invalid date format: $TODAY_IST (expected YYYY-MM-DD)"
+            exit 1
+          fi
+          echo "Checking blog/_queue/ for posts due on or before $TODAY_IST (IST)..."
+
+          PUBLISHED_SLUGS=()
+          shopt -s nullglob
+          for src in blog/_queue/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]__*.php; do
+            base="$(basename "$src")"
+            post_date="${base%%__*}"
+            slug_file="${base#*__}"
+            slug="${slug_file%.php}"
+            dest="blog/${slug_file}"
+
+            if [[ "$post_date" > "$TODAY_IST" ]]; then
+              continue
+            fi
+
+            if [[ -e "$dest" ]]; then
+              echo "::warning::Destination already exists ($dest); skipping $src"
+              continue
+            fi
+
+            if [[ "$DRY_RUN" == "true" ]]; then
+              echo "[DRY RUN] Would publish $src -> $dest"
+              PUBLISHED_SLUGS+=("$slug")
+              continue
+            fi
+
+            echo "Publishing $src -> $dest"
+            git mv "$src" "$dest"
+
+            if command -v php >/dev/null 2>&1; then
+              php -l "$dest"
+            fi
+
+            PUBLISHED_SLUGS+=("$slug")
+          done
+          shopt -u nullglob
+
+          COUNT="${#PUBLISHED_SLUGS[@]}"
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          echo "today=$TODAY_IST" >> "$GITHUB_OUTPUT"
+          if [[ "$COUNT" -gt 0 ]]; then
+            SLUGS_JOINED="$(IFS=', '; echo "${PUBLISHED_SLUGS[*]}")"
+            echo "slugs=$SLUGS_JOINED" >> "$GITHUB_OUTPUT"
+            echo "Prepared $COUNT post(s): $SLUGS_JOINED"
+          else
+            echo "slugs=" >> "$GITHUB_OUTPUT"
+            echo "No queued posts due on or before $TODAY_IST."
+          fi
+
+      - name: Commit and push to trigger Hostinger auto-deploy
+        if: steps.publish.outputs.count != '0' && inputs.dry_run != true
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --cached --quiet; then
+            echo "Nothing staged to commit."
+            exit 0
+          fi
+
+          git commit -m "chore(blog): publish scheduled post(s) for ${{ steps.publish.outputs.today }} (${{ steps.publish.outputs.slugs }})"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
