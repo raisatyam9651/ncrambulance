@@ -34,8 +34,8 @@ return [
             'rishikesh' => 'Rishikesh — AIIMS Rishikesh',
         ],
         'override' => [
-            'gautam-buddh-nagar' => '/ambulance-service/noida/',
-            'ghaziabad'          => '/ambulance-service/ghaziabad/',
+            'gautam-buddh-nagar' => '/ambulance/noida/',
+            'ghaziabad'          => '/ambulance/ghaziabad/',
         ],
         'divisions' => [
             'Agra'       => ['hubs' => ['agra', 'delhi'], 'airport' => 'Agra', 'districts' => ['Agra', 'Firozabad', 'Mainpuri', 'Mathura']],
@@ -115,8 +115,8 @@ return [
             'delhi'      => 'Delhi — AIIMS New Delhi, Safdarjung and other tertiary hospitals',
         ],
         'override' => [
-            'gurugram'  => '/ambulance-service/gurgaon/',
-            'faridabad' => '/ambulance-service/faridabad/',
+            'gurugram'  => '/ambulance/gurgaon/',
+            'faridabad' => '/ambulance/faridabad/',
         ],
         'divisions' => [
             'Ambala'    => ['hubs' => ['chandigarh', 'karnal'], 'airport' => 'Chandigarh', 'districts' => ['Ambala', 'Kurukshetra', 'Panchkula', 'Yamunanagar']],
@@ -235,7 +235,7 @@ return [
     'dadra-and-nagar-haveli-and-daman-and-diu' => ['name' => 'Dadra and Nagar Haveli and Daman and Diu', 'type' => 'Union Territory', 'capital' => 'Daman', 'districts' => [
         'Dadra and Nagar Haveli|Silvassa', 'Daman', 'Diu',
     ]],
-    'delhi' => ['name' => 'Delhi', 'type' => 'Union Territory', 'capital' => 'New Delhi', 'state_override' => '/ambulance-service/delhi/', 'districts' => [
+    'delhi' => ['name' => 'Delhi', 'type' => 'Union Territory', 'capital' => 'New Delhi', 'state_override' => '/ambulance/delhi/', 'districts' => [
         'Central Delhi|Daryaganj', 'East Delhi', 'New Delhi', 'North Delhi', 'North East Delhi', 'North West Delhi', 'Shahdara',
         'South Delhi', 'South East Delhi', 'South West Delhi|Dwarka', 'West Delhi',
     ]],

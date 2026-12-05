@@ -62,14 +62,45 @@ include __DIR__ . '/../header.php';
       <h2 class="lp-h2">Ambulance services across <?= e($st) ?></h2>
     </div>
     <?= p_service_cards($cards) ?>
-    <?php if ($S['slug'] === 'uttar-pradesh'): ?>
-      <p class="lp-p lp-mt-24">Need an intercity patient transfer to AIIMS, Safdarjung, RML, Medanta or other Delhi NCR hospitals? Browse all <a href="/ambulance/uttar-pradesh/" class="lp-link">Uttar Pradesh to Delhi ambulance routes (all 75 districts) &rarr;</a></p>
+    <?php if ($S['slug'] === 'uttar-pradesh'):
+        require_once __DIR__ . '/../inc/aiims.php';
+        $_upRoutes = aiims_routes_for_state('uttar-pradesh');
+        $_upFeat   = aiims_featured_slugs('uttar-pradesh');
+        $_upMeta   = aiims_data();
+    ?>
+      <p class="lp-p lp-mt-24">Need an intercity patient transfer from UP to AIIMS, Safdarjung, RML, Medanta or other Delhi NCR hospitals? <a href="#delhi-routes" class="lp-link">Browse all <?= count($_upRoutes) ?> Uttar Pradesh to Delhi ambulance routes &darr;</a></p>
     <?php endif; ?>
   </div>
 </section>
 
+<?php if ($S['slug'] === 'uttar-pradesh'): ?>
+<section class="lp-section alt" id="delhi-routes">
+  <div class="lp-wrap">
+    <div class="lp-head">
+      <span class="lp-eyebrow">Outstation → Delhi NCR</span>
+      <h2 class="lp-h2">Uttar Pradesh to Delhi &amp; AIIMS Ambulance Routes (<?= count($_upRoutes) ?> districts)</h2>
+      <p class="lp-p">Direct bed-to-bed ICU, ventilator, oxygen and air ambulance transfers from every UP district to AIIMS Delhi, Safdarjung, RML, Sir Ganga Ram, Apollo, Max, Fortis and Medanta.</p>
+    </div>
+    <ul class="lp-links">
+      <?php foreach ($_upFeat as $_dSlug): if (!isset($_upRoutes[$_dSlug])) continue; $_r = $_upRoutes[$_dSlug]; ?>
+        <li><a href="<?= e($_r['url']) ?>"><?= e($_r['city']) ?> to Delhi ambulance</a></li>
+      <?php endforeach; ?>
+    </ul>
+    <div class="lp-division">
+      <h3>All <?= count($_upRoutes) ?> UP districts to Delhi hospitals</h3>
+      <ul class="lp-dlist">
+        <?php foreach ($_upRoutes as $_r): ?>
+          <li><a href="<?= e($_r['url']) ?>"><?= e($_r['city']) ?> to Delhi ambulance</a><?php if ($_r['alt_name']): ?> <small>(<?= e($_r['alt_name']) ?>)</small><?php endif; ?></li>
+        <?php endforeach; ?>
+      </ul>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
+
+<?php $_isUp = ($S['slug'] === 'uttar-pradesh'); ?>
 <?php if ($S['hubs']): ?>
-<section class="lp-section alt">
+<section class="lp-section<?= $_isUp ? '' : ' alt' ?>">
   <div class="lp-wrap lp-split">
     <div class="lp-photo"><img src="/assets/img/icu-monitor.webp" alt="ICU patient monitor used during critical transfers in <?= e($st) ?>" loading="lazy"></div>
     <div>
@@ -83,7 +114,7 @@ include __DIR__ . '/../header.php';
 </section>
 <?php endif; ?>
 
-<section class="lp-section">
+<section class="lp-section<?= $_isUp ? ' alt' : '' ?>">
   <div class="lp-wrap">
     <div class="lp-head">
       <span class="lp-eyebrow">Ambulance types</span>
@@ -93,20 +124,20 @@ include __DIR__ . '/../header.php';
   </div>
 </section>
 
-<section class="lp-section alt">
+<section class="lp-section<?= $_isUp ? '' : ' alt' ?>">
   <div class="lp-wrap">
     <div class="lp-head"><span class="lp-eyebrow">How it works</span><h2 class="lp-h2">How to book an ambulance in <?= e($st) ?></h2></div>
     <?= p_steps($st) ?>
   </div>
 </section>
 
-<section class="lp-section">
+<section class="lp-section<?= $_isUp ? ' alt' : '' ?>">
   <div class="lp-wrap">
     <div class="lp-head"><span class="lp-eyebrow">FAQs</span><h2 class="lp-h2">Ambulance service in <?= e($st) ?> — FAQs</h2></div>
     <?= $faqHtml ?>
   </div>
 </section>
 
-<?= p_cta_band($st, $wa) ?>
+<?= p_cta_band($st, $wa, !$_isUp) ?>
 </main>
 <?php include __DIR__ . '/../footer.php'; ?>

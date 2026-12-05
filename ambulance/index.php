@@ -1,10 +1,10 @@
 <?php
 require_once __DIR__ . '/../config.php';
-require_once __DIR__ . '/../inc/aiims.php';
+require_once __DIR__ . '/../inc/locations.php';
 $static_page   = true;
-$page_title    = 'UP, Bihar, Jharkhand to Delhi Ambulance - ' . PHONE_NUMBER;
-$page_desc     = '24/7 Ambulance from UP, Bihar & Jharkhand to Delhi NCR. Call or WhatsApp ' . PHONE_DISPLAY . ' for ICU, ventilator & air ambulance to AIIMS, Safdarjung, RML & Medanta.';
-$page_tagline  = '24/7 Outstation → Delhi NCR';
+$page_title    = 'Ambulance Service in India - ' . PHONE_NUMBER;
+$page_desc     = '24/7 Ambulance Service across Delhi NCR, Uttar Pradesh, Haryana, Bihar & Jharkhand to Delhi. Call or WhatsApp ' . PHONE_DISPLAY . ' for emergency, ICU, cardiac & air ambulance.';
+$page_tagline  = '24/7 Ambulance · Locations';
 $page_canonical = '/ambulance/';
 $page_og_image = '/assets/img/emergency-ambulance.webp';
 $page_robots   = 'index, follow, max-image-preview:large';
@@ -14,8 +14,8 @@ $page_schema   = [
     '@type' => 'CollectionPage',
     '@id' => 'https://ncrambulance.in/ambulance/#webpage',
     'url' => 'https://ncrambulance.in/ambulance/',
-    'name' => 'UP, Bihar, Jharkhand to Delhi Ambulance - ' . PHONE_NUMBER,
-    'description' => '24/7 Ambulance from UP, Bihar & Jharkhand to Delhi NCR. Call or WhatsApp ' . PHONE_DISPLAY . ' for ICU, ventilator & air ambulance to AIIMS, Safdarjung, RML & Medanta.',
+    'name' => 'Ambulance Service in India - ' . PHONE_NUMBER,
+    'description' => '24/7 Ambulance Service across Delhi NCR, Uttar Pradesh, Haryana, Bihar & Jharkhand to Delhi. Call or WhatsApp ' . PHONE_DISPLAY . ' for emergency, ICU, cardiac & air ambulance.',
     'inLanguage' => 'en-IN',
     'isPartOf' => [
       '@id' => 'https://ncrambulance.in/#website'
@@ -23,9 +23,15 @@ $page_schema   = [
     'about' => [
       '@id' => 'https://ncrambulance.in/#organization'
     ],
+    'author' => [
+      '@id' => 'https://ncrambulance.in/#organization'
+    ],
+    'publisher' => [
+      '@id' => 'https://ncrambulance.in/#organization'
+    ],
     'primaryImageOfPage' => [
       '@type' => 'ImageObject',
-      'url' => 'https://ncrambulance.in/assets/img/icu-ambulance.webp'
+      'url' => 'https://ncrambulance.in/assets/img/emergency-ambulance.webp'
     ],
     'mainEntity' => [
       '@type' => 'ItemList',
@@ -33,20 +39,68 @@ $page_schema   = [
         [
           '@type' => 'ListItem',
           'position' => 1,
-          'name' => 'Uttar Pradesh to Delhi Ambulance',
+          'name' => 'Ambulance Service in Uttar Pradesh',
           'url' => 'https://ncrambulance.in/ambulance/uttar-pradesh/'
         ],
         [
           '@type' => 'ListItem',
           'position' => 2,
+          'name' => 'Ambulance Service in Haryana',
+          'url' => 'https://ncrambulance.in/ambulance/haryana/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 3,
           'name' => 'Bihar to Delhi Ambulance',
           'url' => 'https://ncrambulance.in/ambulance/bihar/'
         ],
         [
           '@type' => 'ListItem',
-          'position' => 3,
+          'position' => 4,
           'name' => 'Jharkhand to Delhi Ambulance',
           'url' => 'https://ncrambulance.in/ambulance/jharkhand/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 5,
+          'name' => 'Ambulance Service in Delhi',
+          'url' => 'https://ncrambulance.in/ambulance/delhi/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 6,
+          'name' => 'Ambulance Service in Dwarka, Delhi',
+          'url' => 'https://ncrambulance.in/ambulance/delhi/dwarka/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 7,
+          'name' => 'Ambulance Service in Noida',
+          'url' => 'https://ncrambulance.in/ambulance/noida/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 8,
+          'name' => 'Ambulance Service in Greater Noida',
+          'url' => 'https://ncrambulance.in/ambulance/greater-noida/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 9,
+          'name' => 'Ambulance Service in Ghaziabad',
+          'url' => 'https://ncrambulance.in/ambulance/ghaziabad/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 10,
+          'name' => 'Ambulance Service in Gurgaon',
+          'url' => 'https://ncrambulance.in/ambulance/gurgaon/'
+        ],
+        [
+          '@type' => 'ListItem',
+          'position' => 11,
+          'name' => 'Ambulance Service in Faridabad',
+          'url' => 'https://ncrambulance.in/ambulance/faridabad/'
         ]
       ]
     ]
@@ -65,7 +119,7 @@ $page_schema   = [
       [
         '@type' => 'ListItem',
         'position' => 2,
-        'name' => 'Outstation to Delhi Ambulance',
+        'name' => 'Locations',
         'item' => 'https://ncrambulance.in/ambulance/'
       ]
     ]
@@ -74,8 +128,8 @@ $page_schema   = [
     '@context' => 'https://schema.org',
     '@type' => 'Service',
     '@id' => 'https://ncrambulance.in/ambulance/#service',
-    'serviceType' => 'Outstation to Delhi Ambulance Service',
-    'name' => 'Outstation to Delhi Ambulance Service in Uttar Pradesh, Bihar & Jharkhand to Delhi NCR',
+    'serviceType' => 'Ambulance Service',
+    'name' => 'Ambulance Service in India & Delhi NCR',
     'url' => 'https://ncrambulance.in/ambulance/',
     'provider' => [
       '@id' => 'https://ncrambulance.in/#organization'
@@ -83,44 +137,20 @@ $page_schema   = [
     'areaServed' => [
       [
         '@type' => 'AdministrativeArea',
-        'name' => 'Uttar Pradesh, Bihar & Jharkhand to Delhi NCR, India'
+        'name' => 'India & Delhi NCR, India'
       ],
       [
         '@type' => 'Place',
-        'name' => 'AIIMS New Delhi, Delhi NCR'
+        'name' => 'Uttar Pradesh, India & Delhi NCR'
       ],
       [
         '@type' => 'Place',
-        'name' => 'Safdarjung Hospital, Delhi NCR'
-      ],
-      [
-        '@type' => 'Place',
-        'name' => 'Dr. RML Hospital, Delhi NCR'
-      ],
-      [
-        '@type' => 'Place',
-        'name' => 'Sir Ganga Ram Hospital, Delhi NCR'
-      ],
-      [
-        '@type' => 'Place',
-        'name' => 'Indraprastha Apollo Hospital, Delhi NCR'
-      ],
-      [
-        '@type' => 'Place',
-        'name' => 'Max Super Speciality Hospital, Delhi NCR'
-      ],
-      [
-        '@type' => 'Place',
-        'name' => 'Fortis Hospital Delhi NCR, Delhi NCR'
-      ],
-      [
-        '@type' => 'Place',
-        'name' => 'Medanta – The Medicity, Delhi NCR'
+        'name' => 'Haryana, India & Delhi NCR'
       ]
     ],
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
-      'name' => 'Ambulance Services in Uttar Pradesh, Bihar & Jharkhand to Delhi NCR',
+      'name' => 'Ambulance Services in India & Delhi NCR',
       'itemListElement' => [
         [
           '@type' => 'Offer',
@@ -219,25 +249,25 @@ $page_schema   = [
         ]
       ]
     ],
-    'description' => '24/7 Ambulance from UP, Bihar & Jharkhand to Delhi NCR. Call or WhatsApp ' . PHONE_DISPLAY . ' for ICU, ventilator & air ambulance to AIIMS, Safdarjung, RML & Medanta.'
+    'description' => '24/7 Ambulance Service across Delhi NCR, Uttar Pradesh, Haryana, Bihar & Jharkhand to Delhi. Call or WhatsApp ' . PHONE_DISPLAY . ' for emergency, ICU, cardiac & air ambulance.'
   ]
 ];
-$AREAS         = aiims_areas_context();
+$AREAS         = loc_areas_default();
 include __DIR__ . '/../header.php';
 ?>
 <main>
 <section class="lp-hero">
   <div class="lp-wrap">
-    <nav aria-label="Breadcrumb"><ol class="lp-crumbs"><li><a href="/">Home</a></li><li><span aria-current="page">Outstation to Delhi Ambulance</span></li></ol></nav>    <div class="lp-hero-grid">
+    <nav aria-label="Breadcrumb"><ol class="lp-crumbs"><li><a href="/">Home</a></li><li><span aria-current="page">Locations</span></li></ol></nav>    <div class="lp-hero-grid">
       <div>
-        <span class="lp-live"><i></i>24×7 Intercity Dispatch · UP, Bihar &amp; Jharkhand → Delhi NCR</span>
-        <h1 class="lp-h1">UP, Bihar &amp; Jharkhand to Delhi Ambulance Service</h1>
-        <p class="lp-lead">One 24/7 helpline to arrange ICU, ventilator, oxygen, cardiac, ALS, BLS and air ambulances from any district of Uttar Pradesh, Bihar or Jharkhand to AIIMS Delhi, Safdarjung, RML, Ganga Ram, Apollo, Fortis, Max or Medanta.</p>
-        <p class="lp-p">Whether a patient is referred to AIIMS New Delhi, Safdarjung, Dr. RML, Sir Ganga Ram, Apollo, Max, Fortis or Medanta Gurugram, call <?= e(PHONE_DISPLAY) ?> or WhatsApp us. Our dispatch desk confirms the right ambulance, oxygen/ventilator backup, medical crew and upfront fare before dispatch.</p>
-        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= e(PHONE_DISPLAY) ?></a><a class="btn btn-wa" href="<?= e(wa_href('Hi, I need an ambulance to Delhi NCR hospital')) ?>" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>        <div class="lp-chips"><span class="lp-chip"><b></b>All 75 UP districts</span><span class="lp-chip"><b></b>All 38 Bihar districts</span><span class="lp-chip"><b></b>All 24 Jharkhand districts</span><span class="lp-chip"><b></b>AIIMS &amp; all Delhi hospitals</span><span class="lp-chip"><b></b>Bed-to-bed air ambulance</span></div>
+        <span class="lp-live"><i></i>Helpline open 24×7</span>
+        <h1 class="lp-h1">Ambulance Service Locations &amp; Intercity Routes</h1>
+        <p class="lp-lead">One 24/7 helpline for emergency, ICU, ventilator, cardiac and air ambulances across Delhi NCR, Uttar Pradesh, Haryana, Bihar &amp; Jharkhand.</p>
+        <p class="lp-p">Choose your state, district or city below for local coverage details — or call us directly from anywhere and our dispatch desk will arrange the nearest suitable ambulance.</p>
+        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= e(PHONE_DISPLAY) ?></a><a class="btn btn-wa" href="<?= e(wa_href('Hi, I need an ambulance')) ?>" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>        <div class="lp-chips"><span class="lp-chip"><b></b>24/7 helpline</span><span class="lp-chip"><b></b>Fare confirmed on call</span><span class="lp-chip"><b></b>Inter-city transfers</span><span class="lp-chip"><b></b>AIIMS &amp; Delhi hospitals</span></div>
       </div>
       <div class="lp-hero-img">
-        <img src="/assets/img/icu-ambulance.webp" alt="ICU ambulance ready for intercity patient transfer to Delhi NCR hospitals" fetchpriority="high">
+        <img src="/assets/img/emergency-ambulance.webp" alt="Ambulance on a city road" fetchpriority="high">
         <span class="lp-hero-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg> 24/7 dispatch desk</span>
       </div>
     </div>
@@ -246,44 +276,39 @@ include __DIR__ . '/../header.php';
 
 <section class="lp-section alt">
   <div class="lp-wrap">
-    <div class="lp-head">
-      <span class="lp-eyebrow">Choose your state</span>
-      <h2 class="lp-h2">State-wise ambulance routes to Delhi &amp; NCR hospitals</h2>
-      <p class="lp-p">Select your state to browse every district route to AIIMS Delhi, Safdarjung, RML, Sir Ganga Ram, Apollo, Fortis, Max and Medanta.</p>
-    </div>
-    <div class="lp-grid">
-              <a class="lp-card" href="/ambulance/uttar-pradesh/">
-          <div class="lp-card-img"><img src="/assets/img/emergency-ambulance.webp" alt="Uttar Pradesh to Delhi ambulance service" loading="lazy"></div>
-          <div class="lp-card-body">
-            <h3 class="lp-h3">Uttar Pradesh to Delhi Ambulance</h3>
-            <p>All 75 districts covered 24/7 — road ICU, ventilator, oxygen, cardiac and air ambulance transfers to any Delhi NCR hospital.</p>
-            <span class="lp-more">View 75 districts<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
-          </div>
-        </a>
-              <a class="lp-card" href="/ambulance/bihar/">
-          <div class="lp-card-img"><img src="/assets/img/emergency-ambulance.webp" alt="Bihar to Delhi ambulance service" loading="lazy"></div>
-          <div class="lp-card-body">
-            <h3 class="lp-h3">Bihar to Delhi Ambulance</h3>
-            <p>All 38 districts covered 24/7 — road ICU, ventilator, oxygen, cardiac and air ambulance transfers to any Delhi NCR hospital.</p>
-            <span class="lp-more">View 38 districts<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
-          </div>
-        </a>
-              <a class="lp-card" href="/ambulance/jharkhand/">
-          <div class="lp-card-img"><img src="/assets/img/emergency-ambulance.webp" alt="Jharkhand to Delhi ambulance service" loading="lazy"></div>
-          <div class="lp-card-body">
-            <h3 class="lp-h3">Jharkhand to Delhi Ambulance</h3>
-            <p>All 24 districts covered 24/7 — road ICU, ventilator, oxygen, cardiac and air ambulance transfers to any Delhi NCR hospital.</p>
-            <span class="lp-more">View 24 districts<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
-          </div>
-        </a>
-          </div>
+    <div class="lp-head"><span class="lp-eyebrow">Delhi NCR</span><h2 class="lp-h2">Ambulance service in Delhi NCR</h2></div>
+    <ul class="lp-links"><li><a href="/ambulance/delhi/">Ambulance Service in Delhi</a></li><li><a href="/ambulance/delhi/dwarka/">Ambulance Service in Dwarka, Delhi</a></li><li><a href="/ambulance/noida/">Ambulance Service in Noida</a></li><li><a href="/ambulance/greater-noida/">Ambulance Service in Greater Noida</a></li><li><a href="/ambulance/ghaziabad/">Ambulance Service in Ghaziabad</a></li><li><a href="/ambulance/gurgaon/">Ambulance Service in Gurgaon</a></li><li><a href="/ambulance/faridabad/">Ambulance Service in Faridabad</a></li></ul>
   </div>
 </section>
 
 <section class="lp-section">
   <div class="lp-wrap">
+    <div class="lp-head"><span class="lp-eyebrow">States &amp; Districts</span><h2 class="lp-h2">Ambulance service by state</h2></div>
+    <div class="lp-grid">
+              <a class="lp-card" href="/ambulance/uttar-pradesh/">
+          <div class="lp-card-img"><img src="/assets/img/emergency-ambulance.webp" alt="Ambulance service in Uttar Pradesh" loading="lazy"></div>
+          <div class="lp-card-body"><h3 class="lp-h3">Ambulance Service in Uttar Pradesh</h3><p>All 75 districts · emergency, ICU, ALS, BLS, cardiac, ventilator & air ambulance.</p><span class="lp-more">View districts<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div>
+        </a>
+              <a class="lp-card" href="/ambulance/haryana/">
+          <div class="lp-card-img"><img src="/assets/img/emergency-ambulance.webp" alt="Ambulance service in Haryana" loading="lazy"></div>
+          <div class="lp-card-body"><h3 class="lp-h3">Ambulance Service in Haryana</h3><p>All 22 districts · emergency, ICU, ALS, BLS, cardiac, ventilator & air ambulance.</p><span class="lp-more">View districts<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div>
+        </a>
+                    <a class="lp-card" href="/ambulance/bihar/">
+          <div class="lp-card-img"><img src="/assets/img/icu-ambulance.webp" alt="Bihar to Delhi ambulance service" loading="lazy"></div>
+          <div class="lp-card-body"><h3 class="lp-h3">Bihar to Delhi Ambulance</h3><p>All 38 districts to AIIMS Delhi, Safdarjung, RML, Ganga Ram, Apollo, Max &amp; Medanta.</p><span class="lp-more">View routes<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div>
+        </a>
+              <a class="lp-card" href="/ambulance/jharkhand/">
+          <div class="lp-card-img"><img src="/assets/img/icu-ambulance.webp" alt="Jharkhand to Delhi ambulance service" loading="lazy"></div>
+          <div class="lp-card-body"><h3 class="lp-h3">Jharkhand to Delhi Ambulance</h3><p>All 24 districts to AIIMS Delhi, Safdarjung, RML, Ganga Ram, Apollo, Max &amp; Medanta.</p><span class="lp-more">View routes<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div>
+        </a>
+          </div>
+  </div>
+</section>
+
+<section class="lp-section alt" id="outstation-uttar-pradesh">
+  <div class="lp-wrap">
     <div class="lp-head">
-      <span class="lp-eyebrow">Uttar Pradesh</span>
+      <span class="lp-eyebrow">Outstation → Delhi NCR</span>
       <h2 class="lp-h2">Popular Uttar Pradesh to Delhi ambulance routes</h2>
     </div>
     <ul class="lp-links">
@@ -299,22 +324,14 @@ include __DIR__ . '/../header.php';
               <li><a href="/ambulance/uttar-pradesh/jaunpur-to-delhi-ambulance/">Jaunpur to Delhi ambulance</a></li>
               <li><a href="/ambulance/uttar-pradesh/ballia-to-delhi-ambulance/">Ballia to Delhi ambulance</a></li>
               <li><a href="/ambulance/uttar-pradesh/gonda-to-delhi-ambulance/">Gonda to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/ayodhya-to-delhi-ambulance/">Ayodhya to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/prayagraj-to-delhi-ambulance/">Prayagraj to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/kanpur-to-delhi-ambulance/">Kanpur to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/agra-to-delhi-ambulance/">Agra to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/bareilly-to-delhi-ambulance/">Bareilly to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/jhansi-to-delhi-ambulance/">Jhansi to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/moradabad-to-delhi-ambulance/">Moradabad to Delhi ambulance</a></li>
-              <li><a href="/ambulance/uttar-pradesh/sultanpur-to-delhi-ambulance/">Sultanpur to Delhi ambulance</a></li>
           </ul>
-    <p class="lp-p"><a href="/ambulance/uttar-pradesh/" class="lp-link">See all 75 Uttar Pradesh districts to Delhi &rarr;</a></p>
+    <p class="lp-p lp-mt-24"><a href="/ambulance/uttar-pradesh/" class="lp-link">See all 75 Uttar Pradesh routes &rarr;</a></p>
   </div>
 </section>
-<section class="lp-section alt">
+<section class="lp-section alt" id="outstation-bihar">
   <div class="lp-wrap">
     <div class="lp-head">
-      <span class="lp-eyebrow">Bihar</span>
+      <span class="lp-eyebrow">Outstation → Delhi NCR</span>
       <h2 class="lp-h2">Popular Bihar to Delhi ambulance routes</h2>
     </div>
     <ul class="lp-links">
@@ -330,22 +347,14 @@ include __DIR__ . '/../header.php';
               <li><a href="/ambulance/bihar/madhubani-to-delhi-ambulance/">Madhubani to Delhi ambulance</a></li>
               <li><a href="/ambulance/bihar/samastipur-to-delhi-ambulance/">Samastipur to Delhi ambulance</a></li>
               <li><a href="/ambulance/bihar/begusarai-to-delhi-ambulance/">Begusarai to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/bhagalpur-to-delhi-ambulance/">Bhagalpur to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/purnia-to-delhi-ambulance/">Purnia to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/katihar-to-delhi-ambulance/">Katihar to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/araria-to-delhi-ambulance/">Araria to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/sitamarhi-to-delhi-ambulance/">Sitamarhi to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/nalanda-to-delhi-ambulance/">Nalanda to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/ara-to-delhi-ambulance/">Ara to Delhi ambulance</a></li>
-              <li><a href="/ambulance/bihar/sasaram-to-delhi-ambulance/">Sasaram to Delhi ambulance</a></li>
           </ul>
-    <p class="lp-p"><a href="/ambulance/bihar/" class="lp-link">See all 38 Bihar districts to Delhi &rarr;</a></p>
+    <p class="lp-p lp-mt-24"><a href="/ambulance/bihar/" class="lp-link">See all 38 Bihar routes &rarr;</a></p>
   </div>
 </section>
-<section class="lp-section">
+<section class="lp-section alt" id="outstation-jharkhand">
   <div class="lp-wrap">
     <div class="lp-head">
-      <span class="lp-eyebrow">Jharkhand</span>
+      <span class="lp-eyebrow">Outstation → Delhi NCR</span>
       <h2 class="lp-h2">Popular Jharkhand to Delhi ambulance routes</h2>
     </div>
     <ul class="lp-links">
@@ -362,11 +371,11 @@ include __DIR__ . '/../header.php';
               <li><a href="/ambulance/jharkhand/ramgarh-to-delhi-ambulance/">Ramgarh to Delhi ambulance</a></li>
               <li><a href="/ambulance/jharkhand/koderma-to-delhi-ambulance/">Koderma to Delhi ambulance</a></li>
           </ul>
-    <p class="lp-p"><a href="/ambulance/jharkhand/" class="lp-link">See all 24 Jharkhand districts to Delhi &rarr;</a></p>
+    <p class="lp-p lp-mt-24"><a href="/ambulance/jharkhand/" class="lp-link">See all 24 Jharkhand routes &rarr;</a></p>
   </div>
 </section>
 
-<section class="lp-section alt">
+<section class="lp-section">
   <div class="lp-wrap">
     <div class="lp-head">
       <span class="lp-eyebrow">Delhi NCR Hospitals</span>
@@ -415,6 +424,7 @@ include __DIR__ . '/../header.php';
           <p class="lp-p lp-hosp-note">Direct intercity ICU, ventilator and organ-transplant transfers to Medanta Gurugram.</p>
         </div>
           </div>
+    <p class="lp-note">If your city is not listed, call <?= e(PHONE_DISPLAY) ?> — the 24/7 helpline can still arrange an ambulance from anywhere in India.</p>
   </div>
 </section>
 
@@ -423,9 +433,9 @@ include __DIR__ . '/../header.php';
     <div class="lp-band">
       <div>
         <span class="lp-live lp-live--dark"><i></i>Emergency desk</span>
-        <h2 class="lp-band-h2">Need an ambulance in your city to Delhi NCR right now?</h2>
+        <h2 class="lp-band-h2">Need an ambulance in your city right now?</h2>
         <p>Call the 24/7 helpline. We will confirm the nearest suitable ambulance and share the driver's details with you.</p>
-        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= e(PHONE_DISPLAY) ?></a><a class="btn btn-wa" href="<?= e(wa_href('Hi, I need an ambulance to Delhi NCR hospital')) ?>" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>      </div>
+        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= e(PHONE_DISPLAY) ?></a><a class="btn btn-wa" href="<?= e(wa_href('Hi, I need an ambulance')) ?>" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>      </div>
       <div class="lp-band-img"><img src="/assets/img/ambulance-night.webp" alt="Ambulance with emergency lights on at night" loading="lazy"></div>
     </div>
   </div>

@@ -17,17 +17,42 @@ $page_canonical = $page_canonical ?? strtok($_SERVER['REQUEST_URI'] ?? '/', '?')
 $page_tagline   = $page_tagline ?? 'Ambulance Service · Delhi NCR';
 $page_og_image  = $page_og_image ?? '/assets/img/emergency-ambulance.webp';
 $page_robots    = $page_robots ?? 'index, follow, max-image-preview:large';
+$page_author    = $page_author ?? BRAND;
+$page_publisher = $page_publisher ?? BRAND;
+if (empty($page_keywords)) {
+    $_core = trim((string)preg_replace('/\s*[-|]\s*' . preg_quote(PHONE_NUMBER, '/') . '\s*$/', '', $page_title));
+    $_kwCore = str_replace(',', '', $_core);
+    if (preg_match('/^(.+?)\s+to\s+Delhi\s+Ambulance$/i', $_core, $_km)) {
+        $_place = trim(str_replace(',', '', $_km[1]));
+        $page_keywords = "$_kwCore, $_place to Delhi AIIMS Ambulance, ICU Ambulance $_place to Delhi, Ventilator Ambulance $_place, 24/7 Ambulance " . PHONE_NUMBER;
+    } elseif (preg_match('/^(.+?)\s+in\s+(.+)$/i', $_core, $_km)) {
+        $_svc = trim($_km[1]);
+        $_place = trim(str_replace(',', '', $_km[2]));
+        if (stripos($_svc, 'Ambulance Service') !== false) {
+            $page_keywords = "$_kwCore, $_place Ambulance Number " . PHONE_NUMBER . ", 24/7 Emergency Ambulance $_place, ICU Ambulance $_place, Ventilator Ambulance $_place, Cardiac Ambulance $_place";
+        } else {
+            $page_keywords = "$_kwCore, $_svc $_place Number " . PHONE_NUMBER . ", 24/7 Emergency Ambulance $_place, Ambulance Service $_place";
+        }
+    } else {
+        $page_keywords = "$_kwCore, " . BRAND . ", 24/7 Ambulance Helpline " . PHONE_NUMBER . ", Emergency Ambulance Delhi NCR";
+    }
+}
 if (!isset($page_schema)) {
     $page_schema = [];
 }
 if (strpos((string)$page_robots, 'noindex') === false) {
     $hasOrg = false; $hasSite = false; $hasPage = false;
-    foreach ($page_schema as $_sc) {
+    foreach ($page_schema as &$_sc) {
         $_types = (array)($_sc['@type'] ?? []);
         if (array_intersect($_types, ['MedicalBusiness', 'EmergencyService', 'Organization'])) $hasOrg = true;
         if (in_array('WebSite', $_types, true)) $hasSite = true;
-        if (array_intersect($_types, ['WebPage', 'CollectionPage', 'ContactPage', 'MedicalWebPage'])) $hasPage = true;
+        if (array_intersect($_types, ['WebPage', 'CollectionPage', 'ContactPage', 'MedicalWebPage'])) {
+            $hasPage = true;
+            if (empty($_sc['author']))    $_sc['author']    = ['@id' => SITE_URL . '/#organization'];
+            if (empty($_sc['publisher'])) $_sc['publisher'] = ['@id' => SITE_URL . '/#organization'];
+        }
     }
+    unset($_sc);
     $baseSchemas = [];
     if (!$hasOrg)  $baseSchemas[] = schema_organization();
     if (!$hasSite) $baseSchemas[] = schema_website();
@@ -45,6 +70,9 @@ if (strpos((string)$page_robots, 'noindex') === false) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($page_title) ?></title>
 <meta name="description" content="<?= e($page_desc) ?>">
+<meta name="keywords" content="<?= e($page_keywords) ?>">
+<meta name="author" content="<?= e($page_author) ?>">
+<meta name="publisher" content="<?= e($page_publisher) ?>">
 <link rel="canonical" href="<?= e(SITE_URL . $page_canonical) ?>">
 <?php if (!empty($page_robots)): ?><meta name="robots" content="<?= e($page_robots) ?>">
 <?php endif; ?>
@@ -91,7 +119,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
     <nav data-nav-desktop class="hdr-nav">
       <a href="/" class="nav-link">Home</a>
       <a href="/#about" class="nav-link">About Us</a>
-      <a href="/ambulance-service/" class="nav-link">Locations</a>
+      <a href="/ambulance/" class="nav-link">Locations</a>
       <a href="/blog/" class="nav-link">Blog</a>
       <a href="/contact" class="nav-link">Contact</a>
     </nav>
@@ -119,7 +147,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
     <div class="hdr-mob-panel">
       <a href="/" class="hdr-mob-link">Home</a>
       <a href="/#about" onclick="document.getElementById('mobile-menu').classList.remove('is-open')" class="hdr-mob-link">About Us</a>
-      <a href="/ambulance-service/" class="hdr-mob-link">Locations</a>
+      <a href="/ambulance/" class="hdr-mob-link">Locations</a>
       <a href="/blog/" class="hdr-mob-link">Blog</a>
       <a href="/contact" class="hdr-mob-link">Contact</a>
       <a href="<?= wa_href() ?>" target="_blank" rel="noopener" class="hdr-mob-wa">

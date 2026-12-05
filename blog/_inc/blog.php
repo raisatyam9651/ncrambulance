@@ -45,13 +45,13 @@ const BLOG_LINKS = [
   'contact'           => '/contact',
   'blog'              => '/blog/',
   // Location pages
-  'delhi'             => '/ambulance-service/delhi/',
-  'dwarka'            => '/ambulance-service/delhi/dwarka/',
-  'gurgaon'           => '/ambulance-service/gurgaon/',
-  'noida'             => '/ambulance-service/noida/',
-  'greater-noida'     => '/ambulance-service/greater-noida/',
-  'ghaziabad'         => '/ambulance-service/ghaziabad/',
-  'faridabad'         => '/ambulance-service/faridabad/',
+  'delhi'             => '/ambulance/delhi/',
+  'dwarka'            => '/ambulance/delhi/dwarka/',
+  'gurgaon'           => '/ambulance/gurgaon/',
+  'noida'             => '/ambulance/noida/',
+  'greater-noida'     => '/ambulance/greater-noida/',
+  'ghaziabad'         => '/ambulance/ghaziabad/',
+  'faridabad'         => '/ambulance/faridabad/',
 ];
 
 /** Service cards shown at the end of each post (keyed like BLOG_LINKS). */

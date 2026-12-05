@@ -36,21 +36,20 @@ function aiims_404() {
 }
 
 if (count($parts) === 0) {
-    $static_page    = true;
-    $page_canonical = $canonPath;
-    include __DIR__ . '/templates/aiims-index.php';
+    include __DIR__ . '/location.php';
     exit;
 }
 
 $stateSlug = $parts[0];
-if (!in_array($stateSlug, AIIMS_STATES, true)) aiims_404();
-$S = loc_state($stateSlug);
-if (!$S) aiims_404();
-
 if (count($parts) === 1) {
-    $static_page    = true;
-    $page_canonical = $canonPath;
-    include __DIR__ . '/templates/aiims-state.php';
+    if (in_array($stateSlug, ['bihar', 'jharkhand'], true)) {
+        $S = loc_state($stateSlug);
+        $static_page    = true;
+        $page_canonical = $canonPath;
+        include __DIR__ . '/templates/aiims-state.php';
+        exit;
+    }
+    include __DIR__ . '/location.php';
     exit;
 }
 
@@ -65,17 +64,18 @@ if (count($parts) === 2) {
     }
 
     [$R, $isAlias] = aiims_find_route($stateSlug, $token);
-    if (!$R) aiims_404();
+    if ($R) {
+        if ($isAlias || $slugPart !== $R['route_slug'] . '-to-delhi-ambulance') {
+            header('Location: ' . $R['url'], true, 301);
+            exit;
+        }
 
-    if ($isAlias || $slugPart !== $R['route_slug'] . '-to-delhi-ambulance') {
-        header('Location: ' . $R['url'], true, 301);
+        $static_page    = true;
+        $page_canonical = $canonPath;
+        include __DIR__ . '/templates/aiims-route.php';
         exit;
     }
-
-    $static_page    = true;
-    $page_canonical = $canonPath;
-    include __DIR__ . '/templates/aiims-route.php';
-    exit;
 }
 
-aiims_404();
+// Fall through to location.php for state/district/service previews or 404 handling under /ambulance/
+include __DIR__ . '/location.php';

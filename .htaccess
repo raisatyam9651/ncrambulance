@@ -1,15 +1,16 @@
+DirectoryIndex index.php index.html
 RewriteEngine On
+
+# Permanent 301 redirects from removed /ambulance-service/ to unified /ambulance/ folder (no 404s)
+RewriteRule ^ambulance-service(?:/index\.php|/)?$ /ambulance/ [R=301,L,NC]
+RewriteRule ^ambulance-service/(.+)/index\.php$ /ambulance/$1/ [R=301,L,NC]
+RewriteRule ^ambulance-service/(.+)$ /ambulance/$1 [R=301,L,NC]
 
 # Dynamic XML sitemap (static pages + location pages + blog)
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
-# Location pages: physical folders (NCR cities + generated states/districts/services) are served directly;
-# preview URLs or aliases fallback to location.php.
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ambulance-service(/.*)?$ location.php [L,QSA]
-
-# District-to-Delhi AIIMS route pages: physical folders served directly; aliases fallback to ambulance.php.
+# Unified /ambulance/ fallback: physical folders are served directly; previews (?preview=1) and
+# legacy corridor aliases fallback cleanly to ambulance.php / location.php.
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ambulance(/.*)?$ ambulance.php [L,QSA]

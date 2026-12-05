@@ -1,12 +1,12 @@
 <?php
 /**
- * Front controller for all generated location pages (see .htaccess):
- *   /ambulance-service/                               india index
- *   /ambulance-service/{state}/                       state hub
- *   /ambulance-service/{state}/{service}/             service across a state
- *   /ambulance-service/{state}/{district}/            district page
- *   /ambulance-service/{state}/{district}/{service}/  service in a district
- * Legacy hand-built folders (delhi, noida, gurgaon …) are real directories and are served directly by Apache.
+ * Unified location fallback controller under /ambulance/:
+ *   /ambulance/                               india + outstation index
+ *   /ambulance/{state}/                       state hub
+ *   /ambulance/{state}/{service}/             service across a state
+ *   /ambulance/{state}/{district}/            district page
+ *   /ambulance/{state}/{district}/{service}/  service in a district
+ * Physical folders take priority directly on disk; this fallback handles ?preview=1 or missing slashes.
  */
 require_once __DIR__ . '/inc/partials.php';
 
@@ -22,7 +22,7 @@ if ($reqPath !== $canonPath) {
     exit;
 }
 
-$path  = trim(substr($canonPath, strlen('/ambulance-service')), '/');
+$path  = trim(substr($canonPath, strlen('/ambulance')), '/');
 $parts = $path === '' ? [] : explode('/', $path);
 $SVC   = loc_services();
 
@@ -35,7 +35,7 @@ function loc_404() {
     $page_robots = 'noindex, follow';
     $page_schema = [];
     include __DIR__ . '/header.php';
-    echo '<main class="lp-section"><div class="lp-wrap"><h1 class="lp-h1">Page not found</h1><p class="lp-p">We may not have a page for this location yet, but our helpline can still help. Call <a href="tel:' . PHONE_TEL . '">' . e(PHONE_DISPLAY) . '</a> or <a href="/ambulance-service/">browse all locations</a>.</p></div></main>';
+    echo '<main class="lp-section"><div class="lp-wrap"><h1 class="lp-h1">Page not found</h1><p class="lp-p">We may not have a page for this location yet, but our helpline can still help. Call <a href="tel:' . PHONE_TEL . '">' . e(PHONE_DISPLAY) . '</a> or <a href="/ambulance/">browse all locations</a>.</p></div></main>';
     include __DIR__ . '/footer.php';
     exit;
 }

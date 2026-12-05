@@ -76,16 +76,16 @@ function loc_label($d) {
 }
 
 // ------------------------------------------------------------------ URLs (always with trailing slash)
-function url_india() { return '/ambulance-service/'; }
+function url_india() { return '/ambulance/'; }
 function url_state($s) {
-    return $s['state_override'] ?? '/ambulance-service/' . $s['slug'] . '/';
+    return $s['state_override'] ?? '/ambulance/' . $s['slug'] . '/';
 }
 function url_district($s, $d) {
-    return $s['override'][$d['slug']] ?? '/ambulance-service/' . $s['slug'] . '/' . $d['slug'] . '/';
+    return $s['override'][$d['slug']] ?? '/ambulance/' . $s['slug'] . '/' . $d['slug'] . '/';
 }
-function url_state_service($s, $svcSlug) { return '/ambulance-service/' . $s['slug'] . '/' . $svcSlug . '/'; }
+function url_state_service($s, $svcSlug) { return '/ambulance/' . $s['slug'] . '/' . $svcSlug . '/'; }
 function url_district_service($s, $d, $svcSlug) {
-    return '/ambulance-service/' . $s['slug'] . '/' . $d['slug'] . '/' . $svcSlug . '/';
+    return '/ambulance/' . $s['slug'] . '/' . $d['slug'] . '/' . $svcSlug . '/';
 }
 function abs_url($path) { return SITE_URL . $path; }
 
@@ -178,9 +178,9 @@ function loc_areas_default() {
         $links[] = ['href' => url_state($s), 'text' => 'Ambulance Service in ' . $s['name'], 'current' => false];
     }
     foreach ([
-        ['/ambulance-service/delhi/', 'Delhi'], ['/ambulance-service/noida/', 'Noida'], ['/ambulance-service/greater-noida/', 'Greater Noida'],
-        ['/ambulance-service/ghaziabad/', 'Ghaziabad'], ['/ambulance-service/gurgaon/', 'Gurgaon'], ['/ambulance-service/faridabad/', 'Faridabad'],
-        ['/ambulance-service/delhi/dwarka/', 'Dwarka'],
+        ['/ambulance/delhi/', 'Delhi'], ['/ambulance/noida/', 'Noida'], ['/ambulance/greater-noida/', 'Greater Noida'],
+        ['/ambulance/ghaziabad/', 'Ghaziabad'], ['/ambulance/gurgaon/', 'Gurgaon'], ['/ambulance/faridabad/', 'Faridabad'],
+        ['/ambulance/delhi/dwarka/', 'Dwarka'],
     ] as [$h, $t]) {
         $links[] = ['href' => $h, 'text' => 'Ambulance Service in ' . $t, 'current' => false];
     }

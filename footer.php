@@ -35,17 +35,18 @@ $AREAS = $GLOBALS['AREAS'] ?? (isset($areas_state) ? loc_areas_for_state($areas_
       <div>
         <h3 class="ftr-col-title">Service Areas</h3>
         <ul class="ftr-list">
-          <li><a href="/ambulance-service/delhi/" class="foot-link">Delhi</a></li>
-          <li><a href="/ambulance-service/gurgaon/" class="foot-link">Gurgaon</a></li>
-          <li><a href="/ambulance-service/noida/" class="foot-link">Noida</a></li>
-          <li><a href="/ambulance-service/ghaziabad/" class="foot-link">Ghaziabad</a></li>
-          <li><a href="/ambulance-service/faridabad/" class="foot-link">Faridabad</a></li>
-          <li><a href="/ambulance-service/greater-noida/" class="foot-link">Greater Noida</a></li>
+          <li><a href="/ambulance/delhi/" class="foot-link">Delhi</a></li>
+          <li><a href="/ambulance/gurgaon/" class="foot-link">Gurgaon</a></li>
+          <li><a href="/ambulance/noida/" class="foot-link">Noida</a></li>
+          <li><a href="/ambulance/ghaziabad/" class="foot-link">Ghaziabad</a></li>
+          <li><a href="/ambulance/faridabad/" class="foot-link">Faridabad</a></li>
+          <li><a href="/ambulance/greater-noida/" class="foot-link">Greater Noida</a></li>
 <?php foreach (loc_published_states() as $_s): ?>
           <li><a href="<?= url_state($_s) ?>" class="foot-link"><?= e($_s['name']) ?></a></li>
 <?php endforeach; ?>
-          <li><a href="/ambulance/" class="foot-link">Outstation to Delhi (UP, Bihar, JH)</a></li>
-          <li><a href="/ambulance-service/" class="foot-link ftr-all-loc">All locations &rarr;</a></li>
+          <li><a href="/ambulance/bihar/" class="foot-link">Bihar to Delhi</a></li>
+          <li><a href="/ambulance/jharkhand/" class="foot-link">Jharkhand to Delhi</a></li>
+          <li><a href="/ambulance/" class="foot-link ftr-all-loc">All locations &rarr;</a></li>
         </ul>
       </div>
 

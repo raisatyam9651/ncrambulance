@@ -111,6 +111,8 @@ function schema_webpage($path, $title, $desc, $type = 'WebPage', $imagePath = '/
         'inLanguage' => 'en-IN',
         'isPartOf'   => ['@id' => SITE_URL . '/#website'],
         'about'      => ['@id' => SITE_URL . '/#organization'],
+        'author'     => ['@id' => SITE_URL . '/#organization'],
+        'publisher'  => ['@id' => SITE_URL . '/#organization'],
     ];
     if ($imagePath !== '') {
         $page['primaryImageOfPage'] = [

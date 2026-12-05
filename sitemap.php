@@ -28,17 +28,17 @@ $maxMtime = function (array $files) {
 $sharedDate = $maxMtime(['config.php', 'header.php', 'footer.php', 'inc/schema.php', 'inc/partials.php']);
 $pageDate   = fn($f) => max($sharedDate, $maxMtime([$f]));
 
-// 1. Static & legacy NCR pages
+// 1. Static & legacy NCR pages (moved under /ambulance/)
 $add('/', $pageDate('index.php'), '1.0', '/assets/img/emergency-ambulance.webp');
 foreach (['delhi', 'gurgaon', 'noida', 'ghaziabad', 'faridabad', 'greater-noida', 'delhi/dwarka'] as $p) {
-    $add("/ambulance-service/$p/", $pageDate("ambulance-service/$p/index.php"), '0.9', '/assets/img/emergency-ambulance.webp');
+    $add("/ambulance/$p/", $pageDate("ambulance/$p/index.php"), '0.9', '/assets/img/emergency-ambulance.webp');
 }
 $add('/contact', $pageDate('contact.php'), '0.6');
 foreach (['privacy-policy', 'terms-and-conditions', 'disclaimer'] as $p) {
     $add("/$p.php", $pageDate("$p.php"), '0.3');
 }
 
-// 2. Location pages (/ambulance-service/...) — prefer physical folder index.php mtime when present
+// 2. Location pages (/ambulance/...) — prefer physical folder index.php mtime when present
 $locMod = max($sharedDate, $maxMtime([
     'data/india.php', 'data/services.php', 'data/local/uttar-pradesh.php', 'data/local/haryana.php',
     'inc/locations.php', 'templates/loc-india.php', 'templates/loc-state.php',
@@ -46,10 +46,11 @@ $locMod = max($sharedDate, $maxMtime([
 ]));
 $folderDate = fn($urlPath, $fallback) => max($sharedDate, is_file(__DIR__ . $urlPath . 'index.php') ? date('Y-m-d', filemtime(__DIR__ . $urlPath . 'index.php')) : $fallback);
 $svcs = loc_services();
-$add(url_india(), $folderDate(url_india(), $locMod), '0.8', '/assets/img/emergency-ambulance.webp');
+$add(url_india(), $folderDate(url_india(), $locMod), '0.9', '/assets/img/emergency-ambulance.webp');
 foreach (loc_published_states() as $s) {
     if (loc_is_indexable($s['slug'], 'state')) {
-        $add(url_state($s), $folderDate(url_state($s), $locMod), '0.8', '/assets/img/emergency-ambulance.webp');
+        $prio = $s['slug'] === 'uttar-pradesh' ? '0.9' : '0.8';
+        $add(url_state($s), $folderDate(url_state($s), $locMod), $prio, '/assets/img/emergency-ambulance.webp');
     }
     foreach ($svcs as $slug => $sv) {
         if (loc_is_indexable($s['slug'], 'state-service', null, $slug)) {
@@ -76,7 +77,6 @@ $aiimsMod = max($sharedDate, $maxMtime([
     'data/india.php', 'data/aiims_routes.php', 'inc/aiims.php',
     'templates/aiims-index.php', 'templates/aiims-state.php', 'templates/aiims-route.php',
 ]));
-$add(aiims_url_index(), $folderDate(aiims_url_index(), $aiimsMod), '0.9', '/assets/img/icu-ambulance.webp');
 foreach (AIIMS_STATES as $stSlug) {
     $su = aiims_url_state($stSlug);
     $add($su, $folderDate($su, $aiimsMod), '0.9', '/assets/img/icu-ambulance.webp');
