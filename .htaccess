@@ -16,7 +16,7 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ambulance(/.*)?$ ambulance.php [L,QSA]
 
 # Keep internal helper folders private
-RewriteRule ^(data|inc|templates)/ - [F,L]
+RewriteRule ^(data|inc|templates|blog/_inc|blog/_queue)/ - [F,L]
 
 # Extensionless URLs: /contact -> contact.php
 RewriteCond %{REQUEST_FILENAME} !-d

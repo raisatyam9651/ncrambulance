@@ -40,6 +40,8 @@ const BLOG_LINKS = [
   'neonatal'          => '/#types',
   'patient-transfer'  => '/#services',
   'hospital-transfer' => '/#services',
+  'air-ambulance'     => '/#services',
+  'mortuary'          => '/#services',
   'ambulance-types'   => '/#types',
   'book'              => '/#book',
   'contact'           => '/contact',
@@ -67,6 +69,8 @@ const BLOG_SERVICES = [
   'hospital-transfer' => ['Hospital-to-Hospital Transfer', 'Planned shifting between hospitals anywhere in Delhi NCR with the right level of care.'],
   'book'              => ['Book an Ambulance Online', 'Share pickup and drop details and our team calls you back. For emergencies, call directly.'],
   'contact'           => ['24/7 Ambulance Helpline', 'Talk to our dispatch team any time of the day or night for advice and bookings.'],
+  'air-ambulance'     => ['Air & Airport Ambulance Transfer', 'Coordinated bed-to-bed ICU ground ambulance transfer connecting hospitals with Delhi Airport and air ambulance charters.'],
+  'mortuary'          => ['Mortuary & Freezer Box Ambulance', 'Respectful dead body and freezer-box transport from hospitals or homes, locally and across state borders.'],
 ];
 
 const BLOG_LOCATIONS = [

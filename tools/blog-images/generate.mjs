@@ -27,9 +27,11 @@ mkdirSync(outDir, { recursive: true });
 
 const args = process.argv.slice(2);
 const force = args.includes('--force');
+const includeQueue = args.includes('--include-queue');
 const only = (args.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
 
-const data = JSON.parse(execFileSync('php', [join(here, 'export-posts.php')], { encoding: 'utf8' }));
+const exportArgs = [join(here, 'export-posts.php'), ...(includeQueue ? ['--include-queue'] : [])];
+const data = JSON.parse(execFileSync('php', exportArgs, { encoding: 'utf8' }));
 const PHONE = data.phone;
 const BRAND = data.brand;
 
