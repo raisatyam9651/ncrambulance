@@ -17,10 +17,10 @@ if (is_file(dirname(__DIR__, 2) . '/config.php')) {
 }
 defined('SITE_URL')        || define('SITE_URL', 'https://' . ($_SERVER['HTTP_HOST'] ?? 'localhost'));
 defined('BRAND')           || define('BRAND', 'NCR Ambulance');
-defined('PHONE_NUMBER')    || define('PHONE_NUMBER', '9911002994');
-defined('PHONE_DISPLAY')   || define('PHONE_DISPLAY', '+91 99110 02994');
-defined('PHONE_TEL')       || define('PHONE_TEL', '+919911002994');
-defined('WHATSAPP_DIGITS') || define('WHATSAPP_DIGITS', '919911002994');
+defined('PHONE_NUMBER')    || define('PHONE_NUMBER', '7317564794');
+defined('PHONE_DISPLAY')   || define('PHONE_DISPLAY', '+91 7317564794');
+defined('PHONE_TEL')       || define('PHONE_TEL', '+917317564794');
+defined('WHATSAPP_DIGITS') || define('WHATSAPP_DIGITS', '917317564794');
 
 define('BLOG_PHONE', PHONE_DISPLAY);
 define('BLOG_TEL', 'tel:' . PHONE_TEL);

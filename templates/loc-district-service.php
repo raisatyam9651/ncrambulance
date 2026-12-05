@@ -24,7 +24,7 @@ $lead = loc_pick($seed, [
 $localAreas = $D['local']['areas'] ?? [];
 $areaSnippet = $localAreas ? ' Areas: ' . implode(', ', array_slice($localAreas, 0, 2)) . '.' : '';
 
-$page_title    = "$svName in $label - " . PHONE_NUMBER . " | 24/7";
+$page_title    = "$svName in $label - " . PHONE_NUMBER;
 $page_desc     = "24/7 $svName in $name, {$S['name']}. Call or WhatsApp " . PHONE_DISPLAY . " for fast dispatch, trained crew & fare confirmed on call.$areaSnippet";
 $page_tagline  = "$svName · $name";
 $page_og_image = $sv['image'];
@@ -79,9 +79,9 @@ include __DIR__ . '/../header.php';
         <?php if ($localAreas): ?><li><?= ICON_PIN ?><span><strong>Local areas &amp; towns covered:</strong> <?= e(implode(', ', $localAreas)) ?>.</span></li><?php endif; ?>
         <li><?= ICON_HOSP ?><span><strong>Common destinations:</strong> <?= e(loc_join($hubs)) ?>.</span></li>
         <?php if ($D['airport']): ?><li><?= ICON_PLANE ?><span><strong>Nearest airport<?= $isAir ? ' for the medical flight' : '' ?>:</strong> <?= e($D['airport']) ?><?= $isAir ? ' — we coordinate the ground ambulance from ' . e($name) . ' to the aircraft and from the destination airport to the receiving hospital.' : '.' ?></span></li><?php endif; ?>
-        <li><?= ICON_PIN ?><span><strong><?= e($svName) ?> in nearby districts:</strong> <?php $i = 0; foreach ($nearby as $n): ?><?= $i++ ? ', ' : '' ?><a href="<?= e(url_district_service($S, $n, $svcSlug)) ?>" style="color:var(--purple-700);font-weight:600"><?= e($n['name']) ?></a><?php endforeach; ?>.</span></li>
+        <li><?= ICON_PIN ?><span><strong><?= e($svName) ?> in nearby districts:</strong> <?php $i = 0; foreach ($nearby as $n): ?><?= $i++ ? ', ' : '' ?><a href="<?= e(url_district_service($S, $n, $svcSlug)) ?>" class="lp-link--med"><?= e($n['name']) ?></a><?php endforeach; ?>.</span></li>
       </ul>
-      <p class="lp-p">Also see: <a href="<?= e(url_district($S, $D)) ?>" style="color:var(--purple-700);font-weight:700">all ambulance services in <?= e($name) ?></a> · <a href="<?= e(url_state_service($S, $svcSlug)) ?>" style="color:var(--purple-700);font-weight:700"><?= e($svName) ?> in <?= e($S['name']) ?></a></p>
+      <p class="lp-p">Also see: <a href="<?= e(url_district($S, $D)) ?>" class="lp-link">all ambulance services in <?= e($name) ?></a> · <a href="<?= e(url_state_service($S, $svcSlug)) ?>" class="lp-link"><?= e($svName) ?> in <?= e($S['name']) ?></a></p>
       <?= p_disclaimer() ?>
     </div>
   </div>

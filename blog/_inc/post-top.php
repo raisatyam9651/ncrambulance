@@ -74,8 +74,8 @@ $page_schema    = $schema;
 
 include dirname(blog_dir()) . '/header.php';
 ?>
-<link rel="stylesheet" href="/assets/css/blog.css">
-<main class="bp" style="--cat:<?= $cat['color'] ?>;--cat-tint:<?= $cat['tint'] ?>">
+<link rel="stylesheet" href="/assets/css/blog.css?v=<?= filemtime(blog_dir() . '/../assets/css/blog.css') ?>">
+<main class="bp" data-cat="<?= blog_e(isset(BLOG_CATEGORIES[$post['category']]) ? $post['category'] : key(BLOG_CATEGORIES)) ?>">
   <section class="bp-hero">
     <div class="bp-wrap bp-hero__grid">
       <div class="bp-hero__text">
@@ -99,7 +99,7 @@ include dirname(blog_dir()) . '/header.php';
       <div class="bp-alert" role="note">
         <span class="bp-alert__icon"><?= blog_icon('alert', 22) ?></span>
         <p><strong>Is this happening right now?</strong> Call for help first: dial <a href="tel:112">112</a> or our 24/7 ambulance helpline <a href="<?= BLOG_TEL ?>"><?= blog_e(BLOG_PHONE) ?></a>. Put the phone on speaker and follow the steps below while you wait.</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <div class="bp-alert__actions">
           <a class="bp-btn bp-btn--red bp-alert__btn" href="<?= BLOG_TEL ?>"><?= blog_icon('phone', 18) ?> Call Ambulance</a>
           <a class="bp-btn bp-btn--ghost bp-alert__btn" href="<?= BLOG_WA ?>" target="_blank" rel="noopener"><?= blog_icon('wa', 18) ?> WhatsApp</a>
         </div>

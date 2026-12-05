@@ -107,8 +107,8 @@ $services = $post['services'] ?? ['emergency'];
       <section class="bp-related" aria-labelledby="related-guides">
         <h2 id="related-guides">Related first-aid guides</h2>
         <div class="bp-cards">
-          <?php foreach ($related as $r): $rc = BLOG_CATEGORIES[$r['category']] ?? reset(BLOG_CATEGORIES); ?>
-          <a class="bp-card" href="<?= post_url($r['slug']) ?>" style="--cat:<?= $rc['color'] ?>">
+          <?php foreach ($related as $r): $rcKey = isset(BLOG_CATEGORIES[$r['category']]) ? $r['category'] : key(BLOG_CATEGORIES); $rc = BLOG_CATEGORIES[$rcKey]; ?>
+          <a class="bp-card" href="<?= post_url($r['slug']) ?>" data-cat="<?= blog_e($rcKey) ?>">
             <img src="<?= post_image($r['slug']) ?>" width="1200" height="630" loading="lazy" decoding="async" alt="<?= blog_e($r['image_alt'] ?? $r['title']) ?>">
             <span class="bp-card__body">
               <span class="bp-card__cat"><?= blog_e($rc['name']) ?></span>

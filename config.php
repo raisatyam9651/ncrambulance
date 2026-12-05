@@ -10,10 +10,10 @@ define('SITE_CONFIG_LOADED', true);
 define('SITE_URL', 'https://ncrambulance.in');
 
 define('BRAND', 'NCR Ambulance');
-define('PHONE_NUMBER', '9911002994');
-define('PHONE_DISPLAY', '+91 99110 02994');
-define('PHONE_TEL', '+919911002994');
-define('WHATSAPP_DIGITS', '919911002994');
+define('PHONE_NUMBER', '7317564794');
+define('PHONE_DISPLAY', '+91 7317564794');
+define('PHONE_TEL', '+917317564794');
+define('WHATSAPP_DIGITS', '917317564794');
 define('BUSINESS_ADDRESS', 'Ground Floor, SupremeWork Co-working Space, Plot No. 84, Institutional Area, Sector 32, Gurugram, Haryana 122001');
 
 /**

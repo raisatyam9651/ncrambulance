@@ -1,15 +1,15 @@
 <?php
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/inc/partials.php';
-$page_title = 'Privacy Policy - 9911002994 | ' . BRAND;
-$page_desc = 'Privacy Policy for ' . BRAND . ' 24/7 ambulance helpline (+91 99110 02994). Learn how we collect, use and protect details shared when booking an ambulance.';
+$page_title = 'Privacy Policy - 7317564794';
+$page_desc = 'Privacy Policy for ' . BRAND . ' 24/7 ambulance helpline (+91 7317564794). Learn how we collect, use and protect details shared when booking an ambulance.';
 $page_canonical = '/privacy-policy.php';
 p_crumbs([['Home', '/'], ['Privacy Policy', '/privacy-policy.php']], $_crumbs);
 $page_schema = [schema_webpage('/privacy-policy.php', $page_title, $page_desc), $_crumbs];
 include __DIR__ . '/header.php';
 ?>
-<main style='background:var(--canvas);padding:clamp(120px,10vw,160px) clamp(20px,5vw,64px);max-width:800px;margin:0 auto'>
-  <a href="/" class="back-btn">&larr; Back to Home</a>
+<main class="legal-main">
+  <a href="/" class="back-btn back-btn--top">&larr; Back to Home</a>
   
   <h1>Privacy Policy & Disclaimer</h1>
 
@@ -45,6 +45,6 @@ include __DIR__ . '/header.php';
   <h2>7. Contact Us</h2>
   <p>If you have any questions or concerns about this Privacy Policy, please contact us via the contact methods listed on our homepage.</p>
 
-  <a href="/" class="back-btn">&larr; Back to Home</a>
+  <a href="/" class="back-btn back-btn--bottom">&larr; Back to Home</a>
 </main>
 <?php include __DIR__ . '/footer.php'; ?>

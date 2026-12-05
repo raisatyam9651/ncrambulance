@@ -207,3 +207,16 @@
 @media (prefers-reduced-motion: reduce) {
   .bp-btn, .bp-card, .bp-service { transition: none; }
 }
+
+/* ---------- Category Themes & Utility Overrides ---------- */
+[data-cat="heart-breathing"]     { --cat: #DC2626; --cat-tint: #FEF2F2; }
+[data-cat="brain"]               { --cat: #7C3AED; --cat-tint: #F5F3FF; }
+[data-cat="accidents-injuries"]  { --cat: #EA580C; --cat-tint: #FFF7ED; }
+[data-cat="medical-emergencies"] { --cat: #0369A1; --cat-tint: #F0F9FF; }
+[data-cat="be-prepared"]         { --cat: #047857; --cat-tint: #ECFDF5; }
+
+.bp-pill--library { --cat: #7C3AED; --cat-tint: #F5F3FF; }
+.bp-alert__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+#start-here { --cat: #DC2626; }
+.bi-bottom .bp-cta { margin: 0; }
+

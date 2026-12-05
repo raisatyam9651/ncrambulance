@@ -4,8 +4,8 @@ $live = loc_published_states();
 $wa   = 'Hi, I need an ambulance';
 $url  = url_india();
 
-$page_title   = 'Ambulance Service in India - 9911002994 | 24/7 ICU';
-$page_desc    = '24/7 Ambulance Service across Delhi NCR, ' . implode(', ', array_map(fn($s) => $s['name'], $live)) . '. Call or WhatsApp +91 99110 02994 for emergency, ICU, cardiac & air ambulance.';
+$page_title   = 'Ambulance Service in India - 7317564794';
+$page_desc    = '24/7 Ambulance Service across Delhi NCR, ' . implode(', ', array_map(fn($s) => $s['name'], $live)) . '. Call or WhatsApp +91 7317564794 for emergency, ICU, cardiac & air ambulance.';
 $page_tagline = '24/7 Ambulance · Locations';
 
 $ncr = [

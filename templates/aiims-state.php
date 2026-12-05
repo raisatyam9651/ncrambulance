@@ -7,7 +7,7 @@ $url    = aiims_url_state($stateSlug);
 $wa     = "Hi, I need an ambulance from $st to Delhi hospital";
 $meta   = aiims_data();
 
-$page_title    = "$st to Delhi Ambulance - " . PHONE_NUMBER . " | AIIMS & ICU";
+$page_title    = "$st to Delhi Ambulance - " . PHONE_NUMBER;
 $page_desc     = "24/7 $st to Delhi Ambulance (all $count districts). Call or WhatsApp " . PHONE_DISPLAY . " for ICU, ventilator & air ambulance to AIIMS, Safdarjung, RML & Medanta.";
 $page_tagline  = "$st → Delhi NCR";
 $page_og_image = '/assets/img/icu-ambulance.webp';
@@ -100,8 +100,8 @@ include __DIR__ . '/../header.php';
       <?php foreach ($meta['delhi_hospitals'] as $h): ?>
         <div class="lp-panel">
           <h3 class="lp-h3"><?= e($h['name']) ?></h3>
-          <p class="lp-note" style="margin-top:6px;font-weight:700;color:var(--purple-700)"><?= e($h['area']) ?></p>
-          <p class="lp-p" style="margin-top:10px;font-size:14.5px"><?= e($h['note']) ?></p>
+          <p class="lp-note lp-hosp-area"><?= e($h['area']) ?></p>
+          <p class="lp-p lp-hosp-note"><?= e($h['note']) ?></p>
         </div>
       <?php endforeach; ?>
     </div>

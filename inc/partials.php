@@ -112,12 +112,12 @@ function p_faq(array $faqs, &$schema_out) {
 
 function p_cta_band($place, $waText, $tight = true) {
     ob_start(); ?>
-<section class="lp-section"<?= $tight ? ' style="padding-top:0"' : '' ?>>
+<section class="lp-section<?= $tight ? ' lp-section--tight' : '' ?>">
   <div class="lp-wrap">
     <div class="lp-band">
       <div>
-        <span class="lp-live" style="background:rgba(255,255,255,.10);color:#fff"><i style="background:#EF4444"></i>Emergency desk</span>
-        <h2 style="margin-top:18px">Need an ambulance in <?= e($place) ?> right now?</h2>
+        <span class="lp-live lp-live--dark"><i></i>Emergency desk</span>
+        <h2 class="lp-band-h2">Need an ambulance in <?= e($place) ?> right now?</h2>
         <p>Call the 24/7 helpline. We will confirm the nearest suitable ambulance and share the driver's details with you.</p>
         <?= p_ctas($waText) ?>
       </div>

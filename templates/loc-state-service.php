@@ -8,7 +8,7 @@ $count  = count($S['districts']);
 $wa     = "Hi, I need $an $svName in $st";
 $url    = url_state_service($S, $svcSlug);
 
-$page_title    = "$svName in $st - " . PHONE_NUMBER . " | 24/7";
+$page_title    = "$svName in $st - " . PHONE_NUMBER;
 $page_desc     = "24/7 $svName in $st (all $count districts). Call or WhatsApp " . PHONE_DISPLAY . " for fast dispatch, trained crew & fare confirmed on call.";
 $page_tagline  = "$svName · $st";
 $page_og_image = $sv['image'];

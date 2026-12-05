@@ -26,7 +26,7 @@ $body = loc_pick($seed . 'b', [
 $localAreas = $D['local']['areas'] ?? [];
 $areaSnippet = $localAreas ? ' Areas: ' . implode(', ', array_slice($localAreas, 0, 2)) . '.' : '';
 
-$page_title   = "Ambulance Service in $label - " . PHONE_NUMBER . " | 24/7 ICU";
+$page_title   = "Ambulance Service in $label - " . PHONE_NUMBER;
 $page_desc    = "24/7 Ambulance Service in $name, {$S['name']}. Call or WhatsApp " . PHONE_DISPLAY . " for emergency, ICU, ALS, BLS, cardiac & ventilator ambulances.$areaSnippet";
 $page_tagline = "24/7 Ambulance · $name";
 $page_og_image = '/assets/img/emergency-ambulance.webp';
@@ -79,9 +79,9 @@ include __DIR__ . '/../header.php';
         <li><?= ICON_MAP ?><span><strong><?= e($name) ?> district</strong><?= $D['division'] ? ' is part of the ' . e($D['division']) . ' division of ' . e($S['name']) : ', ' . e($S['name']) ?><?= $D['hq'] ? '; district headquarters: ' . e($D['hq']) : '' ?>.</span></li>
         <li><?= ICON_HOSP ?><span><strong>Referral centres for specialist care:</strong> <?= e(loc_join($hubs)) ?>.</span></li>
         <?php if ($D['airport']): ?><li><?= ICON_PLANE ?><span><strong>Air ambulance:</strong> ground ambulance from <?= e($name) ?> to the nearest airport (<?= e($D['airport']) ?>), then a medical flight to the destination city.</span></li><?php endif; ?>
-        <li><?= ICON_PIN ?><span><strong>Nearby districts we also cover:</strong> <?php $i = 0; foreach ($nearby as $n): ?><?= $i++ ? ', ' : '' ?><a href="<?= e(url_district($S, $n)) ?>" style="color:var(--purple-700);font-weight:600"><?= e($n['name']) ?></a><?php endforeach; ?>.</span></li>
+        <li><?= ICON_PIN ?><span><strong>Nearby districts we also cover:</strong> <?php $i = 0; foreach ($nearby as $n): ?><?= $i++ ? ', ' : '' ?><a href="<?= e(url_district($S, $n)) ?>" class="lp-link--med"><?= e($n['name']) ?></a><?php endforeach; ?>.</span></li>
         <?php if ($S['slug'] === 'uttar-pradesh'): require_once __DIR__ . '/../inc/aiims.php'; $_aiims = aiims_routes_for_state('uttar-pradesh')[$D['slug']] ?? null; if ($_aiims): ?>
-        <li><?= ICON_HOSP ?><span><strong>Delhi hospital transfer:</strong> <a href="<?= e($_aiims['url']) ?>" style="color:var(--purple-700);font-weight:700"><?= e($_aiims['city']) ?> to Delhi Ambulance</a> (AIIMS, Safdarjung, RML, Ganga Ram, Apollo, Max &amp; Medanta).</span></li>
+        <li><?= ICON_HOSP ?><span><strong>Delhi hospital transfer:</strong> <a href="<?= e($_aiims['url']) ?>" class="lp-link"><?= e($_aiims['city']) ?> to Delhi Ambulance</a> (AIIMS, Safdarjung, RML, Ganga Ram, Apollo, Max &amp; Medanta).</span></li>
         <?php endif; endif; ?>
       </ul>
       <?= p_disclaimer() ?>
@@ -96,7 +96,7 @@ include __DIR__ . '/../header.php';
       <span class="lp-eyebrow">Local guide</span>
       <h2 class="lp-h2">Areas we cover in <?= e($name) ?></h2>
       <?php foreach ((array)($L['about'] ?? []) as $para): ?><p class="lp-p"><?= e($para) ?></p><?php endforeach; ?>
-      <?php if (!empty($L['areas'])): ?><ul class="lp-links" style="margin-top:20px"><?php foreach ($L['areas'] as $a): ?><li><a href="tel:<?= PHONE_TEL ?>" title="Call for an ambulance in <?= e($a) ?>">Ambulance in <?= e($a) ?></a></li><?php endforeach; ?></ul><?php endif; ?>
+      <?php if (!empty($L['areas'])): ?><ul class="lp-links lp-links--spaced"><?php foreach ($L['areas'] as $a): ?><li><a href="tel:<?= PHONE_TEL ?>" title="Call for an ambulance in <?= e($a) ?>">Ambulance in <?= e($a) ?></a></li><?php endforeach; ?></ul><?php endif; ?>
     </div>
     <?php if (!empty($L['hospitals'])): ?>
     <div class="lp-panel">
