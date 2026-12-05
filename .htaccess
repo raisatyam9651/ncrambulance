@@ -3,18 +3,16 @@ RewriteEngine On
 # Dynamic XML sitemap (static pages + location pages + blog)
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
-# Location pages. Real folders (legacy NCR pages such as /ambulance-service/noida/) are served as-is;
-# everything else under /ambulance-service/ is rendered by location.php from data/india.php.
-RewriteRule ^ambulance-service/?$ location.php [L,QSA]
+# Location pages: physical folders (NCR cities + generated states/districts/services) are served directly;
+# preview URLs or aliases fallback to location.php.
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ambulance-service/.+$ location.php [L,QSA]
+RewriteRule ^ambulance-service(/.*)?$ location.php [L,QSA]
 
-# District-to-Delhi AIIMS route pages (UP, Bihar, Jharkhand) under /ambulance/
-RewriteRule ^ambulance/?$ ambulance.php [L,QSA]
+# District-to-Delhi AIIMS route pages: physical folders served directly; aliases fallback to ambulance.php.
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ambulance/.+$ ambulance.php [L,QSA]
+RewriteRule ^ambulance(/.*)?$ ambulance.php [L,QSA]
 
 # Keep internal helper folders private
 RewriteRule ^(data|inc|templates)/ - [F,L]

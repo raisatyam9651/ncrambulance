@@ -38,30 +38,34 @@ foreach (['privacy-policy', 'terms-and-conditions', 'disclaimer'] as $p) {
     $add("/$p.php", $pageDate("$p.php"), '0.3');
 }
 
-// 2. Generated location pages (/ambulance-service/...)
+// 2. Location pages (/ambulance-service/...) — prefer physical folder index.php mtime when present
 $locMod = max($sharedDate, $maxMtime([
     'data/india.php', 'data/services.php', 'data/local/uttar-pradesh.php', 'data/local/haryana.php',
     'inc/locations.php', 'templates/loc-india.php', 'templates/loc-state.php',
     'templates/loc-state-service.php', 'templates/loc-district.php', 'templates/loc-district-service.php',
 ]));
+$folderDate = fn($urlPath, $fallback) => max($sharedDate, is_file(__DIR__ . $urlPath . 'index.php') ? date('Y-m-d', filemtime(__DIR__ . $urlPath . 'index.php')) : $fallback);
 $svcs = loc_services();
-$add(url_india(), $locMod, '0.8', '/assets/img/emergency-ambulance.webp');
+$add(url_india(), $folderDate(url_india(), $locMod), '0.8', '/assets/img/emergency-ambulance.webp');
 foreach (loc_published_states() as $s) {
     if (loc_is_indexable($s['slug'], 'state')) {
-        $add(url_state($s), $locMod, '0.8', '/assets/img/emergency-ambulance.webp');
+        $add(url_state($s), $folderDate(url_state($s), $locMod), '0.8', '/assets/img/emergency-ambulance.webp');
     }
     foreach ($svcs as $slug => $sv) {
         if (loc_is_indexable($s['slug'], 'state-service', null, $slug)) {
-            $add(url_state_service($s, $slug), $locMod, '0.6', $sv['image'] ?? null);
+            $u = url_state_service($s, $slug);
+            $add($u, $folderDate($u, $locMod), '0.6', $sv['image'] ?? null);
         }
     }
     foreach ($s['districts'] as $d) {
         if (loc_is_indexable($s['slug'], 'district', $d['slug'])) {
-            $add(url_district($s, $d), $locMod, '0.7', '/assets/img/emergency-ambulance.webp');
+            $u = url_district($s, $d);
+            $add($u, $folderDate($u, $locMod), '0.7', '/assets/img/emergency-ambulance.webp');
         }
         foreach ($svcs as $slug => $sv) {
             if (loc_is_indexable($s['slug'], 'district-service', $d['slug'], $slug)) {
-                $add(url_district_service($s, $d, $slug), $locMod, '0.5', $sv['image'] ?? null);
+                $u = url_district_service($s, $d, $slug);
+                $add($u, $folderDate($u, $locMod), '0.5', $sv['image'] ?? null);
             }
         }
     }
@@ -72,11 +76,12 @@ $aiimsMod = max($sharedDate, $maxMtime([
     'data/india.php', 'data/aiims_routes.php', 'inc/aiims.php',
     'templates/aiims-index.php', 'templates/aiims-state.php', 'templates/aiims-route.php',
 ]));
-$add(aiims_url_index(), $aiimsMod, '0.9', '/assets/img/icu-ambulance.webp');
+$add(aiims_url_index(), $folderDate(aiims_url_index(), $aiimsMod), '0.9', '/assets/img/icu-ambulance.webp');
 foreach (AIIMS_STATES as $stSlug) {
-    $add(aiims_url_state($stSlug), $aiimsMod, '0.9', '/assets/img/icu-ambulance.webp');
+    $su = aiims_url_state($stSlug);
+    $add($su, $folderDate($su, $aiimsMod), '0.9', '/assets/img/icu-ambulance.webp');
     foreach (aiims_routes_for_state($stSlug) as $r) {
-        $add($r['url'], $aiimsMod, '0.8', '/assets/img/icu-ambulance.webp');
+        $add($r['url'], $folderDate($r['url'], $aiimsMod), '0.8', '/assets/img/icu-ambulance.webp');
     }
 }
 
