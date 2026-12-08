@@ -1,0 +1,122 @@
+<?php
+/**
+ * Builds data/release-schedule.php: which 8-day batch each new location page is released (noindex removed) in.
+ *
+ *   php tools/location-pages/schedule.php            write / extend the schedule
+ *   php tools/location-pages/schedule.php --report   print batch sizes and dates only
+ *
+ * Stable: pages already in the schedule keep their batch. Pages added later (new districts, new states)
+ * are appended to the next batches that are still in the future, so a released page never goes back to noindex.
+ *
+ * Order (plan.php phases decide the state order inside each tier):
+ *   1. state hubs            2. priority districts           — together form batch 1
+ *   3. state × service pages 4. other districts               5. priority district × service
+ *   6. other district × service
+ * A district's 8 service pages always travel together.
+ */
+if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
+require __DIR__ . '/../../inc/locations.php';
+$plan = require __DIR__ . '/plan.php';
+
+const BATCH_CAP = 400;            // pages per batch after batch 1
+$root   = __DIR__ . '/../..';
+$out    = $root . '/data/release-schedule.php';
+$report = in_array('--report', $argv, true);
+$svcN   = count(loc_services());
+
+// Hubs that already exist as indexed hand-built pages (to-Delhi route hubs, the Delhi city page).
+$liveHubs = ['bihar', 'jharkhand', 'delhi'];
+
+$existing = is_file($out) ? require $out : [];
+$S = $existing;
+
+// State order: plan phases first, then any other published state alphabetically.
+$order = [];
+foreach ($plan['phases'] as $ph) foreach ($ph['states'] as $sl) $order[] = $sl;
+foreach (array_keys(loc_states()) as $sl) if (!in_array($sl, $order, true)) $order[] = $sl;
+$order = array_values(array_filter(array_unique($order), fn($sl) => loc_is_published($sl) && loc_state($sl)));
+
+$legacy = fn($sl) => in_array($sl, LEGACY_INDEXED_STATES, true);
+$prio   = fn($sl, $ds) => in_array($ds, $plan['priority'][$sl] ?? [], true);
+
+// Units still missing from the schedule: [tier, state, kind, district, pages]
+$units = [];
+foreach ($order as $sl) {
+    $st = loc_state($sl);
+    $single = loc_single_district($st);
+    if (!$legacy($sl)) {
+        if (!isset($S[$sl]['hub'])) {
+            if (in_array($sl, $liveHubs, true)) $S[$sl]['hub'] = 0;
+            else $units[] = [1, $sl, 'hub', null, 1];
+        }
+        if (!isset($S[$sl]['services'])) $units[] = [3, $sl, 'services', null, $svcN];
+    }
+    if ($single) continue;  // district URLs redirect to the hub
+    foreach ($st['districts'] as $ds => $d) {
+        if ($legacy($sl) && !isset($S[$sl]['districts'][$ds]) && !in_array($ds, $plan['priority'][$sl] ?? [], true)) continue;
+        if (isset($st['override'][$ds])) continue;
+        $p = $prio($sl, $ds) || $legacy($sl);   // a new district in a legacy state is always priority
+        if (!isset($S[$sl]['districts'][$ds][0])) $units[] = [$p ? 2 : 4, $sl, 'district', $ds, 1];
+        if (!isset($S[$sl]['districts'][$ds][1])) $units[] = [$p ? 5 : 6, $sl, 'dservices', $ds, $svcN];
+    }
+}
+usort($units, fn($a, $b) => $a[0] <=> $b[0] ?: array_search($a[1], $order) <=> array_search($b[1], $order));
+
+// First batch we may still fill: the one after the last released batch.
+$maxBatch = 0;
+foreach ($S as $st) {
+    foreach (['hub', 'services'] as $k) $maxBatch = max($maxBatch, $st[$k] ?? 0);
+    foreach ($st['districts'] ?? [] as $pair) $maxBatch = max($maxBatch, $pair[0] ?? 0, $pair[1] ?? 0);
+}
+$batch = 1;
+while (loc_batch_date($batch) <= loc_today()) $batch++;
+$fresh = !$existing;
+if (!$fresh) $batch = max($batch, $maxBatch);
+$size = [];
+foreach ($S as $sl => $st) {   // pages already assigned, per batch
+    if (isset($st['hub']) && $st['hub']) $size[$st['hub']] = ($size[$st['hub']] ?? 0) + 1;
+    if (!empty($st['services'])) $size[$st['services']] = ($size[$st['services']] ?? 0) + $svcN;
+    foreach ($st['districts'] ?? [] as $pair) {
+        if (!empty($pair[0])) $size[$pair[0]] = ($size[$pair[0]] ?? 0) + 1;
+        if (!empty($pair[1])) $size[$pair[1]] = ($size[$pair[1]] ?? 0) + $svcN;
+    }
+}
+
+foreach ($units as [$tier, $sl, $kind, $ds, $pages]) {
+    // Batch 1 of a fresh schedule = hubs + priority districts only.
+    if ($fresh && $batch === 1 && $tier > 2) $batch = 2;
+    if (!($fresh && $batch === 1) && ($size[$batch] ?? 0) + $pages > BATCH_CAP) $batch++;
+    $size[$batch] = ($size[$batch] ?? 0) + $pages;
+    if ($kind === 'hub')       $S[$sl]['hub'] = $batch;
+    elseif ($kind === 'services') $S[$sl]['services'] = $batch;
+    elseif ($kind === 'district')  $S[$sl]['districts'][$ds][0] = $batch;
+    else                            $S[$sl]['districts'][$ds][1] = $batch;
+}
+
+ksort($size);
+$total = 0;
+foreach ($size as $b => $n) { $total += $n; printf("batch %2d  %s  %4d pages  (cumulative %d)\n", $b, loc_batch_date($b), $n, $total); }
+if ($report) exit;
+
+// Write a compact, diff-friendly PHP file.
+$php = "<?php\n/**\n * Release schedule for staged indexing. GENERATED by tools/location-pages/schedule.php (do not hand-edit\n"
+     . " * batch numbers of released pages). Batch N is released on RELEASE_START + N x RELEASE_EVERY_DAYS days\n"
+     . " * (config.php). 0 = already indexed. Format: state => [hub, services, districts => [slug => [page, services]]].\n */\nreturn [\n";
+foreach ($order as $sl) {
+    if (!isset($S[$sl])) continue;
+    $st = $S[$sl];
+    $php .= "    '$sl' => [";
+    $bits = [];
+    if (isset($st['hub'])) $bits[] = "'hub' => {$st['hub']}";
+    if (isset($st['services'])) $bits[] = "'services' => {$st['services']}";
+    $php .= implode(', ', $bits);
+    if (!empty($st['districts'])) {
+        $php .= ($bits ? ', ' : '') . "'districts' => [\n";
+        foreach ($st['districts'] as $ds => $pair) $php .= "        '$ds' => [" . ($pair[0] ?? 'null') . ', ' . ($pair[1] ?? 'null') . "],\n";
+        $php .= "    ]";
+    }
+    $php .= "],\n";
+}
+$php .= "];\n";
+file_put_contents($out, $php);
+echo "Wrote $out\n";

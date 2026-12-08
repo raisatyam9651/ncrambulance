@@ -9,7 +9,8 @@ $seed       = 'delhi/' . $stateSlug . '/' . $R['d_slug'];
 $wa         = "Hi, I need an ambulance from $fullCity, $st to Delhi hospital";
 $meta       = aiims_data();
 $nearby     = aiims_nearby_routes($stateSlug, $R['d_slug'], 8);
-$local      = $R['district']['local'] ?? [];
+// District local copy belongs to the district page (/ambulance/{state}/{district}/); only UP route pages kept it.
+$local      = $stateSlug === 'uttar-pradesh' ? ($R['district']['local'] ?? []) : [];
 $localAreas = $local['areas'] ?? [];
 
 $lead = loc_pick($seed, [
@@ -116,6 +117,9 @@ include __DIR__ . '/../header.php';
         <li><?= ICON_MAP ?><span><strong>Pickup zone:</strong> Anywhere in <?= e($fullCity) ?>, <?= e($st) ?> — hospital ICUs, nursing homes, homes and nearby tehsils.</span></li>
         <li><?= ICON_HOSP ?><span><strong>Local referral centres served:</strong> <?= e($R['hospitals']) ?>.</span></li>
         <li><?= ICON_PIN ?><span><strong>Primary road corridor to Delhi:</strong> <?= e($R['corridor']) ?>.</span></li>
+        <?php if ($stateSlug !== 'uttar-pradesh' && loc_is_published($stateSlug) && !empty($R['district']['slug'])): $_S = loc_state($stateSlug); ?>
+        <li><?= ICON_MAP ?><span><strong>Ambulance within <?= e($R['district']['name']) ?>:</strong> <a href="<?= e(url_district($_S, $R['district'])) ?>" class="lp-link">Ambulance Service in <?= e(loc_label($R['district'])) ?></a> for local emergencies and transfers to <?= e($_S['capital']) ?>.</span></li>
+        <?php endif; ?>
         <?php if ($R['airport']): ?><li><?= ICON_PLANE ?><span><strong>Nearest airport for <?= e($city) ?> to Delhi Air Ambulance:</strong> <?= e($R['airport']) ?> — bed-to-bed ground ICU transfer at both ends.</span></li><?php endif; ?>
         <?php if ($stateSlug === 'uttar-pradesh'): ?><li><?= ICON_PIN ?><span><strong>Local district ambulance page:</strong> <a href="<?= e(url_district($S, $R['district'])) ?>" class="lp-link">Ambulance Service in <?= e($R['district']['name']) ?></a>.</span></li><?php endif; ?>
       </ul>

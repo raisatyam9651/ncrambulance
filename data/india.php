@@ -65,7 +65,7 @@ return [
         'Srikakulam', 'Parvathipuram Manyam', 'Vizianagaram', 'Visakhapatnam', 'Alluri Sitharama Raju|Paderu', 'Anakapalli', 'Kakinada',
         'East Godavari|Rajamahendravaram', 'Dr. B.R. Ambedkar Konaseema|Amalapuram', 'Eluru', 'West Godavari|Bhimavaram', 'NTR|Vijayawada',
         'Krishna|Machilipatnam', 'Palnadu|Narasaraopet', 'Guntur', 'Bapatla', 'Prakasam|Ongole', 'Sri Potti Sriramulu Nellore|Nellore',
-        'Kurnool', 'Nandyal', 'Anantapur', 'Sri Sathya Sai|Puttaparthi', 'YSR Kadapa|Kadapa', 'Annamayya|Rayachoti', 'Tirupati', 'Chittoor',
+        'Kurnool', 'Nandyal', 'Anantapur', 'Sri Sathya Sai|Puttaparthi', 'YSR Kadapa|Kadapa', 'Annamayya|Madanapalle', 'Tirupati', 'Chittoor', 'Polavaram|Rampachodavaram', 'Markapuram',
     ]],
     'arunachal-pradesh' => ['name' => 'Arunachal Pradesh', 'type' => 'State', 'capital' => 'Itanagar', 'districts' => [
         'Tawang', 'West Kameng|Bomdila', 'East Kameng|Seppa', 'Pakke-Kessang', 'Papum Pare|Yupia', 'Itanagar Capital Complex|Itanagar',
@@ -95,7 +95,7 @@ return [
         'Rajnandgaon', 'Sakti', 'Sarangarh-Bilaigarh|Sarangarh', 'Sukma', 'Surajpur', 'Surguja|Ambikapur',
     ]],
     'goa' => ['name' => 'Goa', 'type' => 'State', 'capital' => 'Panaji', 'districts' => [
-        'North Goa|Panaji', 'South Goa|Margao',
+        'North Goa|Panaji', 'South Goa|Margao', 'Kushavati|Quepem',
     ]],
     'gujarat' => ['name' => 'Gujarat', 'type' => 'State', 'capital' => 'Gandhinagar', 'districts' => [
         'Ahmedabad', 'Amreli', 'Anand', 'Aravalli|Modasa', 'Banaskantha|Palanpur', 'Bharuch', 'Bhavnagar', 'Botad', 'Chhota Udaipur', 'Dahod',
@@ -122,7 +122,7 @@ return [
             'Ambala'    => ['hubs' => ['chandigarh', 'karnal'], 'airport' => 'Chandigarh', 'districts' => ['Ambala', 'Kurukshetra', 'Panchkula', 'Yamunanagar']],
             'Faridabad' => ['hubs' => ['faridabad', 'delhi'], 'airport' => 'Delhi (IGI)', 'districts' => ['Faridabad', 'Nuh', 'Palwal']],
             'Gurugram'  => ['hubs' => ['gurugram', 'delhi'], 'airport' => 'Delhi (IGI)', 'districts' => ['Gurugram', 'Mahendragarh|Narnaul', 'Rewari']],
-            'Hisar'     => ['hubs' => ['hisar', 'rohtak', 'chandigarh'], 'airport' => 'Hisar or Chandigarh', 'districts' => ['Fatehabad', 'Hisar', 'Jind', 'Sirsa']],
+            'Hisar'     => ['hubs' => ['hisar', 'rohtak', 'chandigarh'], 'airport' => 'Hisar or Chandigarh', 'districts' => ['Fatehabad', 'Hansi', 'Hisar', 'Jind', 'Sirsa']],
             'Karnal'    => ['hubs' => ['karnal', 'chandigarh', 'delhi'], 'airport' => 'Chandigarh or Delhi (IGI)', 'districts' => ['Kaithal', 'Karnal', 'Panipat']],
             'Rohtak'    => ['hubs' => ['rohtak', 'gurugram', 'delhi'], 'airport' => 'Delhi (IGI)', 'districts' => ['Bhiwani', 'Charkhi Dadri', 'Jhajjar', 'Rohtak', 'Sonipat']],
         ],
@@ -136,10 +136,10 @@ return [
         'Jamtara', 'Khunti', 'Koderma', 'Latehar', 'Lohardaga', 'Pakur', 'Palamu|Medininagar', 'Ramgarh', 'Ranchi', 'Sahibganj',
         'Seraikela Kharsawan|Seraikela', 'Simdega', 'West Singhbhum|Chaibasa',
     ]],
-    'karnataka' => ['name' => 'Karnataka', 'type' => 'State', 'capital' => 'Bengaluru', 'districts' => [
+    'karnataka' => ['name' => 'Karnataka', 'type' => 'State', 'capital' => 'Bengaluru', 'aliases' => ['ramanagara' => 'bengaluru-south'], 'districts' => [
         'Bagalkot', 'Ballari', 'Belagavi', 'Bengaluru Rural', 'Bengaluru Urban|Bengaluru', 'Bidar', 'Chamarajanagar', 'Chikkaballapur',
         'Chikkamagaluru', 'Chitradurga', 'Dakshina Kannada|Mangaluru', 'Davanagere', 'Dharwad', 'Gadag', 'Hassan', 'Haveri', 'Kalaburagi',
-        'Kodagu|Madikeri', 'Kolar', 'Koppal', 'Mandya', 'Mysuru', 'Raichur', 'Ramanagara', 'Shivamogga', 'Tumakuru', 'Udupi',
+        'Kodagu|Madikeri', 'Kolar', 'Koppal', 'Mandya', 'Mysuru', 'Raichur', 'Bengaluru South|Ramanagara', 'Shivamogga', 'Tumakuru', 'Udupi',
         'Uttara Kannada|Karwar', 'Vijayapura', 'Vijayanagara|Hosapete', 'Yadgir',
     ]],
     'kerala' => ['name' => 'Kerala', 'type' => 'State', 'capital' => 'Thiruvananthapuram', 'districts' => [
@@ -168,8 +168,8 @@ return [
         'North Garo Hills|Resubelpara', 'Ri-Bhoi|Nongpoh', 'South Garo Hills|Baghmara', 'South West Garo Hills|Ampati',
         'South West Khasi Hills|Mawkyrwat', 'West Garo Hills|Tura', 'West Jaintia Hills|Jowai', 'West Khasi Hills|Nongstoin',
     ]],
-    'mizoram' => ['name' => 'Mizoram', 'type' => 'State', 'capital' => 'Aizawl', 'districts' => [
-        'Aizawl', 'Champhai', 'Hnahthial', 'Khawzawl', 'Kolasib', 'Lawngtlai', 'Lunglei', 'Mamit', 'Saiha', 'Saitual', 'Serchhip',
+    'mizoram' => ['name' => 'Mizoram', 'type' => 'State', 'capital' => 'Aizawl', 'aliases' => ['saiha' => 'siaha'], 'districts' => [
+        'Aizawl', 'Champhai', 'Hnahthial', 'Khawzawl', 'Kolasib', 'Lawngtlai', 'Lunglei', 'Mamit', 'Siaha', 'Saitual', 'Serchhip',
     ]],
     'nagaland' => ['name' => 'Nagaland', 'type' => 'State', 'capital' => 'Kohima', 'districts' => [
         'Chumoukedima', 'Dimapur', 'Kiphire', 'Kohima', 'Longleng', 'Meluri', 'Mokokchung', 'Mon', 'Niuland', 'Noklak', 'Peren', 'Phek',
@@ -236,15 +236,15 @@ return [
         'Dadra and Nagar Haveli|Silvassa', 'Daman', 'Diu',
     ]],
     'delhi' => ['name' => 'Delhi', 'type' => 'Union Territory', 'capital' => 'New Delhi', 'state_override' => '/ambulance/delhi/', 'districts' => [
-        'Central Delhi|Daryaganj', 'East Delhi', 'New Delhi', 'North Delhi', 'North East Delhi', 'North West Delhi', 'Shahdara',
-        'South Delhi', 'South East Delhi', 'South West Delhi|Dwarka', 'West Delhi',
+        'Central Delhi', 'Central North Delhi', 'East Delhi', 'New Delhi', 'North Delhi', 'North East Delhi', 'North West Delhi',
+        'Old Delhi', 'Outer North Delhi', 'South Delhi', 'South East Delhi', 'South West Delhi|Dwarka', 'West Delhi',
     ]],
     'jammu-and-kashmir' => ['name' => 'Jammu and Kashmir', 'type' => 'Union Territory', 'capital' => 'Srinagar / Jammu', 'districts' => [
         'Anantnag', 'Bandipora', 'Baramulla', 'Budgam', 'Doda', 'Ganderbal', 'Jammu', 'Kathua', 'Kishtwar', 'Kulgam', 'Kupwara', 'Poonch',
         'Pulwama', 'Rajouri', 'Ramban', 'Reasi', 'Samba', 'Shopian', 'Srinagar', 'Udhampur',
     ]],
     'ladakh' => ['name' => 'Ladakh', 'type' => 'Union Territory', 'capital' => 'Leh', 'districts' => [
-        'Leh', 'Kargil',
+        'Leh', 'Kargil', 'Nubra|Diskit', 'Sham|Khaltse', 'Changthang|Nyoma', 'Zanskar|Padum', 'Drass', 'Sankoo',
     ]],
     'lakshadweep' => ['name' => 'Lakshadweep', 'type' => 'Union Territory', 'capital' => 'Kavaratti', 'districts' => [
         'Lakshadweep|Kavaratti',

@@ -6,9 +6,12 @@ $wa   = 'Hi, I need an ambulance';
 $url  = url_india();
 $meta = aiims_data();
 
-$page_title   = 'Ambulance Service in India - 7317564794';
-$page_desc    = '24/7 Ambulance Service across Delhi NCR, ' . implode(', ', array_map(fn($s) => $s['name'], $live)) . ', Bihar & Jharkhand to Delhi. Call or WhatsApp +91 7317564794 for emergency, ICU, cardiac & air ambulance.';
-$page_tagline = '24/7 Ambulance · Locations';
+$byRegion = loc_published_by_region();
+$nDistricts = array_sum(array_map(fn($s) => count($s['districts']), $live));
+// The home page owns "Ambulance Service in India"; this hub targets locations / state-wise searches.
+$page_title   = 'Ambulance Service Locations in India by State - ' . PHONE_NUMBER;
+$page_desc    = 'Ambulance service in all ' . count($live) . ' states & UTs and ' . $nDistricts . ' districts of India. Pick your state for local pages, or call ' . PHONE_DISPLAY . ' 24/7.';
+$page_tagline = '24/7 Ambulance · All India locations';
 
 $ncr = [
     ['/ambulance/delhi/', 'Delhi'], ['/ambulance/delhi/dwarka/', 'Dwarka, Delhi'], ['/ambulance/noida/', 'Noida'],
@@ -23,7 +26,7 @@ foreach ($live as $s) {
 }
 foreach (['bihar', 'jharkhand'] as $aiStSlug) {
     $aiSt = loc_state($aiStSlug);
-    if ($aiSt) {
+    if ($aiSt && !isset($live[$aiStSlug])) {
         $listItems[] = ['@type' => 'ListItem', 'position' => $pos++, 'name' => $aiSt['name'] . ' to Delhi Ambulance', 'url' => abs_url(aiims_url_state($aiStSlug))];
     }
 }
@@ -43,7 +46,7 @@ $page_schema = [
 include __DIR__ . '/../header.php';
 ?>
 <main>
-<?= p_hero($crumbs, 'Helpline open 24×7', 'Ambulance Service Locations & Intercity Routes', 'One 24/7 helpline for emergency, ICU, ventilator, cardiac and air ambulances across Delhi NCR, Uttar Pradesh, Haryana, Bihar & Jharkhand.', 'Choose your state, district or city below for local coverage details — or call us directly from anywhere and our dispatch desk will arrange the nearest suitable ambulance.', $wa, '/assets/img/emergency-ambulance.webp', 'Ambulance on a city road', ['24/7 helpline', 'Fare confirmed on call', 'Inter-city transfers', 'AIIMS & Delhi hospitals']) ?>
+<?= p_hero($crumbs, 'Helpline open 24×7', 'Ambulance Service Locations Across India', 'One 24/7 helpline for emergency, ICU, ventilator, cardiac and air ambulances in all ' . count($live) . ' states and union territories of India, ' . $nDistricts . ' districts in total.', 'Choose your state below for district pages, referral hospitals and the services available there. Or call us from anywhere and our dispatch desk will arrange the nearest suitable ambulance through a partner operator.', $wa, '/assets/img/emergency-ambulance.webp', 'Ambulance on a city road', ['All ' . count($live) . ' states & UTs', $nDistricts . ' districts', 'Fare confirmed on call', 'Inter-city transfers']) ?>
 
 <section class="lp-section alt">
   <div class="lp-wrap">
@@ -54,21 +57,16 @@ include __DIR__ . '/../header.php';
 
 <section class="lp-section">
   <div class="lp-wrap">
-    <div class="lp-head"><span class="lp-eyebrow">States &amp; Districts</span><h2 class="lp-h2">Ambulance service by state</h2></div>
-    <div class="lp-grid">
-      <?php foreach ($live as $s): ?>
-        <a class="lp-card" href="<?= e(url_state($s)) ?>">
-          <div class="lp-card-img"><img src="/assets/img/emergency-ambulance.webp" alt="Ambulance service in <?= e($s['name']) ?>" loading="lazy"></div>
-          <div class="lp-card-body"><h3 class="lp-h3">Ambulance Service in <?= e($s['name']) ?></h3><p>All <?= count($s['districts']) ?> districts · emergency, ICU, ALS, BLS, cardiac, ventilator & air ambulance.</p><span class="lp-more">View districts<?= ICON_ARROW ?></span></div>
-        </a>
-      <?php endforeach; ?>
-      <?php foreach (AIIMS_STATES as $stSlug): if (isset($live[$stSlug])) continue; $st = loc_state($stSlug); $routes = aiims_routes_for_state($stSlug); ?>
-        <a class="lp-card" href="<?= e(aiims_url_state($stSlug)) ?>">
-          <div class="lp-card-img"><img src="/assets/img/icu-ambulance.webp" alt="<?= e($st['name']) ?> to Delhi ambulance service" loading="lazy"></div>
-          <div class="lp-card-body"><h3 class="lp-h3"><?= e($st['name']) ?> to Delhi Ambulance</h3><p>All <?= count($routes) ?> districts to AIIMS Delhi, Safdarjung, RML, Ganga Ram, Apollo, Max &amp; Medanta.</p><span class="lp-more">View routes<?= ICON_ARROW ?></span></div>
-        </a>
-      <?php endforeach; ?>
-    </div>
+    <div class="lp-head"><span class="lp-eyebrow">States &amp; Districts</span><h2 class="lp-h2">Ambulance service by state and union territory</h2>
+      <p class="lp-p">Every state page lists all of its districts, the referral hospitals patients are usually shifted to, and the nearest airports for air ambulance transfers.</p></div>
+    <?php foreach ($byRegion as $region => $states): ?>
+      <div class="lp-division">
+        <h3><?= e($region) ?></h3>
+        <ul class="lp-dlist">
+          <?php foreach ($states as $s): ?><li><a href="<?= e(url_state($s)) ?>">Ambulance Service in <?= e($s['name']) ?></a> <small>(<?= count($s['districts']) ?> <?= count($s['districts']) === 1 ? 'district' : 'districts' ?>)</small></li><?php endforeach; ?>
+        </ul>
+      </div>
+    <?php endforeach; ?>
   </div>
 </section>
 

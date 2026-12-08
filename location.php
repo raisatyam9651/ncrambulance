@@ -47,6 +47,12 @@ if (count($parts) >= 1) {
     if (!loc_is_published($S['slug']) && !$preview) loc_404();
     $type = 'state';
 }
+// Renamed district slugs (e.g. Ramanagara -> Bengaluru South): 301 to the current URL.
+if (count($parts) >= 2 && isset($S['aliases'][$parts[1]])) {
+    $parts[1] = $S['aliases'][$parts[1]];
+    header('Location: /ambulance/' . implode('/', $parts) . '/' . ($query !== '' ? '?' . $query : ''), true, 301);
+    exit;
+}
 if (count($parts) >= 2) {
     if (isset($SVC[$parts[1]]) && count($parts) === 2) {
         $type = 'state-service'; $svcSlug = $parts[1];
@@ -67,8 +73,13 @@ if ($type === 'district' && isset($S['override'][$D['slug']])) {
     header('Location: ' . $S['override'][$D['slug']], true, 301);
     exit;
 }
+// Single-district UTs (Chandigarh, Lakshadweep): the state hub is the district page.
+if (($type === 'district' || $type === 'district-service') && loc_single_district($S)) {
+    header('Location: ' . ($type === 'district' ? url_state($S) : url_state_service($S, $svcSlug)), true, 301);
+    exit;
+}
 
-// Shared page settings
+// Shared page settings. New pages carry "noindex, follow" until their release date (data/release-schedule.php).
 $static_page = true;
 $isIndexable = !$S || loc_is_indexable($S['slug'], $type, $D['slug'] ?? null, $svcSlug);
 $page_robots = ($S && !loc_is_published($S['slug'])) ? 'noindex, nofollow' : (!$isIndexable ? 'noindex, follow' : 'index, follow, max-image-preview:large');

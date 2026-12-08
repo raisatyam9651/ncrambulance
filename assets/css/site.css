@@ -546,3 +546,10 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .lp-p.lp-mt-24 { margin-top: 24px; }
 
 
+
+/* Location hub article (all-India roll-out) */
+.lp-prose { max-width: 860px; }
+.lp-prose .lp-p + .lp-p { margin-top: 14px; }
+.hp-chips a { text-decoration: none; }
+.hp-chips a:hover span { color: var(--ink); text-decoration: underline; }
+.lp-checks.lp-mt-24, .lp-head.lp-mt-24 { margin-top: 32px; }

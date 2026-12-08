@@ -26,7 +26,11 @@ $body = loc_pick($seed . 'b', [
 $localAreas = $D['local']['areas'] ?? [];
 $areaSnippet = $localAreas ? ' Areas: ' . implode(', ', array_slice($localAreas, 0, 2)) . '.' : '';
 
-$page_title   = "Ambulance Service in $label - " . PHONE_NUMBER;
+$_defTitle    = "Ambulance Service in $label - " . PHONE_NUMBER;
+$page_title   = loc_ab_title('district', $S['slug'], $url, $_defTitle, ['label' => $label, 'name' => $name, 'state' => $S['name']]);
+if ($page_title !== $_defTitle) {   // split-test variant: keep the meta keywords of the control pattern
+    $page_keywords = "Ambulance Service in $label, $name Ambulance Number " . PHONE_NUMBER . ", 24/7 Emergency Ambulance $name, ICU Ambulance $name, Ventilator Ambulance $name, Cardiac Ambulance $name";
+}
 $page_desc    = "24/7 Ambulance Service in $name, {$S['name']}. Call or WhatsApp " . PHONE_DISPLAY . " for emergency, ICU, ALS, BLS, cardiac & ventilator ambulances.$areaSnippet";
 $page_tagline = "24/7 Ambulance · $name";
 $page_og_image = '/assets/img/emergency-ambulance.webp';
@@ -45,7 +49,7 @@ $faqs = [
     ["Can I get an ICU or ventilator ambulance in $name?", "Yes. ICU and ventilator ambulances can be arranged for critical patients in $name, including transfers to $hubCity. Share the patient's condition so we can confirm the right vehicle and crew."],
     ["Do you arrange ambulances from $name to " . ($routes[0] ?? 'other cities') . "?", "Yes. Inter-city transfers from $name to " . loc_join(array_slice($routes, 0, 3)) . " are common. Tell us the destination hospital and we will plan the vehicle, oxygen and crew for the distance."],
     ["Which areas of $name do you cover?", "We cover all of $name district — $hq town, surrounding tehsils and villages — and neighbouring districts such as " . loc_join($nearNames) . "."],
-    ["Is this the government 108 ambulance?", "No. We are a private 24/7 ambulance booking helpline. For the free government emergency ambulance in {$S['name']}, dial 108. We arrange private BLS, ALS, ICU, ventilator, cardiac and air ambulances and planned transfers."],
+    ["Is this the government " . loc_govt_number($S) . " ambulance?", "No. We are a private 24/7 ambulance booking helpline. For the free government emergency ambulance in {$S['name']}, dial " . loc_govt_number($S) . ". We arrange private BLS, ALS, ICU, ventilator, cardiac and air ambulances and planned transfers."],
 ];
 $faqHtml = p_faq($faqs, $schemaFaq);
 
@@ -76,15 +80,15 @@ include __DIR__ . '/../header.php';
       <h2 class="lp-h2">Ambulance booking in <?= e($name) ?>, <?= e($S['name']) ?></h2>
       <p class="lp-p"><?= e("When you call from $name, our dispatch desk checks which partner ambulances are closest to your pickup point and which type the patient needs. You get the driver's number, the fare and an estimated arrival before the ambulance leaves.") ?></p>
       <ul class="lp-facts">
-        <li><?= ICON_MAP ?><span><strong><?= e($name) ?> district</strong><?= $D['division'] ? ' is part of the ' . e($D['division']) . ' division of ' . e($S['name']) : ', ' . e($S['name']) ?><?= $D['hq'] ? '; district headquarters: ' . e($D['hq']) : '' ?>.</span></li>
+        <li><?= ICON_MAP ?><span><strong><?= e($name) ?> district</strong><?= $D['division'] ? (loc_group_label($S) === 'division' ? ' is part of the ' . e($D['division']) . ' division of ' . e($S['name']) : ' is in the ' . e($D['division']) . ' region of ' . e($S['name'])) : ', ' . e($S['name']) ?><?= $D['hq'] ? '; district headquarters: ' . e($D['hq']) : '' ?>.</span></li>
         <li><?= ICON_HOSP ?><span><strong>Referral centres for specialist care:</strong> <?= e(loc_join($hubs)) ?>.</span></li>
         <?php if ($D['airport']): ?><li><?= ICON_PLANE ?><span><strong>Air ambulance:</strong> ground ambulance from <?= e($name) ?> to the nearest airport (<?= e($D['airport']) ?>), then a medical flight to the destination city.</span></li><?php endif; ?>
         <li><?= ICON_PIN ?><span><strong>Nearby districts we also cover:</strong> <?php $i = 0; foreach ($nearby as $n): ?><?= $i++ ? ', ' : '' ?><a href="<?= e(url_district($S, $n)) ?>" class="lp-link--med"><?= e($n['name']) ?></a><?php endforeach; ?>.</span></li>
-        <?php if ($S['slug'] === 'uttar-pradesh'): require_once __DIR__ . '/../inc/aiims.php'; $_aiims = aiims_routes_for_state('uttar-pradesh')[$D['slug']] ?? null; if ($_aiims): ?>
+        <?php require_once __DIR__ . '/../inc/aiims.php'; if (in_array($S['slug'], AIIMS_STATES, true)): $_aiims = aiims_routes_for_state($S['slug'])[$D['slug']] ?? null; if ($_aiims): ?>
         <li><?= ICON_HOSP ?><span><strong>Delhi hospital transfer:</strong> <a href="<?= e($_aiims['url']) ?>" class="lp-link"><?= e($_aiims['city']) ?> to Delhi Ambulance</a> (AIIMS, Safdarjung, RML, Ganga Ram, Apollo, Max &amp; Medanta).</span></li>
         <?php endif; endif; ?>
       </ul>
-      <?= p_disclaimer() ?>
+      <?= p_disclaimer(loc_govt_number($S)) ?>
     </div>
   </div>
 </section>

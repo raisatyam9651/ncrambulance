@@ -39,34 +39,38 @@ foreach (['privacy-policy', 'terms-and-conditions', 'disclaimer'] as $p) {
 }
 
 // 2. Location pages (/ambulance/...) — prefer physical folder index.php mtime when present
-$locMod = max($sharedDate, $maxMtime([
-    'data/india.php', 'data/services.php', 'data/local/uttar-pradesh.php', 'data/local/haryana.php',
+// Only pages whose release date has passed are listed (data/release-schedule.php); their lastmod is
+// never earlier than the day their noindex tag came off, so Google re-crawls each batch promptly.
+$locMod = max($sharedDate, $maxMtime(array_merge([
+    'data/india.php', 'data/services.php', 'data/release-schedule.php',
     'inc/locations.php', 'templates/loc-india.php', 'templates/loc-state.php',
     'templates/loc-state-service.php', 'templates/loc-district.php', 'templates/loc-district-service.php',
-]));
+], array_map(fn($f) => substr($f, strlen(__DIR__) + 1), array_merge(glob(__DIR__ . '/data/local/*.php') ?: [], glob(__DIR__ . '/data/states/*.php') ?: [])))));
 $folderDate = fn($urlPath, $fallback) => max($sharedDate, is_file(__DIR__ . $urlPath . 'index.php') ? date('Y-m-d', filemtime(__DIR__ . $urlPath . 'index.php')) : $fallback);
+$relDate = fn($u, $st, $type, $ds = null) => max($folderDate($u, $locMod), (string)loc_release_date($st, $type, $ds));
 $svcs = loc_services();
 $add(url_india(), $folderDate(url_india(), $locMod), '0.9', '/assets/img/emergency-ambulance.webp');
 foreach (loc_published_states() as $s) {
     if (loc_is_indexable($s['slug'], 'state')) {
         $prio = $s['slug'] === 'uttar-pradesh' ? '0.9' : '0.8';
-        $add(url_state($s), $folderDate(url_state($s), $locMod), $prio, '/assets/img/emergency-ambulance.webp');
+        $add(url_state($s), $relDate(url_state($s), $s['slug'], 'state'), $prio, '/assets/img/emergency-ambulance.webp');
     }
     foreach ($svcs as $slug => $sv) {
         if (loc_is_indexable($s['slug'], 'state-service', null, $slug)) {
             $u = url_state_service($s, $slug);
-            $add($u, $folderDate($u, $locMod), '0.6', $sv['image'] ?? null);
+            $add($u, $relDate($u, $s['slug'], 'state-service'), '0.6', $sv['image'] ?? null);
         }
     }
+    if (loc_single_district($s)) continue;   // district URLs redirect to the hub
     foreach ($s['districts'] as $d) {
         if (loc_is_indexable($s['slug'], 'district', $d['slug'])) {
             $u = url_district($s, $d);
-            $add($u, $folderDate($u, $locMod), '0.7', '/assets/img/emergency-ambulance.webp');
+            $add($u, $relDate($u, $s['slug'], 'district', $d['slug']), '0.7', '/assets/img/emergency-ambulance.webp');
         }
         foreach ($svcs as $slug => $sv) {
             if (loc_is_indexable($s['slug'], 'district-service', $d['slug'], $slug)) {
                 $u = url_district_service($s, $d, $slug);
-                $add($u, $folderDate($u, $locMod), '0.5', $sv['image'] ?? null);
+                $add($u, $relDate($u, $s['slug'], 'district-service', $d['slug']), '0.5', $sv['image'] ?? null);
             }
         }
     }

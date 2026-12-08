@@ -487,6 +487,18 @@ include __DIR__ . '/../../header.php';
           </div>
         </div>
         <div class="hp-city-card">
+          <h3>All 13 districts of Delhi</h3>
+          <div class="hp-chips">
+            <a href="/ambulance/delhi/central-delhi/"><span>Central Delhi</span></a><a href="/ambulance/delhi/central-north-delhi/"><span>Central North Delhi</span></a><a href="/ambulance/delhi/east-delhi/"><span>East Delhi</span></a><a href="/ambulance/delhi/new-delhi/"><span>New Delhi</span></a><a href="/ambulance/delhi/north-delhi/"><span>North Delhi</span></a><a href="/ambulance/delhi/north-east-delhi/"><span>North East Delhi</span></a><a href="/ambulance/delhi/north-west-delhi/"><span>North West Delhi</span></a><a href="/ambulance/delhi/old-delhi/"><span>Old Delhi</span></a><a href="/ambulance/delhi/outer-north-delhi/"><span>Outer North Delhi</span></a><a href="/ambulance/delhi/south-delhi/"><span>South Delhi</span></a><a href="/ambulance/delhi/south-east-delhi/"><span>South East Delhi</span></a><a href="/ambulance/delhi/south-west-delhi/"><span>South West Delhi</span></a><a href="/ambulance/delhi/west-delhi/"><span>West Delhi</span></a>
+          </div>
+        </div>
+        <div class="hp-city-card">
+          <h3>Ambulance services in Delhi</h3>
+          <div class="hp-chips">
+            <a href="/ambulance/delhi/emergency-ambulance/"><span>Emergency Ambulance</span></a><a href="/ambulance/delhi/icu-ambulance/"><span>ICU Ambulance</span></a><a href="/ambulance/delhi/als-ambulance/"><span>ALS Ambulance</span></a><a href="/ambulance/delhi/bls-ambulance/"><span>BLS Ambulance</span></a><a href="/ambulance/delhi/cardiac-ambulance/"><span>Cardiac Ambulance</span></a><a href="/ambulance/delhi/ventilator-ambulance/"><span>Ventilator Ambulance</span></a><a href="/ambulance/delhi/air-ambulance/"><span>Air Ambulance</span></a><a href="/ambulance/delhi/patient-transfer-ambulance/"><span>Patient Transfer Ambulance</span></a>
+          </div>
+        </div>
+        <div class="hp-city-card">
           <h3>Gurgaon / Gurugram</h3>
           <div class="hp-chips">
             <span>DLF</span><span>Cyber City</span><span>Golf Course Road</span><span>Sohna Road</span><span>Manesar</span><span>Sector 14</span><span>Sector 29</span><span>Sector 56</span>

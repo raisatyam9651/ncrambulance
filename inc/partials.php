@@ -128,8 +128,8 @@ function p_cta_band($place, $waText, $tight = true) {
 <?php return ob_get_clean();
 }
 
-function p_disclaimer() {
-    return '<p class="lp-note">We are a 24/7 ambulance booking and dispatch helpline. Ambulances are operated by independent partner providers; vehicle type, crew and fare are confirmed on the call before dispatch. For the free government ambulance, dial 108. In a life-threatening emergency, also contact the nearest hospital.</p>';
+function p_disclaimer($govt = '108') {
+    return '<p class="lp-note">We are a 24/7 ambulance booking and dispatch helpline. Ambulances are operated by independent partner providers; vehicle type, crew and fare are confirmed on the call before dispatch. For the free government ambulance, dial ' . e($govt) . '. In a life-threatening emergency, also contact the nearest hospital.</p>';
 }
 
 /** Service schema for a location or route page, including local areas in areaServed. */

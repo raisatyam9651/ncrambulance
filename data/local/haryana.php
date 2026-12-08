@@ -169,4 +169,12 @@ return [
         'areas' => ['Yamunanagar', 'Jagadhri', 'Model Town', 'Sector 17', 'Radaur', 'Chhachhrauli', 'Bilaspur', 'Sadhaura', 'Mustafabad (Saraswati Nagar)', 'Workshop Road'],
         'hospitals' => ['Mukand Lal Civil Hospital, Yamunanagar', 'Civil Hospital, Jagadhri', 'Gaba Hospital, Yamunanagar', 'Santosh Hospital, Yamunanagar'],
     ],
+    'hansi' => [
+        'about' => [
+            'Hansi became Haryana\'s 23rd district in December 2025, carved out of Hisar with the Hansi and Narnaund sub-divisions and tehsils at Hansi, Narnaund and Bass. The old fort town sits on NH-9 between Hisar and Rohtak, so highway accidents and long-distance transfers are a regular part of emergency work, and many villages around Narnaund and Bass are some distance from a hospital.',
+            'Serious cases are usually referred to Maharaja Agrasen Medical College at Agroha, to hospitals in Hisar, or to PGIMS Rohtak, about 75 km east. We arrange BLS, ALS, ICU and ventilator ambulances across Hansi, Narnaund and Bass, and onward transfers to Delhi NCR or Chandigarh.',
+        ],
+        'areas' => ['Hansi City', 'Narnaund', 'Bass', 'Kheri Jalab', 'Umra', 'Sultanpur', 'Sisai', 'Puthi Mangal Khan', 'Masudpur', 'Sorkhi', 'Petwar', 'Rajthal', 'Madha', 'Kagsar'],
+        'hospitals' => ['Civil Hospital, Hansi', 'Sub-Divisional Civil Hospital, Narnaund', 'Maharaja Agrasen Medical College, Agroha', 'PGIMS Rohtak'],
+    ],
 ];

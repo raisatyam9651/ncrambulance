@@ -1,11 +1,16 @@
 <?php
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/inc/partials.php';
-$page_title = 'Ambulance Service in Delhi NCR - 7317564794';
-$page_desc = '24/7 Ambulance Service in Delhi NCR. Call or WhatsApp +91 7317564794 for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.';
+require_once __DIR__ . '/inc/locations.php';
+// Home page targets "Ambulance Service in India" + "Private Ambulance Service in India" (all-India roll-out, Dec 2026).
+$page_title = '24/7 Private Ambulance Service in India | Call 7317564794';
+$page_desc = 'Need a private ambulance in India? Call or WhatsApp 7317564794, 24/7, to book an emergency, ICU, ventilator, cardiac or air ambulance in your state or district.';
 $page_canonical = '/';
+$page_tagline = 'Ambulance Service · All India';
+$page_keywords = 'Ambulance Service in India, Private Ambulance Service in India, 24/7 Ambulance India, ICU Ambulance India, Air Ambulance India, Ambulance Number ' . PHONE_NUMBER;
+$_byRegion = loc_published_by_region();
 $page_schema = array_values(array_filter([
-    p_service_schema('Ambulance Service', 'Delhi NCR', '/', ['Delhi', 'Gurugram', 'Noida', 'Greater Noida', 'Ghaziabad', 'Faridabad'], $page_desc),
+    p_service_schema('Private Ambulance Service', 'India', '/', array_map(fn($s) => $s['name'], array_merge(...array_values($_byRegion))), $page_desc),
     schema_faq_items(schema_extract_faqs_from_file(__FILE__)),
 ]));
 include __DIR__ . '/header.php';
@@ -23,15 +28,15 @@ include __DIR__ . '/header.php';
       <div>
         <span class="hp-live">
           <span class="hp-live-dot"></span>
-          Ambulances available now · 24×7
+          Helpline open now · 24×7
         </span>
 
         <h1 class="hp-h1">
-          24/7 Ambulance Service in <span class="hp-underline-wrap">Delhi NCR<img src="/assets/scribble-underline.svg" alt="" aria-hidden="true" class="hp-underline-img"></span>
+          24/7 Private Ambulance Service in <span class="hp-underline-wrap">India<img src="/assets/scribble-underline.svg" alt="" aria-hidden="true" class="hp-underline-img"></span>
         </h1>
 
         <p class="hp-lead">
-          Fast, reliable &amp; well-equipped ambulances across Delhi, Gurgaon, Noida, Ghaziabad &amp; Faridabad.
+          One helpline to book emergency, ICU, ventilator, cardiac and air ambulances in every state of India, from Delhi NCR to Kerala and Assam.
         </p>
         <p class="hp-sub">
           Get immediate ambulance assistance for emergency transfers, hospital admissions, patient transportation and critical care support — available 24 hours a day, 7 days a week.
@@ -63,7 +68,7 @@ include __DIR__ . '/header.php';
 
       <div class="hp-pos-rel">
         <div class="hp-hero-photo">
-          <img id="hero-ambulance" src="/assets/img/hero_ambulance.webp" alt="Ambulance Service in Delhi NCR">
+          <img id="hero-ambulance" src="/assets/img/hero_ambulance.webp" alt="Private ambulance service in India">
         </div>
         <span class="hp-hero-status">
           <span class="hp-hero-status-dot"></span>Dispatch desk online
@@ -228,7 +233,7 @@ include __DIR__ . '/header.php';
       <div data-reveal class="hp-svc-head">
         <div class="hp-head-56">
           <span class="hp-eyebrow">Ambulance Services</span>
-          <h2 class="hp-h2">Complete Ambulance Services Across Delhi NCR</h2>
+          <h2 class="hp-h2">Complete Ambulance Services Across India</h2>
           <p class="hp-sec-desc">From a basic patient shift to a ventilator-equipped critical care transfer — one helpline, the right ambulance dispatched for the patient's condition.</p>
         </div>
         <a href="{{ telHref }}" class="hp-btn-talk">
@@ -518,6 +523,27 @@ include __DIR__ . '/header.php';
     </div>
   </section>
 
+  <section id="india" class="hp-sec-alt">
+    <div class="hp-wrap">
+      <div data-reveal class="hp-head-58">
+        <span class="hp-eyebrow">All India</span>
+        <h2 class="hp-h2">Ambulance Service in India: every state and district</h2>
+        <p class="hp-sec-desc">Choose your state to find district pages, referral hospitals and the ambulance types available there. Every state hub lists all of its districts.</p>
+      </div>
+      <div data-reveal class="hp-cities-grid">
+<?php foreach ($_byRegion as $_region => $_states): ?>
+        <div class="hp-city-card">
+          <h3><?= e($_region) ?></h3>
+          <div class="hp-chips">
+            <?php foreach ($_states as $_s): ?><a href="<?= e(url_state($_s)) ?>"><span><?= e($_s['name']) ?></span></a><?php endforeach; ?>
+          </div>
+        </div>
+<?php endforeach; ?>
+      </div>
+      <p class="hp-sec-desc"><a href="/ambulance/" class="hp-btn-link">See all ambulance service locations in India</a></p>
+    </div>
+  </section>
+
   <section class="hp-sec-warm">
     <div class="hp-wrap">
       <div data-reveal class="hp-head-52-lg">
@@ -622,7 +648,7 @@ include __DIR__ . '/header.php';
     <div class="hp-wrap">
       <div data-reveal class="hp-head-54">
         <span class="hp-eyebrow">Ambulance Equipment</span>
-        <h2 class="hp-h2-ink">What our ambulances carry</h2>
+        <h2 class="hp-h2-ink">What a well-equipped ambulance carries</h2>
         <p class="hp-equip-desc">Equipment varies by ambulance type — tell us the patient's condition and we will confirm exactly what will be on board.</p>
       </div>
       <div data-reveal class="hp-equip-banner"><img src="/assets/img/defibrillator.webp" alt="Paramedic holding defibrillator paddles, carried in ALS and cardiac ambulances" loading="lazy"></div>
@@ -683,8 +709,8 @@ include __DIR__ . '/header.php';
           <p class="hp-stat-lbl">Emergency availability</p>
         </div>
         <div class="hp-stat">
-          <p class="hp-stat-val">Delhi NCR</p>
-          <p class="hp-stat-lbl">Service coverage</p>
+          <p class="hp-stat-val">All India</p>
+          <p class="hp-stat-lbl">36 states &amp; UTs covered</p>
         </div>
         <div class="hp-stat">
           <p class="hp-stat-val">Multiple</p>
@@ -706,8 +732,16 @@ include __DIR__ . '/header.php';
       </div>
       <div data-reveal class="hp-faq-grid">
         <details data-faq>
-          <summary>Is ambulance service available 24/7 in Delhi NCR?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
-          <p>Yes. Our helpline is answered 24 hours a day, 7 days a week, including holidays, across Delhi, Gurgaon, Noida, Ghaziabad and Faridabad.</p>
+          <summary>Is ambulance service available 24/7 across India?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
+          <p>Yes. Our helpline is answered 24 hours a day, 7 days a week, including holidays. We arrange ambulances in every state and district of India, with dense coverage across Delhi NCR.</p>
+        </details>
+        <details data-faq>
+          <summary>Is this a private ambulance service or the government 108 service?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
+          <p>We are a private ambulance booking helpline. We arrange BLS, ALS, ICU, ventilator, cardiac and air ambulances through partner operators. For the free government ambulance, dial 108.</p>
+        </details>
+        <details data-faq>
+          <summary>Can you arrange an ambulance from another state to Delhi or a big city hospital?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
+          <p>Yes. We plan long-distance road and air ambulance transfers from any district in India to Delhi, Mumbai, Chennai, Bengaluru, Vellore or your chosen hospital, with the fare confirmed on the call.</p>
         </details>
         <details data-faq>
           <summary>How can I book an ambulance in Delhi?<svg data-chev width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--purple-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
@@ -760,7 +794,7 @@ include __DIR__ . '/header.php';
   <section id="contact" class="hp-sec-contact">
     <div class="hp-wrap">
       <div data-reveal class="hp-contact-box">
-        <h2 class="hp-contact-h2">Need Safe &amp; Reliable Ambulance Service in Delhi NCR?</h2>
+        <h2 class="hp-contact-h2">Need Safe &amp; Reliable Ambulance Service Anywhere in India?</h2>
         <p class="hp-contact-p">Call our emergency helpline or WhatsApp us to arrange the right ambulance for your patient.</p>
         <div class="hp-contact-btns">
           <a href="{{ telHref }}" class="hp-btn-call-xl">

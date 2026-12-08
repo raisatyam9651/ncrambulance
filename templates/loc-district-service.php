@@ -75,14 +75,14 @@ include __DIR__ . '/../header.php';
       <span class="lp-eyebrow">Coverage</span>
       <h2 class="lp-h2"><?= e($svName) ?> coverage in <?= e($name) ?></h2>
       <ul class="lp-facts">
-        <li><?= ICON_MAP ?><span><strong>Pickup anywhere in <?= e($name) ?> district</strong> — <?= e($hq) ?> town, hospitals, homes and highways<?= $D['division'] ? ' (' . e($D['division']) . ' division, ' . e($S['name']) . ')' : '' ?>.</span></li>
+        <li><?= ICON_MAP ?><span><strong>Pickup anywhere in <?= e($name) ?> district</strong> — <?= e($hq) ?> town, hospitals, homes and highways<?= $D['division'] ? ' (' . e($D['division']) . (loc_group_label($S) === 'division' ? ' division, ' : ', ') . e($S['name']) . ')' : '' ?>.</span></li>
         <?php if ($localAreas): ?><li><?= ICON_PIN ?><span><strong>Local areas &amp; towns covered:</strong> <?= e(implode(', ', $localAreas)) ?>.</span></li><?php endif; ?>
         <li><?= ICON_HOSP ?><span><strong>Common destinations:</strong> <?= e(loc_join($hubs)) ?>.</span></li>
         <?php if ($D['airport']): ?><li><?= ICON_PLANE ?><span><strong>Nearest airport<?= $isAir ? ' for the medical flight' : '' ?>:</strong> <?= e($D['airport']) ?><?= $isAir ? ' — we coordinate the ground ambulance from ' . e($name) . ' to the aircraft and from the destination airport to the receiving hospital.' : '.' ?></span></li><?php endif; ?>
         <li><?= ICON_PIN ?><span><strong><?= e($svName) ?> in nearby districts:</strong> <?php $i = 0; foreach ($nearby as $n): ?><?= $i++ ? ', ' : '' ?><a href="<?= e(url_district_service($S, $n, $svcSlug)) ?>" class="lp-link--med"><?= e($n['name']) ?></a><?php endforeach; ?>.</span></li>
       </ul>
       <p class="lp-p">Also see: <a href="<?= e(url_district($S, $D)) ?>" class="lp-link">all ambulance services in <?= e($name) ?></a> · <a href="<?= e(url_state_service($S, $svcSlug)) ?>" class="lp-link"><?= e($svName) ?> in <?= e($S['name']) ?></a></p>
-      <?= p_disclaimer() ?>
+      <?= p_disclaimer(loc_govt_number($S)) ?>
     </div>
   </div>
 </section>

@@ -59,7 +59,7 @@ include __DIR__ . '/../header.php';
     </div>
     <?php foreach ($groups as $div => $ds): ?>
       <div class="lp-division">
-        <?php if ($div !== ''): ?><h3><?= e($div) ?> division</h3><?php endif; ?>
+        <?php if ($div !== ''): ?><h3><?= e(loc_group_label($S) === 'division' ? "$div division" : $div) ?></h3><?php endif; ?>
         <ul class="lp-dlist">
           <?php foreach ($ds as $d): ?><li><a href="<?= e(url_district_service($S, $d, $svcSlug)) ?>"><?= e($svName) ?> in <?= e($d['name']) ?></a></li><?php endforeach; ?>
         </ul>
@@ -79,7 +79,7 @@ include __DIR__ . '/../header.php';
   <div class="lp-wrap">
     <div class="lp-head"><span class="lp-eyebrow">FAQs</span><h2 class="lp-h2"><?= e($svName) ?> in <?= e($st) ?> — FAQs</h2></div>
     <?= $faqHtml ?>
-    <?= p_disclaimer() ?>
+    <?= p_disclaimer(loc_govt_number($S)) ?>
   </div>
 </section>
 

@@ -26,6 +26,9 @@ $faqs = [
     ["Which ambulance types are available from $st to Delhi?", "We arrange ICU ambulances, ventilator ambulances, oxygen-equipped BLS ambulances, ALS (Advanced Life Support) ambulances, cardiac ambulances, and bed-to-bed air ambulances from all $count districts of $st."],
     ["Is a doctor or paramedic provided for long-distance transfers from $st?", "Yes. Depending on the patient's stability, a trained critical-care paramedic, ICU nurse, or doctor can travel with the patient on request."],
 ];
+// All-India roll-out: the same hub also links every district page and state service page.
+$_local = loc_is_published($stateSlug);
+if ($_local) foreach ($S['faqs'] ?? [] as $f) $faqs[] = $f;
 $faqHtml = p_faq($faqs, $schemaFaq);
 
 $routeNames = array_map(fn($r) => $r['city'], array_values($routes));
@@ -79,6 +82,52 @@ include __DIR__ . '/../header.php';
   </div>
 </section>
 
+<?php if ($_local):
+    $_groups = [];
+    foreach ($S['districts'] as $_d) $_groups[$_d['division']][] = $_d;
+    ksort($_groups);
+    $_cards = [];
+    foreach (loc_services() as $_slug => $_sv) $_cards[] = [url_state_service($S, $_slug), $_slug, $_sv['name'] . ' in ' . $st];
+?>
+<section class="lp-section alt" id="districts">
+  <div class="lp-wrap">
+    <div class="lp-head">
+      <span class="lp-eyebrow">Within <?= e($st) ?></span>
+      <h2 class="lp-h2">Ambulance service in all <?= count($S['districts']) ?> districts of <?= e($st) ?></h2>
+      <p class="lp-p">Need an ambulance inside <?= e($st) ?>, for an emergency, a hospital admission or a transfer to <?= e($S['capital']) ?>? Choose your district for local coverage, referral hospitals and the services available there.</p>
+    </div>
+    <?php foreach ($_groups as $_div => $_ds): ?>
+      <div class="lp-division">
+        <?php if ($_div !== ''): ?><h3><?= e(loc_group_label($S) === 'division' ? "$_div division" : $_div) ?></h3><?php endif; ?>
+        <ul class="lp-dlist">
+          <?php foreach ($_ds as $_d): ?><li><a href="<?= e(url_district($S, $_d)) ?>">Ambulance Service in <?= e($_d['name']) ?></a><?php if ($_d['hq'] && stripos($_d['name'], $_d['hq']) === false): ?> <small>(<?= e($_d['hq']) ?>)</small><?php endif; ?></li><?php endforeach; ?>
+        </ul>
+      </div>
+    <?php endforeach; ?>
+  </div>
+</section>
+
+<section class="lp-section">
+  <div class="lp-wrap">
+    <?php if (!empty($S['article']['paras'])): ?>
+    <div class="lp-prose">
+      <div class="lp-head">
+        <span class="lp-eyebrow">Local guide · <?= e($st) ?></span>
+        <h2 class="lp-h2"><?= e($S['article']['h2'] ?? "Booking an ambulance in $st") ?></h2>
+      </div>
+      <?php foreach ($S['article']['paras'] as $_p): ?><p class="lp-p"><?= e($_p) ?></p><?php endforeach; ?>
+      <?php if ($S['hubs']): ?><ul class="lp-checks lp-mt-24"><?php foreach ($S['hubs'] as $_h): ?><li><?= e($_h) ?></li><?php endforeach; ?></ul><?php endif; ?>
+    </div>
+    <?php endif; ?>
+    <div class="lp-head lp-mt-24">
+      <span class="lp-eyebrow">Services in <?= e($st) ?></span>
+      <h2 class="lp-h2">Ambulance services across <?= e($st) ?></h2>
+    </div>
+    <?= p_service_cards($_cards) ?>
+  </div>
+</section>
+<?php endif; ?>
+
 <section class="lp-section alt">
   <div class="lp-wrap">
     <div class="lp-head">
@@ -86,7 +135,7 @@ include __DIR__ . '/../header.php';
       <h2 class="lp-h2">Choosing the right ambulance from <?= e($st) ?> to Delhi</h2>
     </div>
     <?= p_types_table() ?>
-    <?= p_disclaimer() ?>
+    <?= p_disclaimer(loc_govt_number($S)) ?>
   </div>
 </section>
 

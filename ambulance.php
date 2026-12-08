@@ -63,13 +63,17 @@ if (count($parts) === 2) {
         }
     }
 
-    [$R, $isAlias] = aiims_find_route($stateSlug, $token);
+    // A bare district slug of a published state is the district page (/ambulance/bihar/patna/), not a route alias.
+    $isBareDistrict = $token === $slugPart && loc_is_published($stateSlug)
+        && ($st = loc_state($stateSlug)) && (isset($st['districts'][$token]) || isset(loc_services()[$token]));
+    [$R, $isAlias] = $isBareDistrict ? [null, false] : aiims_find_route($stateSlug, $token);
     if ($R) {
         if ($isAlias || $slugPart !== $R['route_slug'] . '-to-delhi-ambulance') {
             header('Location: ' . $R['url'], true, 301);
             exit;
         }
 
+        $S              = loc_state($stateSlug);
         $static_page    = true;
         $page_canonical = $canonPath;
         include __DIR__ . '/templates/aiims-route.php';
