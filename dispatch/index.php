@@ -10,6 +10,7 @@ $q    = dp_clean((string) ($_GET['q'] ?? ''), 120);
 $type = (string) ($_GET['type'] ?? '');
 if (!isset(DP_TYPES[$type])) $type = '';
 $pick = max(0, (int) ($_GET['pick'] ?? 0));
+$radius = isset($_GET['km']) && in_array((int) $_GET['km'], DP_RADII, true) ? (int) $_GET['km'] : DP_RADIUS;   // 0 = any distance
 
 $all    = dp_drivers();
 $active = array_values(array_filter($all, fn($d) => !empty($d['active'])));
@@ -17,36 +18,60 @@ $pool   = $type === '' ? $active : array_values(array_filter($active, fn($d) => 
 
 $geo = ['results' => [], 'error' => ''];
 $place = null;
+$kind = 'point';
 $rows = [];
+$farther = 0;          // drivers with a map location left out because they are outside the area
 $suggest = [];
+$byName = [];
 if ($q !== '') {
     $needle = dp_lower($q);
     $digits = preg_replace('/\D+/', '', $q) ?? '';
+    $nameHit = fn(array $d) => str_contains(dp_lower($d['name'] ?? ''), $needle)
+        || (strlen($digits) >= 5 && str_contains(($d['phone'] ?? '') . ' ' . ($d['phone2'] ?? ''), $digits));
     // Searching a driver's name or number: show them, unless the words are also a real place.
-    $byName = array_filter($pool, fn($d) => str_contains(dp_lower($d['name'] ?? ''), $needle)
-        || (strlen($digits) >= 5 && str_contains(($d['phone'] ?? '') . ' ' . ($d['phone2'] ?? ''), $digits)));
+    $byName = array_filter($pool, $nameHit);
     $geo   = dp_geocode($q);
     $place = $geo['results'][$pick] ?? ($geo['results'][0] ?? null);
     if ($byName && $place && !($place['place'] ?? true) && !isset($_GET['pick'])) $place = null;
+    $kind = $place['kind'] ?? 'point';
+
     foreach ($pool as $d) {
-        $hit = str_contains(dp_haystack($d), $needle)
-            || (strlen($digits) >= 5 && str_contains(($d['phone'] ?? '') . ' ' . ($d['phone2'] ?? ''), $digits));
-        $hasLoc = isset($d['lat'], $d['lng']) && is_numeric($d['lat']) && is_numeric($d['lng']);
+        $hasLoc = is_numeric($d['lat'] ?? null) && is_numeric($d['lng'] ?? null);
         $km = ($place && $hasLoc) ? dp_km($place['lat'], $place['lng'], (float) $d['lat'], (float) $d['lng']) : null;
-        if ($km === null && !$hit) continue;
-        $rows[] = ['d' => $d, 'km' => $km, 'hit' => $hit, 'covers' => $hit && str_contains(dp_lower($d['areas'] ?? ''), $needle)];
+        // Which drivers belong to the searched place:
+        //   a state (Delhi, Bihar) -> drivers saved in that state;
+        //   a district, tehsil or city -> drivers inside its border or within the radius;
+        //   a village, town or pincode -> drivers within the radius (50 km unless changed).
+        if (!$place) $inArea = false;
+        elseif ($radius === 0) $inArea = $km !== null;
+        elseif ($kind === 'state') $inArea = dp_same_state($d, $place['name']) || (trim($d['state'] ?? '') === '' && dp_in_box($d, $place['bbox'] ?? null));
+        else $inArea = ($km !== null && $km <= $radius) || ($kind === 'area' && dp_in_box($d, $place['bbox'] ?? null));
+        // Drivers who list the place among the areas they cover, or whose saved place has these words, always show.
+        $covers = str_contains(dp_lower($d['areas'] ?? ''), $needle);
+        $savedHere = str_contains(dp_lower(($d['base'] ?? '') . ' | ' . ($d['place_label'] ?? '') . ' | ' . ($d['district'] ?? '')), $needle);
+        if (!$inArea && !$covers && !$savedHere && !$nameHit($d)) {
+            if ($km !== null) $farther++;
+            continue;
+        }
+        $rows[] = ['d' => $d, 'km' => $km, 'covers' => $covers];
     }
-    // Nearest first; drivers matched only by their saved words (no map location) go last.
+    // Nearest first; drivers without a map location go last.
     usort($rows, function ($a, $b) {
         if (($a['km'] === null) !== ($b['km'] === null)) return $a['km'] === null ? 1 : -1;
         return ($a['km'] ?? 0) <=> ($b['km'] ?? 0) ?: strcasecmp($a['d']['name'] ?? '', $b['d']['name'] ?? '');
     });
-    $kept = []; $n = 0;
-    foreach ($rows as $r) if ($r['hit'] || $n++ < DP_NEAREST) $kept[] = $r;
-    $rows = $kept;
+    if ($radius === 0 && count($rows) > DP_NEAREST) { $farther = count($rows) - DP_NEAREST; $rows = array_slice($rows, 0, DP_NEAREST); }
     if (!$geo['results']) $suggest = dp_suggest($q, $all);
 }
 $placeName = $place['name'] ?? $q;
+
+/** Link to this search with some settings changed. */
+function dp_search_url(array $change): string
+{
+    global $q, $type, $radius, $pick;
+    $p = array_merge(['q' => $q, 'type' => $type, 'km' => $radius === DP_RADIUS ? null : $radius, 'pick' => $pick ?: null], $change);
+    return 'index.php?' . http_build_query(array_filter($p, fn($v) => $v !== null && $v !== ''));
+}
 
 function dp_card(array $r, string $placeName): string
 {
@@ -89,8 +114,11 @@ dp_start($q !== '' ? 'Near ' . $q : 'Find', 'find');
   </label>
   <div class="search-row">
     <select name="type" aria-label="Ambulance type" data-autosubmit>
-      <option value="">Any ambulance type</option>
+      <option value="">All types</option>
       <?php foreach (DP_TYPES as $k => $label): ?><option value="<?= h($k) ?>"<?= $type === $k ? ' selected' : '' ?>><?= h($label) ?></option><?php endforeach; ?>
+    </select>
+    <select name="km" aria-label="How far" data-autosubmit>
+      <?php foreach (DP_RADII as $r): ?><option value="<?= $r ?>"<?= $radius === $r ? ' selected' : '' ?>><?= $r ? 'Within ' . $r . ' km' : 'Any distance' ?></option><?php endforeach; ?>
     </select>
     <button class="btn btn-main" type="submit">Search</button>
   </div>
@@ -107,20 +135,22 @@ dp_start($q !== '' ? 'Near ' . $q : 'Find', 'find');
   <?php endif; ?>
 <?php else: ?>
   <?php if ($geo['error']): ?><p class="msg warn"><?= h($geo['error']) ?></p><?php endif; ?>
-  <?php if ($place): ?>
+  <?php if ($place):
+      $n = count($rows);
+      $scope = $radius === 0 ? 'nearest to' : ($kind === 'state' ? 'in' : ($kind === 'area' ? 'in or within ' . $radius . ' km of' : 'within ' . $radius . ' km of')); ?>
     <div class="where">
-      <p>Nearest to <strong><?= h($place['label']) ?></strong> <a href="https://www.google.com/maps?q=<?= h($place['lat'] . ',' . $place['lng']) ?>" target="_blank" rel="noopener noreferrer">map</a></p>
+      <p><?= $n ? $n . ' driver' . ($n === 1 ? '' : 's') . ' ' . h($scope) : 'Searched' ?> <strong><?= h($place['label']) ?></strong> <a href="https://www.google.com/maps?q=<?= h($place['lat'] . ',' . $place['lng']) ?>" target="_blank" rel="noopener noreferrer">map</a></p>
       <?php if (count($geo['results']) > 1): ?>
-        <p class="alts">Not this place?
+        <details class="alts"><summary>Not this place? <?= count($geo['results']) - 1 ?> other match<?= count($geo['results']) === 2 ? '' : 'es' ?></summary>
           <?php foreach ($geo['results'] as $i => $r): if ($r === $place) continue; ?>
-            <a href="index.php?<?= h(http_build_query(['q' => $q, 'type' => $type, 'pick' => $i])) ?>"><?= h($r['label']) ?></a>
+            <a href="<?= h(dp_search_url(['pick' => $i])) ?>"><?= h($r['label']) ?></a>
           <?php endforeach; ?>
-        </p>
+        </details>
       <?php endif; ?>
-      <p class="muted small">Distances are in a straight line; the road distance is longer.</p>
+      <?php if ($rows): ?><p class="muted small">Distances are in a straight line; the road distance is longer.</p><?php endif; ?>
     </div>
   <?php elseif ($byName): ?>
-    <div class="where"><p>Drivers matching <strong>&ldquo;<?= h($q) ?>&rdquo;</strong><?php if ($geo['results']): ?> &middot; <a href="index.php?<?= h(http_build_query(['q' => $q, 'type' => $type, 'pick' => 0])) ?>">search it as a place</a><?php endif; ?></p></div>
+    <div class="where"><p>Drivers matching <strong>&ldquo;<?= h($q) ?>&rdquo;</strong><?php if ($geo['results']): ?> &middot; <a href="<?= h(dp_search_url(['pick' => 0])) ?>">search it as a place</a><?php endif; ?></p></div>
   <?php elseif (!$geo['error']): ?>
     <p class="msg warn">"<?= h($q) ?>" was not found on the map. Check the spelling, or try the nearest town, the tehsil, the district or the pincode.</p>
   <?php endif; ?>
@@ -130,10 +160,32 @@ dp_start($q !== '' ? 'Near ' . $q : 'Find', 'find');
     </p>
   <?php endif; ?>
 
+  <?php
+    // Wider searches to offer when drivers were left out: the next radius up, then any distance.
+    $wider = [];
+    if ($place && $farther > 0 && $radius !== 0) {
+        if ($kind !== 'state') foreach (DP_RADII as $r) if ($r > $radius) { $wider[] = ['Within ' . $r . ' km', dp_search_url(['km' => $r])]; break; }
+        $wider[] = ['Nearest at any distance', dp_search_url(['km' => 0])];
+    }
+  ?>
   <?php if ($rows): ?>
     <div class="cards"><?php foreach ($rows as $r) echo dp_card($r, $placeName); ?></div>
+    <?php if ($wider): ?>
+      <p class="wider"><?= $farther ?> more driver<?= $farther === 1 ? '' : 's' ?> farther away:
+        <?php foreach ($wider as [$label, $url]): ?><a class="btn btn-line btn-sm" href="<?= h($url) ?>"><?= h($label) ?></a> <?php endforeach; ?></p>
+    <?php endif; ?>
   <?php elseif ($place || $geo['error']): ?>
-    <p class="empty"><?= $pool ? 'No saved driver matches.' : ($type ? 'No active driver has a ' . h(DP_TYPES[$type]) . ' ambulance saved.' : 'No active drivers saved yet.') ?> <a href="drivers.php?new=1">Add a driver</a></p>
+    <div class="empty">
+      <?php if (!$pool): ?>
+        <p><?= $type ? 'No active driver has a ' . h(DP_TYPES[$type]) . ' ambulance saved.' : 'No active drivers saved yet.' ?> <a href="drivers.php?new=1">Add a driver</a></p>
+      <?php elseif ($place): ?>
+        <p><strong>No saved driver <?= $kind === 'state' && $radius !== 0 ? 'in' : 'within ' . $radius . ' km of' ?> <?= h($place['name']) ?>.</strong></p>
+        <?php if ($wider): ?><p class="wider"><?php foreach ($wider as [$label, $url]): ?><a class="btn btn-line btn-sm" href="<?= h($url) ?>"><?= h($label) ?></a> <?php endforeach; ?></p><?php endif; ?>
+        <p class="small muted"><a href="drivers.php?new=1">Add a driver</a> for this area.</p>
+      <?php else: ?>
+        <p>No saved driver matches. <a href="drivers.php?new=1">Add a driver</a></p>
+      <?php endif; ?>
+    </div>
   <?php endif; ?>
 <?php endif; ?>
 <?php dp_end();

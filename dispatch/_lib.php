@@ -21,6 +21,8 @@ const DP_SESSION_DAYS = 30;
 const DP_UA           = 'DispatchFinder/1.0';
 const DP_NEAREST      = 25;                 // drivers listed per search
 const DP_FAR_KM       = 100;                // cards beyond this are marked "far"
+const DP_RADIUS       = 50;                 // default search radius around a village or town (km)
+const DP_RADII        = [25, 50, 100, 200, 0];   // choices offered; 0 = any distance
 const DP_TYPES = [
     'bls' => 'BLS', 'als' => 'ALS', 'cardiac' => 'Cardiac', 'icu' => 'ICU', 'ventilator' => 'Ventilator',
     'neonatal' => 'Neonatal', 'transfer' => 'Patient transfer', 'deadbody' => 'Dead body', 'air' => 'Air ambulance',
@@ -298,8 +300,13 @@ function dp_photon(string $q): ?array
         if (($p['countrycode'] ?? '') !== 'IN' || !is_array($c)) continue;
         $name = $p['name'] ?? ($p['postcode'] ?? '');
         $placeish = in_array($p['osm_key'] ?? '', ['place', 'boundary'], true) || in_array($p['type'] ?? '', ['city', 'district', 'county', 'state', 'locality'], true) || ($p['osm_value'] ?? '') === 'postcode';
+        $type = $p['type'] ?? '';
+        $kind = ($type === 'state' || ($p['osm_value'] ?? '') === 'state') ? 'state'
+            : (in_array($type, ['county', 'district', 'city'], true) || ($p['osm_key'] ?? '') === 'boundary' ? 'area' : 'point');
+        $ext = $p['extent'] ?? null;                                   // [west, north, east, south]
         $out[] = ['name' => $name, 'label' => dp_label([$name, $p['city'] ?? '', $p['county'] ?? '', $p['state'] ?? '']),
-            'district' => $p['county'] ?? '', 'state' => $p['state'] ?? '', 'lat' => (float) $c[1], 'lng' => (float) $c[0], 'rank' => $placeish ? 0 : 1];
+            'district' => $p['county'] ?? '', 'state' => $p['state'] ?? '', 'lat' => (float) $c[1], 'lng' => (float) $c[0], 'rank' => $placeish ? 0 : 1,
+            'kind' => $kind, 'bbox' => is_array($ext) && count($ext) === 4 ? [(float) $ext[3], (float) $ext[0], (float) $ext[1], (float) $ext[2]] : null];
     }
     return $out;
 }
@@ -324,21 +331,27 @@ function dp_nominatim(string $q): ?array
         $name = ($r['name'] ?? '') ?: ($a['village'] ?? $a['town'] ?? $a['city'] ?? $a['postcode'] ?? '');
         $district = $a['state_district'] ?? $a['county'] ?? '';
         $placeish = in_array($r['category'] ?? '', ['place', 'boundary'], true) || ($r['addresstype'] ?? '') === 'postcode';
+        $at = $r['addresstype'] ?? '';
+        $bb = $r['boundingbox'] ?? null;                               // [south, north, west, east]
         $out[] = ['name' => $name, 'label' => dp_label([$name, $a['village'] ?? $a['town'] ?? $a['city'] ?? '', $district, $a['state'] ?? '']),
-            'district' => $district, 'state' => $a['state'] ?? '', 'lat' => (float) $r['lat'], 'lng' => (float) $r['lon'], 'rank' => $placeish ? 0 : 1];
+            'district' => $district, 'state' => $a['state'] ?? '', 'lat' => (float) $r['lat'], 'lng' => (float) $r['lon'], 'rank' => $placeish ? 0 : 1,
+            'kind' => $at === 'state' ? 'state' : (in_array($at, ['state_district', 'county', 'city', 'district', 'municipality'], true) ? 'area' : 'point'),
+            'bbox' => is_array($bb) && count($bb) === 4 ? [(float) $bb[0], (float) $bb[2], (float) $bb[1], (float) $bb[3]] : null];
     }
     return $out;
 }
 
 /**
- * Find a place in India. Returns ['results' => [[name, label, district, state, lat, lng, place], ...], 'error' => ''|message].
+ * Find a place in India. Returns ['results' => [[name, label, district, state, lat, lng, place, kind, bbox], ...], 'error' => ''|message].
+ * kind is 'state', 'area' (district, tehsil, city) or 'point'; bbox is [south, west, north, east] or null.
  * Towns, villages, districts and pincodes come before shops, roads and other points.
  */
 function dp_geocode(string $q): array
 {
     $q = dp_clean($q, 120);
-    $key = dp_lower(preg_replace('/\s+/', ' ', $q) ?? $q);
-    if ($key === '') return ['results' => [], 'error' => ''];
+    $norm = dp_lower(preg_replace('/\s+/', ' ', $q) ?? $q);
+    if ($norm === '') return ['results' => [], 'error' => ''];
+    $key = 'v2|' . $norm;                     // v2: answers carry kind and bbox
     $cache = dp_read('geocache.json');
     $hit = $cache[$key] ?? null;
     if ($hit && time() - ($hit['t'] ?? 0) < ($hit['r'] ? 30 * 86400 : 86400)) return ['results' => $hit['r'], 'error' => ''];
@@ -361,6 +374,7 @@ function dp_geocode(string $q): array
         if (count($out) >= 8) break;
     }
     dp_update('geocache.json', function (array $c) use ($key, $out) {
+        foreach ($c as $k => $v) if (!str_starts_with((string) $k, 'v2|')) unset($c[$k]);   // drop answers saved before v2
         if (count($c) > 3000) { uasort($c, fn($a, $b) => ($a['t'] ?? 0) <=> ($b['t'] ?? 0)); $c = array_slice($c, 500, null, true); }
         $c[$key] = ['t' => time(), 'r' => $out];
         return $c;
@@ -379,6 +393,21 @@ function dp_km_show(float $km): string
 {
     if ($km < 1) return 'under 1 km';
     return ($km < 10 ? number_format($km, 1) : number_format($km)) . ' km';
+}
+
+/** Is the driver's map point inside a [south, west, north, east] box? */
+function dp_in_box(array $d, ?array $box): bool
+{
+    if (!$box || !is_numeric($d['lat'] ?? null) || !is_numeric($d['lng'] ?? null)) return false;
+    return $d['lat'] >= $box[0] && $d['lat'] <= $box[2] && $d['lng'] >= $box[1] && $d['lng'] <= $box[3];
+}
+
+/** Is the driver saved in this state? (A driver's state is filled in from the map when they are added.) */
+function dp_same_state(array $d, string $state): bool
+{
+    $a = dp_lower(trim($d['state'] ?? ''));
+    $b = dp_lower(trim($state));
+    return $a !== '' && $b !== '' && ($a === $b || str_contains($a, $b) || str_contains($b, $a));
 }
 
 /** Places saved with drivers that are spelled like $q (for "Did you mean"). */
