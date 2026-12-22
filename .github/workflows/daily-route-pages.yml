@@ -1,0 +1,109 @@
+name: Publish Daily Route Pages
+
+# Publishes the Delhi-to-district route pages a few a day (3 by default), following
+# data/routes/publish-schedule.php. The page files are switched from draft to published by
+# tools/routes/publish-due.php, committed and pushed; Hostinger's auto-deploy picks up the push.
+# Every run also loads and renders all route pages and fails if one is broken, so a bad edit shows up
+# as a red run the same day, not only on that page's release date.
+
+on:
+  schedule:
+    # GitHub starts scheduled runs late, often by 5 hours or more, and sometimes drops one, so there are
+    # three tries a day: 07:37, 13:37 and 19:37 IST (02:07, 08:07, 14:07 UTC). The script counts the pages
+    # already published on the current IST date, so the first run of a day publishes up to 3 pages and
+    # the later runs that day find nothing to do. A page never goes out before its scheduled date.
+    - cron: '7 2 * * *'
+    - cron: '7 8 * * *'
+    - cron: '7 14 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only show which page(s) would be published and test them; do not commit or push'
+        type: boolean
+        required: false
+        default: false
+      force_date:
+        description: 'Only with dry run: act as if today (IST) were this date (YYYY-MM-DD)'
+        required: false
+        default: ''
+
+concurrency:
+  group: daily-route-pages-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-due-route-pages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          # The branch's newest commit when this step runs, not the commit the run was queued on: a run that
+          # waited behind another (concurrency group) must see the pages that run just published.
+          ref: ${{ github.ref_name }}
+          fetch-depth: 1
+
+      - name: Publish the pages due today (IST)
+        id: publish
+        shell: bash
+        env:
+          FORCE_DATE: ${{ inputs.force_date }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          if ! command -v php >/dev/null 2>&1; then
+            echo "::error::PHP is not available on this runner."
+            exit 1
+          fi
+          php -v | head -n 1
+          ARGS=("--github-output=$GITHUB_OUTPUT")
+          PLAN_ARGS=("--plan")
+          if [[ -n "${FORCE_DATE:-}" ]]; then
+            # publish-due.php refuses a real run for a date other than today (IST); a dry run may use any date.
+            ARGS+=("--date=$FORCE_DATE")
+            PLAN_ARGS+=("--date=$FORCE_DATE")
+          fi
+          if [[ "${DRY_RUN:-false}" == "true" ]]; then
+            ARGS+=("--dry-run")
+          fi
+          php tools/routes/publish-due.php "${ARGS[@]}"
+          echo "--- Schedule after this run ---"
+          php tools/routes/publish-due.php "${PLAN_ARGS[@]}"
+
+      - name: Commit and push to trigger Hostinger auto-deploy
+        if: steps.publish.outputs.count != '0' && inputs.dry_run != true
+        shell: bash
+        env:
+          TODAY_IST: ${{ steps.publish.outputs.today }}
+          SLUGS: ${{ steps.publish.outputs.slugs }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/routes/pages
+          if git diff --cached --quiet; then
+            echo "Nothing staged to commit."
+            exit 0
+          fi
+          git commit -m "chore(routes): publish scheduled page(s) for ${TODAY_IST} (${SLUGS})"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Check that every route page loads and renders
+        if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
+        shell: bash
+        run: php tools/routes/publish-due.php --check
+
+      - name: Fail the run if a page could not be published
+        if: ${{ !cancelled() && (steps.publish.outputs.failed != '' || steps.publish.outputs.broken != '') }}
+        shell: bash
+        env:
+          FAILED: ${{ steps.publish.outputs.failed }}
+          BROKEN: ${{ steps.publish.outputs.broken }}
+        run: |
+          if [[ -n "$FAILED" ]]; then echo "::error::Left as draft because the page failed its checks: ${FAILED}. Fix the page file; it goes out on the next run."; fi
+          if [[ -n "$BROKEN" ]]; then echo "::error::These page files do not load, so the site skips them: ${BROKEN}. Fix them."; fi
+          exit 1
