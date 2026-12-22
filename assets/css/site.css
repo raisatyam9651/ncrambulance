@@ -2,8 +2,13 @@
    server-rendered location pages). Design tokens come from colors_and_type.css. */
 
 html { scroll-behavior: smooth; overflow-x: hidden; }
-body { margin: 0; background: var(--canvas); color: var(--ink); font-family: var(--font-sans); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font-family: var(--font-sans); overflow-x: hidden; overflow-x: clip; -webkit-font-smoothing: antialiased; }
 section[id], div[id] { scroll-margin-top: 96px; }
+/* Keep the header sticky. "overflow-x: hidden" on body made body a scroll container that never scrolls,
+   so position: sticky had nothing to stick to ("clip" does not; browsers without it keep "hidden").
+   On design-component pages the runtime (support.js) also sizes #dc-root > .sc-host to one screen, which
+   ended the header's sticky range there; "html" in the selector outranks that rule, added later at boot. */
+html #dc-root > .sc-host { height: auto; min-height: 100%; }
 img, svg { display: block; }
 input, select, textarea, button { font-family: var(--font-sans); }
 [data-show-mobile] { display: none; }
@@ -17,27 +22,6 @@ input, select, textarea, button { font-family: var(--font-sans); }
 [data-faq][open] summary [data-chev] { transform: rotate(180deg); }
 @keyframes livepulse { 0%,100% { box-shadow: 0 0 0 0 rgba(16,185,129,.55); } 70% { box-shadow: 0 0 0 8px rgba(16,185,129,0); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
-
-/* ---------- Footer: "We are also serving in these areas" dropdown ---------- */
-.areas { margin-top: clamp(36px, 4vw, 52px); border: 1px solid rgba(255,255,255,.14); border-radius: 24px; background: rgba(255,255,255,.04); }
-.areas > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px; font-size: 15px; font-weight: 800; color: #fff; }
-.areas > summary::-webkit-details-marker { display: none; }
-.areas > summary::marker { content: ''; }
-.areas > summary .areas-count { font-size: 12.5px; font-weight: 700; color: rgba(255,255,255,.55); margin-left: 8px; }
-.areas > summary .areas-chev { flex: none; transition: transform 180ms var(--ease); }
-.areas[open] > summary .areas-chev { transform: rotate(180deg); }
-.areas > summary:hover { color: #FCD34D; }
-.areas-body { padding: 0 22px 22px; }
-.areas-parent { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; font-size: 13.5px; font-weight: 700; color: #FCD34D; text-decoration: none; }
-.areas-parent:hover { text-decoration: underline; }
-.areas-cols { margin: 0; padding: 0; list-style: none; columns: 4; column-gap: 28px; }
-.areas-cols li { break-inside: avoid; padding: 4px 0; }
-.areas-cols a { font-size: 13.5px; line-height: 1.45; color: rgba(255,255,255,.72); text-decoration: none; }
-.areas-cols a:hover { color: #fff; text-decoration: underline; }
-.areas-cols a[aria-current="page"] { color: #fff; font-weight: 700; }
-@media (max-width: 1000px) { .areas-cols { columns: 3; } }
-@media (max-width: 760px)  { .areas-cols { columns: 2; } }
-@media (max-width: 460px)  { .areas-cols { columns: 1; } }
 
 /* ---------- Home: photo headers on ambulance-type cards ---------- */
 .type-photo { margin: -28px -28px 4px; aspect-ratio: 16/10; overflow: hidden; border-radius: 32px 32px 0 0; background: var(--canvas); }
@@ -153,8 +137,6 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 /* Header nav hover (static pages have no style-hover runtime) */
 .nav-link { font-size: 15px; font-weight: 600; color: var(--ink-soft); text-decoration: none; }
 .nav-link:hover, .nav-link[aria-current="page"] { color: var(--ink); }
-.foot-link { font-size: 14.5px; color: rgba(255,255,255,.8); text-decoration: none; }
-.foot-link:hover { color: #fff; }
 
 /* ---------- Header & Mobile Drawer ---------- */
 .hdr { position: sticky; top: 0; z-index: 60; background: rgba(245,244,247,0.78); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--line); }
@@ -172,37 +154,44 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .hdr-call { align-items: center; gap: 8px; padding: 12px 18px; border-radius: 16px; background: linear-gradient(180deg,#EF4444 0%,#DC2626 100%); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 16px 34px -18px rgba(220,38,38,.85); white-space: nowrap; }
 .hdr-wa { align-items: center; gap: 8px; padding: 12px 16px; border-radius: 16px; background: rgba(16,185,129,.12); border: 1px solid rgba(16,185,129,.35); color: #047857; font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; }
 .hdr-toggle { display: none; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; flex: none; }
-.hdr-mob-menu { display: none; }
-.hdr-mob-menu.is-open { display: block; }
-.hdr-mob-panel { border-top: 1px solid var(--line); background: var(--card); padding: 16px clamp(16px,4vw,64px) 24px; display: grid; gap: 4px; }
+/* Open state: assets/js/site-nav.js puts .nav-open on <html> (outside the React tree of the design-component pages). */
+.hdr-toggle-close { display: none; }
+.nav-open .hdr-toggle-open { display: none; }
+.nav-open .hdr-toggle-close { display: block; }
+/* The panel overlays the page below the header instead of pushing it down: the header never changes
+   height, so opening the menu cannot make the browser shift the page (scroll anchoring). */
+.hdr-mob-menu { display: none; position: absolute; left: 0; right: 0; top: 100%; }
+.nav-open .hdr-mob-menu { display: block; }
+@media (min-width: 1081px) { .nav-open .hdr-mob-menu { display: none; } }
+@media (hover: none) { .nav-open body { cursor: pointer; } }  /* iOS Safari only fires click (tap outside closes the menu) on "clickable" elements */
+.hdr-mob-panel { box-sizing: border-box; box-shadow: 0 28px 48px -28px rgba(15,23,42,.45); border-top: 1px solid var(--line); background: var(--card); padding: 16px clamp(16px,4vw,64px) 24px; display: grid; gap: 4px; max-height: calc(100vh - 76px); max-height: calc(100dvh - 76px); overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 860px) { .hdr-mob-panel { max-height: calc(100vh - 166px); max-height: calc(100dvh - 166px); } } /* clear of the bottom call bar */
 .hdr-mob-link { padding: 12px 4px; font-weight: 600; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-soft); }
 .hdr-mob-wa { padding: 12px 4px; font-weight: 700; color: #047857; text-decoration: none; display: flex; align-items: center; gap: 8px; }
 
-/* ---------- Footer, Floating CTAs & Mobile Action Bar ---------- */
-.ftr { background: #1a1147; color: #fff; padding: clamp(52px,7vw,88px) 0 0; }
+/* ---------- Footer (ambulance types + legal row), Floating CTAs & Mobile Action Bar ---------- */
+.ftr { background: #1a1147; color: #fff; padding: clamp(28px,3.5vw,44px) 0 0; }
 .ftr-wrap { max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px,5vw,64px); }
-.ftr-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(200px,100%),1fr)); gap: clamp(28px,3vw,48px); }
-.ftr-brand-col { min-width: 200px; }
-.ftr-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-.ftr-mark { width: 42px; height: 42px; border-radius: 14px; background: linear-gradient(180deg,#EF4444 0%,#DC2626 100%); display: grid; place-items: center; flex: none; }
-.ftr-brand-name { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; color: #fff; }
-.ftr-desc { margin: 0 0 18px; font-size: 14.5px; line-height: 1.65; color: rgba(255,255,255,.6); max-width: 34ch; }
-.ftr-live { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: rgba(16,185,129,.16); color: #6EE7B7; font-size: 13px; font-weight: 700; }
-.ftr-live-dot { width: 7px; height: 7px; border-radius: 50%; background: #10B981; }
-.ftr-col-title { margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.5); }
-.ftr-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
-.foot-link.ftr-all-loc { font-weight: 700; color: #FCD34D; }
-.ftr-contact-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
-.ftr-contact-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; color: rgba(255,255,255,.8); }
-.ftr-contact-list li svg { flex: none; margin-top: 2px; }
-.ftr-tel { font-size: 14.5px; font-weight: 700; color: #fff; text-decoration: none; }
-.ftr-wa { font-size: 14.5px; color: rgba(255,255,255,.8); text-decoration: none; }
-.ftr-bottom { margin-top: clamp(36px,4vw,56px); padding: 22px 0; border-top: 1px solid rgba(255,255,255,.12); display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
-.ftr-copy { margin: 0; font-size: 13px; color: rgba(255,255,255,.5); }
-.ftr-legal { display: flex; flex-wrap: wrap; gap: 20px; }
-.ftr-legal a { font-size: 13px; color: rgba(255,255,255,.6); text-decoration: none; }
+.ftr-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-bottom: clamp(18px,2.2vw,24px); border-bottom: 1px solid rgba(255,255,255,.12); }
+.ftr-brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.ftr-mark { width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(180deg,#EF4444 0%,#DC2626 100%); display: grid; place-items: center; flex: none; }
+.ftr-brand-name { font-weight: 800; font-size: 17px; letter-spacing: -0.02em; color: #fff; }
+.ftr-tel { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 800; color: #fff; text-decoration: none; }
+.ftr-tel:hover { color: #FCD34D; }
+.ftr-svc { padding: clamp(18px,2.2vw,24px) 0; }
+.ftr-col-title { margin: 0 0 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.62); }
+.ftr-svc-list { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0 28px; }
+@media (max-width: 640px) { .ftr-svc-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; } }
+.ftr-svc-list a { display: inline-block; padding: 7px 0; font-size: 14.5px; line-height: 1.35; color: rgba(255,255,255,.82); text-decoration: none; }
+.ftr-svc-list a:hover { color: #fff; text-decoration: underline; }
+.ftr-svc-list a[aria-current="page"] { color: #fff; font-weight: 700; }
+.ftr-bottom { padding: 16px 0; border-top: 1px solid rgba(255,255,255,.12); display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; justify-content: space-between; }
+.ftr-copy { margin: 0; font-size: 13px; color: rgba(255,255,255,.62); }
+.ftr-legal { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.ftr-legal a { display: inline-block; padding: 6px 0; font-size: 13px; color: rgba(255,255,255,.72); text-decoration: none; }
 .ftr-legal a:hover { color: #fff; }
-.ftr-disc { margin: 0; padding-bottom: 26px; font-size: 12px; line-height: 1.6; color: rgba(255,255,255,.38); max-width: 90ch; }
+.ftr-disc { margin: 0; padding-bottom: 22px; font-size: 12px; line-height: 1.6; color: rgba(255,255,255,.55); max-width: 90ch; }
+@media (min-width: 861px) { .ftr-disc { padding-bottom: 96px; } }  /* scrolled to the end, the floating Call/WhatsApp buttons (58px tall, 24px up) sit below the text */
 .ftr-mob-spacer { height: 78px; }
 
 .float-ctas { position: fixed; right: 24px; bottom: 24px; z-index: 70; display: flex; align-items: center; gap: 12px; }
@@ -280,6 +269,8 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .hp-form-row { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(230px,100%),1fr)); gap: 16px; }
 .hp-form-row-align { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(230px,100%),1fr)); gap: 16px; align-items: start; }
 .hp-field { display: grid; gap: 7px; }
+/* A select is as wide as its longest option; without these the form spills out of its card on 320px screens. */
+.hp-form > *, .hp-form-row > *, .rt-needs { min-width: 0; }
 .hp-field-wide { display: grid; gap: 7px; grid-column: span 2; min-width: 0; }
 @media (max-width: 560px) { .hp-field-wide { grid-column: auto; } }
 .hp-label { font-size: 13px; font-weight: 700; color: var(--ink); }
@@ -552,4 +543,54 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .lp-prose .lp-p + .lp-p { margin-top: 14px; }
 .hp-chips a { text-decoration: none; }
 .hp-chips a:hover span { color: var(--ink); text-decoration: underline; }
+.hp-city-card h3 a { color: inherit; text-decoration: none; }
+.hp-city-card h3 a:hover { text-decoration: underline; }
 .lp-checks.lp-mt-24, .lp-head.lp-mt-24 { margin-top: 32px; }
+
+/* ---------- Delhi-to-destination route pages (templates/route-page.php) ---------- */
+.rt-preview { position: sticky; top: 72px; z-index: 50; margin: 0; padding: 10px clamp(20px,5vw,64px); background: #FEF3C7; border-bottom: 1px solid #F59E0B; color: #78350F; font-size: 14px; line-height: 1.5; }
+.rt-draft-link { text-decoration: underline dashed; text-underline-offset: 3px; }
+.lp-prose .rt-h3, .lp-panel .rt-h3 { margin-top: 30px; }
+.lp-prose .lp-h3 + .lp-p { margin-top: 10px; }
+.rt-diagram { margin: 0 0 clamp(28px,4vw,44px); padding: clamp(12px,2vw,20px); background: var(--card); border: 1px solid var(--line); border-radius: 28px; }
+.rt-diagram img { display: block; width: 100%; height: auto; }
+.rt-diagram figcaption { margin-top: 10px; font-size: 13px; color: var(--ink-muted); text-align: center; }
+.rt-corridor { margin-top: clamp(30px,4vw,44px); }
+.rt-corridor .lp-h3 { font-size: 21px; }
+.rt-table-wrap { margin-top: 16px; }
+.rt-table td:first-child { white-space: normal; }
+.rt-table small { font-weight: 500; color: var(--ink-muted); }
+.rt-table td:nth-child(2), .rt-table td:nth-child(3) { white-space: nowrap; }
+.rt-pick-grid { margin-top: 28px; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }
+.rt-plain { display: grid; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+.rt-plain li { display: grid; gap: 2px; font-size: 15px; line-height: 1.5; color: var(--ink-soft); }
+.rt-plain strong { color: var(--ink); font-weight: 700; }
+.rt-plain span { font-size: 14px; color: var(--ink-muted); }
+.rt-book .lp-head { margin-bottom: 24px; }
+.rt-needs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px,100%),1fr)); gap: 10px; margin: 0; padding: 0; border: 0; }
+.rt-needs legend { margin-bottom: 10px; padding: 0; }
+.rt-need { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); font-size: 14.5px; color: var(--ink-soft); cursor: pointer; }
+.rt-need input { width: 18px; height: 18px; accent-color: #DC2626; flex: none; }
+.rt-privacy { margin: 0; }
+.rt-error { margin: 0; padding: 10px 14px; border-radius: 12px; background: rgba(220,38,38,.08); color: #B91C1C; font-size: 14px; font-weight: 600; }
+.rt-form-ctas { margin-top: 4px; }
+.rt-form-ctas .btn { max-width: 100%; white-space: normal; text-align: center; }  /* long labels wrap on 320px screens */
+.rt-form button.btn { border: 0; cursor: pointer; font-family: inherit; }
+.rt-cta .lp-note { margin-top: 18px; }
+.rt-cta .lp-band .btn-wa { background: #047857; color: #fff; }
+.rt-cta .lp-band .btn-wa:hover { background: #065F46; }
+@media (max-width: 720px) { .rt-preview { top: 64px; } }
+
+/* Route pages: district blocks */
+.rt-hero-map { background: #fff; }
+.rt-hero-map img { object-fit: contain; }
+.rt-route { align-items: start; }
+.rt-route-side { display: grid; gap: 18px; }
+.rt-dl { display: grid; gap: 0; margin: 14px 0 0; }
+.rt-dl > div { display: grid; grid-template-columns: minmax(110px, 34%) 1fr; gap: 14px; padding: 11px 0; border-top: 1px solid var(--line); }
+.rt-dl > div:first-child { border-top: 0; }
+.rt-dl dt { font-size: 13px; font-weight: 700; color: var(--ink-muted); }
+.rt-dl dd { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.rt-table caption { caption-side: top; text-align: left; font-weight: 800; font-size: 15px; color: var(--ink); padding: 14px 16px 6px; }
+.rt-after-table { margin-top: 22px; }
+.rt-types li strong { color: var(--ink); }

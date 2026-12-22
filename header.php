@@ -88,6 +88,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="<?= DS_CSS ?>">
 <link rel="stylesheet" href="/assets/css/site.css?v=<?= filemtime(__DIR__ . '/assets/css/site.css') ?>">
+<script src="/assets/js/site-nav.js?v=<?= filemtime(__DIR__ . '/assets/js/site-nav.js') ?>" defer></script>
 <?php foreach ($page_schema as $schema): ?>
 <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
 <?php endforeach; ?>
@@ -137,16 +138,18 @@ if (strpos((string)$page_robots, 'noindex') === false) {
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"/></svg>
         <span>WhatsApp</span>
       </a>
-      <button data-nav-toggle class="hdr-toggle" type="button" onclick="document.getElementById('mobile-menu').classList.toggle('is-open');" aria-label="Open menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <?php /* Opened by assets/js/site-nav.js. No inline onclick: the React runtime pages drop it. */ ?>
+      <button data-nav-toggle class="hdr-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+        <svg class="hdr-toggle-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        <svg class="hdr-toggle-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
       </button>
     </div>
   </div>
 
   <div id="mobile-menu" class="hdr-mob-menu">
-    <div class="hdr-mob-panel">
+    <nav class="hdr-mob-panel" aria-label="Menu">
       <a href="/" class="hdr-mob-link">Home</a>
-      <a href="/#about" onclick="document.getElementById('mobile-menu').classList.remove('is-open')" class="hdr-mob-link">About Us</a>
+      <a href="/#about" class="hdr-mob-link">About Us</a>
       <a href="/ambulance/" class="hdr-mob-link">Locations</a>
       <a href="/blog/" class="hdr-mob-link">Blog</a>
       <a href="/contact" class="hdr-mob-link">Contact</a>
@@ -154,6 +157,6 @@ if (strpos((string)$page_robots, 'noindex') === false) {
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"/></svg>
         WhatsApp Us (24/7)
       </a>
-    </div>
+    </nav>
   </div>
 </header>

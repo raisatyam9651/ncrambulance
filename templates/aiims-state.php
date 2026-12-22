@@ -34,6 +34,7 @@ $faqHtml = p_faq($faqs, $schemaFaq);
 $routeNames = array_map(fn($r) => $r['city'], array_values($routes));
 $page_schema = [$schemaCrumbs, p_service_schema("$st to Delhi Ambulance", $st, $url, $routeNames, $page_desc), $schemaFaq];
 $AREAS = aiims_areas_context($stateSlug);
+if ($_local) $AREAS['ctx'] = ['state' => $stateSlug, 'district' => null, 'svc' => null];  // footer: this hub's own service pages
 
 include __DIR__ . '/../header.php';
 ?>
@@ -62,6 +63,12 @@ include __DIR__ . '/../header.php';
         <li><a href="<?= e($r['url']) ?>"><?= e($r['city']) ?> to Delhi ambulance</a></li>
       <?php endforeach; ?>
     </ul>
+    <?php // Link to the Delhi-to-state route hub (data/routes/pages), only once it is published
+      $_rtHub = 'ambulance-service-delhi-to-' . $S['slug'];
+      if (is_file(__DIR__ . '/../data/routes/pages/' . $_rtHub . '.php')) require_once __DIR__ . '/../inc/routes.php';
+      if (function_exists('route_is_published') && route_is_published($_rtHub)): ?>
+      <p class="lp-p lp-mt-24">Taking a patient the other way, from a Delhi NCR hospital home to <?= e($st) ?>? See the <a class="lp-link" href="<?= e(route_url($_rtHub)) ?>">Delhi to <?= e($st) ?> ambulance</a> page for routes, distances and planning by district.</p>
+    <?php endif; ?>
   </div>
 </section>
 

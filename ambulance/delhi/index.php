@@ -800,6 +800,7 @@ include __DIR__ . '/../../header.php';
   </section>
 </main>
 
+<?php $AREAS = loc_areas_for_state('delhi');  // footer: link the Delhi service pages this hub links to ?>
 <?php include __DIR__ . '/../../footer.php'; ?>
 
 

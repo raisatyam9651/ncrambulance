@@ -303,6 +303,8 @@ function loc_areas_for_state($stateSlug, $svcSlug = null, $currentDistrict = nul
         'parent_href' => $svc ? url_state_service($s, $svcSlug) : url_state($s),
         'parent_text' => ($svc ? $svc['name'] : 'Ambulance Service') . ' in ' . $s['name'] . ' (' . count($s['districts']) . ' districts)',
         'links'       => $links,
+        // Read by footer.php: its ambulance-type links point to this place's service pages.
+        'ctx'         => ['state' => $stateSlug, 'district' => $currentDistrict, 'svc' => $svc ? $svcSlug : null],
     ];
 }
 
