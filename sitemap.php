@@ -34,6 +34,7 @@ foreach (['delhi', 'gurgaon', 'noida', 'ghaziabad', 'faridabad', 'greater-noida'
     $add("/ambulance/$p/", $pageDate("ambulance/$p/index.php"), '0.9', '/assets/img/emergency-ambulance.webp');
 }
 $add('/contact', $pageDate('contact.php'), '0.6');
+$add('/work-with-us', $pageDate('work-with-us.php'), '0.5');
 foreach (['privacy-policy', 'terms-and-conditions', 'disclaimer'] as $p) {
     $add("/$p.php", $pageDate("$p.php"), '0.3');
 }

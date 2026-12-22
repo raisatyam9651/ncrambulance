@@ -50,6 +50,7 @@ foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulanc
     <div class="ftr-bottom">
       <p class="ftr-copy">© <span><?= date('Y') ?></span> <?= e(BRAND) ?>. All rights reserved.</p>
       <div class="ftr-legal">
+        <a href="/work-with-us">Register Your Ambulance</a>
         <a href="/privacy-policy.php">Privacy Policy</a>
         <a href="/terms-and-conditions.php">Terms &amp; Conditions</a>
         <a href="/disclaimer.php">Disclaimer</a>

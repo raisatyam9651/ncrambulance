@@ -576,6 +576,7 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .rt-form-ctas { margin-top: 4px; }
 .rt-form-ctas .btn { max-width: 100%; white-space: normal; text-align: center; }  /* long labels wrap on 320px screens */
 .rt-form button.btn { border: 0; cursor: pointer; font-family: inherit; }
+.pr-notes { resize: vertical; min-height: 96px; line-height: 1.5; }  /* /work-with-us form */
 .rt-cta .lp-note { margin-top: 18px; }
 .rt-cta .lp-band .btn-wa { background: #047857; color: #fff; }
 .rt-cta .lp-band .btn-wa:hover { background: #065F46; }

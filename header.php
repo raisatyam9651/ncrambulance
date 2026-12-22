@@ -152,6 +152,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
       <a href="/#about" class="hdr-mob-link">About Us</a>
       <a href="/ambulance/" class="hdr-mob-link">Locations</a>
       <a href="/blog/" class="hdr-mob-link">Blog</a>
+      <a href="/work-with-us" class="hdr-mob-link">Work With Us</a>
       <a href="/contact" class="hdr-mob-link">Contact</a>
       <a href="<?= wa_href() ?>" target="_blank" rel="noopener" class="hdr-mob-wa">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"/></svg>
