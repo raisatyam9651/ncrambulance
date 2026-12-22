@@ -483,31 +483,31 @@ include __DIR__ . '/header.php';
 
       <div data-reveal class="hp-cities-grid">
         <div class="hp-city-card">
-          <h3>Delhi</h3>
+          <h3><a href="/ambulance/delhi/">Delhi</a></h3>
           <div class="hp-chips">
-            <span>South Delhi</span><span>North Delhi</span><span>East Delhi</span><span>West Delhi</span><span>Central Delhi</span><span>Dwarka</span><span>Rohini</span><span>Saket</span><span>Vasant Kunj</span><span>Janakpuri</span><span>Lajpat Nagar</span><span>Karol Bagh</span>
+            <span>South Delhi</span><span>North Delhi</span><span>East Delhi</span><span>West Delhi</span><span>Central Delhi</span><a href="/ambulance/delhi/dwarka/"><span>Dwarka</span></a><span>Rohini</span><span>Saket</span><span>Vasant Kunj</span><span>Janakpuri</span><span>Lajpat Nagar</span><span>Karol Bagh</span>
           </div>
         </div>
         <div class="hp-city-card">
-          <h3>Gurgaon / Gurugram</h3>
+          <h3><a href="/ambulance/gurgaon/">Gurgaon / Gurugram</a></h3>
           <div class="hp-chips">
             <span>DLF</span><span>Cyber City</span><span>Golf Course Road</span><span>Sohna Road</span><span>Manesar</span><span>Sector 14</span><span>Sector 29</span><span>Sector 56</span>
           </div>
         </div>
         <div class="hp-city-card">
-          <h3>Noida</h3>
+          <h3><a href="/ambulance/noida/">Noida</a></h3>
           <div class="hp-chips">
-            <span>Sector 18</span><span>Sector 62</span><span>Sector 15</span><span>Sector 16</span><span>Sector 27</span><span>Greater Noida</span>
+            <span>Sector 18</span><span>Sector 62</span><span>Sector 15</span><span>Sector 16</span><span>Sector 27</span><a href="/ambulance/greater-noida/"><span>Greater Noida</span></a>
           </div>
         </div>
         <div class="hp-city-card">
-          <h3>Ghaziabad</h3>
+          <h3><a href="/ambulance/ghaziabad/">Ghaziabad</a></h3>
           <div class="hp-chips">
             <span>Indirapuram</span><span>Vaishali</span><span>Vasundhara</span><span>Crossings Republik</span><span>Raj Nagar</span>
           </div>
         </div>
         <div class="hp-city-card">
-          <h3>Faridabad</h3>
+          <h3><a href="/ambulance/faridabad/">Faridabad</a></h3>
           <div class="hp-chips">
             <span>Sector 15</span><span>Sector 16</span><span>NIT</span><span>Greater Faridabad</span>
           </div>
