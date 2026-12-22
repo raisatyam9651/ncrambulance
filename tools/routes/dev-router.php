@@ -10,7 +10,7 @@ chdir($root);
 
 if (preg_match('#^/ambulance-service-[a-z0-9-]+-to-[a-z0-9-]+/?$#i', $uri)) { require $root . '/route.php'; return true; }
 if ($uri === '/sitemap.xml') { require $root . '/sitemap.php'; return true; }
-if (preg_match('#^/(data|inc|templates)/#', $uri)) { http_response_code(403); return true; }
+if (preg_match('#^/(data|inc|templates|dispatch/data)/|^/dispatch/_#', $uri)) { http_response_code(403); return true; }
 
 $file = $root . $uri;
 if (is_file($file) && substr($file, -4) !== '.php') return false;                      // static asset
