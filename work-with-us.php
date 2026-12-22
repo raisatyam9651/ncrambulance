@@ -10,7 +10,7 @@ require_once __DIR__ . '/inc/partials.php';
 
 $static_page    = true;
 $page_title     = 'Register Your Ambulance | Work With ' . BRAND;
-$page_desc      = 'Own or run an ambulance? Register it with ' . BRAND . ' to get booking calls for patients near your base, in Delhi NCR and across India. Call ' . PHONE_NUMBER . '.';
+$page_desc      = 'Own or run an ambulance? Register it free with ' . BRAND . ' to get booking calls for patients near your base, in Delhi NCR and across India. Call ' . PHONE_NUMBER . '.';
 $page_canonical = '/work-with-us';
 $page_og_image  = '/assets/img/dispatch-desk.webp';
 $page_tagline   = 'Work with us';
@@ -26,6 +26,7 @@ $types = ['BLS ambulance (oxygen, stretcher)', 'ALS ambulance', 'Cardiac ambulan
 $hours = ['24 hours', 'Daytime only', 'Night only', 'On call, when free'];
 
 $faqs = [
+    ['Is there a fee to register?', 'No. Registering your ambulance with ' . BRAND . ' is free.'],
     ['Will I get a fixed number of bookings?', 'No. A booking goes to an operator whose ambulance type, location and availability suit that patient, so how often we call depends on demand near your base. We do not promise a fixed number of calls.'],
     ['Which areas can I register for?', 'Delhi NCR and the other districts we serve across India. Tell us the town or area where your ambulance is parked and how far you are willing to travel for a pickup.'],
     ['Can I register more than one ambulance?', 'Yes. Put the number of vehicles and every type you run in the form, or add details in the last box. We note each vehicle when we call you back.'],
@@ -40,12 +41,12 @@ include __DIR__ . '/header.php';
     $crumbs,
     'For ambulance owners and operators',
     'Register Your Ambulance With ' . BRAND,
-    'Own or run an ambulance? Register it with us, and when a patient near your base needs the kind of ambulance you run, our dispatch desk can call you with the booking.',
+    'Own or run an ambulance? Register it with us for free, and when a patient near your base needs the kind of ambulance you run, our dispatch desk can call you with the booking.',
     BRAND . ' is a 24/7 ambulance booking and dispatch helpline. The ambulances we send are run by independent operators. We pass each booking to an operator whose vehicle, location and availability suit the patient.',
     'Hi, I want to register my ambulance with ' . BRAND,
     '/assets/img/dispatch-desk.webp',
     'Dispatch desk staff with headsets taking ambulance booking calls',
-    ['BLS, ALS and cardiac', 'ICU and ventilator', 'Dead body ambulance', 'Delhi NCR and across India']
+    ['Free registration', 'BLS, ALS and cardiac', 'ICU and ventilator', 'Dead body ambulance', 'Delhi NCR and across India']
 ) ?>
 
 <section class="lp-section alt" id="who">
@@ -96,7 +97,7 @@ include __DIR__ . '/header.php';
       <div class="lp-head">
         <span class="lp-eyebrow">Register</span>
         <h2 class="lp-h2">Register your ambulance</h2>
-        <p class="lp-p">Fields marked * are needed. Press the button to send them to us on WhatsApp.</p>
+        <p class="lp-p">Registration is free. Fields marked * are needed. Press the button to send them to us on WhatsApp.</p>
       </div>
       <form class="hp-form rt-form pr-form" id="register-form" data-wa="<?= e(WHATSAPP_DIGITS) ?>" novalidate>
         <div class="hp-form-row">

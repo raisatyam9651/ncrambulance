@@ -122,6 +122,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
       <a href="/#about" class="nav-link">About Us</a>
       <a href="/ambulance/" class="nav-link">Locations</a>
       <a href="/blog/" class="nav-link">Blog</a>
+      <a href="/work-with-us" class="nav-link">Partner</a>
       <a href="/contact" class="nav-link">Contact</a>
     </nav>
 
