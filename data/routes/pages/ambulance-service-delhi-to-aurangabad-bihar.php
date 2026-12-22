@@ -18,7 +18,7 @@ return [
 
     'keyword'   => 'ambulance service from Delhi to Aurangabad Bihar',
     'secondary' => ['Delhi to Aurangabad Bihar ambulance', 'Delhi to Daudnagar ambulance', 'dead body ambulance Delhi to Aurangabad Bihar'],
-    'title'     => 'Ambulance Service Delhi to Aurangabad (Bihar) | Call ' . PHONE_NUMBER,
+    'title'     => 'Ambulance Service Delhi to Aurangabad | Call ' . PHONE_NUMBER,
     'meta'      => 'Delhi to Aurangabad (Bihar) ambulance on NH-19, about 950 km: patient transfer, ICU and dead body ambulances to Aurangabad, Daudnagar and Deo. Call ' . PHONE_NUMBER . '.',
     'h1'        => 'Ambulance Service from Delhi to Aurangabad, Bihar',
     'crumb'     => 'Delhi to Aurangabad (Bihar)',
