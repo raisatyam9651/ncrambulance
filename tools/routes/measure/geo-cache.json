@@ -1,0 +1,192 @@
+{
+    "patna": {
+        "lat": 25.6093239,
+        "lon": 85.1235252,
+        "display": "Patna, Patna Rural, Patna, Bihar, India"
+    },
+    "gaya": {
+        "lat": 24.7964355,
+        "lon": 85.0079563,
+        "display": "Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India"
+    },
+    "nalanda": {
+        "lat": 25.193859,
+        "lon": 85.5208617,
+        "display": "Bihar Sharif, Bihar, Nalanda, Bihar, 803101, India"
+    },
+    "bhojpur": {
+        "lat": 25.560317,
+        "lon": 84.6632139,
+        "display": "Arrah, Bhojpur, Bihar, 802301, India"
+    },
+    "buxar": {
+        "lat": 25.5647,
+        "lon": 83.9777,
+        "display": "approximate town centre (manual)"
+    },
+    "rohtas": {
+        "lat": 24.9509656,
+        "lon": 84.0148733,
+        "display": "Sasaram, Rohtas, Bihar, 821115, India"
+    },
+    "kaimur": {
+        "lat": 25.0420354,
+        "lon": 83.6087865,
+        "display": "Bhabua, Kaimur, Bihar, 821101, India"
+    },
+    "jehanabad": {
+        "lat": 25.2133,
+        "lon": 84.9873,
+        "display": "approximate town centre (manual)"
+    },
+    "arwal": {
+        "lat": 25.25,
+        "lon": 84.67,
+        "display": "approximate town centre (manual)"
+    },
+    "nawada": {
+        "lat": 24.8867,
+        "lon": 85.5435,
+        "display": "approximate town centre (manual)"
+    },
+    "aurangabad": {
+        "lat": 24.7521,
+        "lon": 84.3742,
+        "display": "approximate town centre (manual)"
+    },
+    "muzaffarpur": {
+        "lat": 26.1182898,
+        "lon": 85.3857888,
+        "display": "Muzaffarpur, Musahri, Muzaffarpur, Bihar, 842001, India"
+    },
+    "vaishali": {
+        "lat": 25.6905702,
+        "lon": 85.2090351,
+        "display": "Hajipur, Vaishali, Bihar, 844101, India"
+    },
+    "sitamarhi": {
+        "lat": 26.5942841,
+        "lon": 85.500428,
+        "display": "Sitamarhi, Dumra, Sitamarhi, Bihar, 843302, India"
+    },
+    "sheohar": {
+        "lat": 26.5167,
+        "lon": 85.2939,
+        "display": "approximate town centre (manual)"
+    },
+    "east-champaran": {
+        "lat": 26.6506888,
+        "lon": 84.9114654,
+        "display": "Motihari, East Champaran, Bihar, 845401, India"
+    },
+    "west-champaran": {
+        "lat": 26.8023,
+        "lon": 84.5074,
+        "display": "Bettiah, West Champaran, Bihar, 845438, India"
+    },
+    "saran": {
+        "lat": 25.7784105,
+        "lon": 84.7514507,
+        "display": "Chhapra, Chapra, Saran, Bihar, 841300, India"
+    },
+    "siwan": {
+        "lat": 26.2184558,
+        "lon": 84.3585062,
+        "display": "Siwan, Bihar, 841226, India"
+    },
+    "gopalganj": {
+        "lat": 26.4609692,
+        "lon": 84.4398292,
+        "display": "Gopalganj (OSM place=town node)"
+    },
+    "darbhanga": {
+        "lat": 26.156999,
+        "lon": 85.8995065,
+        "display": "Darbhanga, Bihar, 846004, India"
+    },
+    "madhubani": {
+        "lat": 26.357794,
+        "lon": 86.069304,
+        "display": "Madhubani (OSM place=town node)"
+    },
+    "samastipur": {
+        "lat": 25.8596845,
+        "lon": 85.7839038,
+        "display": "Samastipur, Bihar, 848101, India"
+    },
+    "begusarai": {
+        "lat": 25.4139122,
+        "lon": 86.1348804,
+        "display": "Begusarai, Bihar, 851101, India"
+    },
+    "khagaria": {
+        "lat": 25.5112455,
+        "lon": 86.4756555,
+        "display": "Khagaria (OSM place=town node)"
+    },
+    "purnia": {
+        "lat": 25.7773312,
+        "lon": 87.4731227,
+        "display": "Purnia, Purnia East, Purnia, Bihar, 854301, India"
+    },
+    "katihar": {
+        "lat": 25.5433817,
+        "lon": 87.5690417,
+        "display": "Katihar, Bihar, 854105, India"
+    },
+    "araria": {
+        "lat": 26.148,
+        "lon": 87.456,
+        "display": "approximate town centre (manual)"
+    },
+    "kishanganj": {
+        "lat": 26.1014194,
+        "lon": 87.9507791,
+        "display": "Kishanganj, Bihar, 855108, India"
+    },
+    "supaul": {
+        "lat": 26.126,
+        "lon": 86.605,
+        "display": "approximate town centre (manual)"
+    },
+    "madhepura": {
+        "lat": 25.921,
+        "lon": 86.792,
+        "display": "approximate town centre (manual)"
+    },
+    "saharsa": {
+        "lat": 25.8758962,
+        "lon": 86.5926702,
+        "display": "Saharsa, Kahara, Saharsa, Bihar, 852201, India"
+    },
+    "bhagalpur": {
+        "lat": 25.2494829,
+        "lon": 86.9828131,
+        "display": "Bhagalpur, Jagdishpur, Bhagalpur, Bihar, 812001, India"
+    },
+    "banka": {
+        "lat": 24.889,
+        "lon": 86.922,
+        "display": "approximate town centre (manual)"
+    },
+    "munger": {
+        "lat": 25.3773519,
+        "lon": 86.4731039,
+        "display": "Munger, Bihar, 811201, India"
+    },
+    "lakhisarai": {
+        "lat": 25.169,
+        "lon": 86.092,
+        "display": "approximate town centre (manual)"
+    },
+    "sheikhpura": {
+        "lat": 25.14,
+        "lon": 85.85,
+        "display": "approximate town centre (manual)"
+    },
+    "jamui": {
+        "lat": 24.92,
+        "lon": 86.224,
+        "display": "approximate town centre (manual)"
+    }
+}

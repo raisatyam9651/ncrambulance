@@ -9,6 +9,9 @@ RewriteRule ^ambulance-service/(.+)$ /ambulance/$1 [R=301,L,NC]
 # Dynamic XML sitemap (static pages + location pages + blog)
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
+# Delhi-to-destination route pages (data/routes/pages/{slug}.php): /ambulance-service-delhi-to-bihar/ etc.
+RewriteRule ^ambulance-service-[a-z0-9-]+-to-[a-z0-9-]+/?$ route.php [L,QSA,NC]
+
 # Unified /ambulance/ fallback: physical folders are served directly; previews (?preview=1) and
 # legacy corridor aliases fallback cleanly to ambulance.php / location.php.
 RewriteCond %{REQUEST_FILENAME} !-f

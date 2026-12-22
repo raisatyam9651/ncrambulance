@@ -89,6 +89,19 @@ foreach (AIIMS_STATES as $stSlug) {
     }
 }
 
+// 3b. Delhi-to-destination route pages (data/routes/pages): only published pages that are not held back with 'index' => false.
+require_once __DIR__ . '/inc/routes.php';
+$childLive = [];   // a hub's list of links changes when one of its pages goes live (daily release): count that as a change of the hub
+foreach (route_pages() as $cSlug => $cp) {
+    if (!route_is_published($cSlug) || empty($cp['published_on'])) continue;
+    foreach (($cp['parents'] ?? []) as $par) $childLive[$par] = max($childLive[$par] ?? '', $cp['published_on']);
+}
+foreach (route_pages() as $slug => $rp) {
+    if (!route_is_indexable($slug)) continue;
+    $rMod = max($sharedDate, $rp['updated'] ?? '', $rp['published_on'] ?? '', $childLive[$slug] ?? '', date('Y-m-d', filemtime($rp['_file'])), $maxMtime(['templates/route-page.php', 'inc/routes.php']));
+    $add(route_url($slug), $rMod, ($rp['type'] ?? '') === 'hub' ? '0.9' : '0.8', $rp['hero']['img'] ?? null);
+}
+
 // 4. First-Aid Blog (/blog/ & articles)
 $blogMod = max($sharedDate, $maxMtime(['blog/_inc/blog.php', 'blog/_inc/post-top.php', 'blog/_inc/post-bottom.php', 'blog/index.php']));
 $add('/blog/', $blogMod, '0.7', '/assets/blog/blog-cover.jpg');

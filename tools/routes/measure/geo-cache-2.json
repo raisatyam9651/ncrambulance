@@ -1,0 +1,638 @@
+{
+    "air:pat": {
+        "lat": 25.5913,
+        "lon": 85.088,
+        "display": "manual: Jay Prakash Narayan Airport, Patna",
+        "src": "manual"
+    },
+    "air:gay": {
+        "lat": 24.742928,
+        "lon": 84.9521689,
+        "display": "Gaya International Airport, Gaya-Sherghati Road, Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India",
+        "src": "nominatim"
+    },
+    "air:dbr": {
+        "lat": 26.1946061,
+        "lon": 85.91624,
+        "display": "Darbhanga Airport, Darbhanga Bypass, Darbhanga, Bihar, 846004, India",
+        "src": "nominatim"
+    },
+    "air:pxn": {
+        "lat": 25.7642567,
+        "lon": 87.4150996,
+        "display": "Purnea Airport, bridge, Krityanand Nagar, Purnia, Bihar, 854303, India",
+        "src": "nominatim"
+    },
+    "air:ixb": {
+        "lat": 26.6817735,
+        "lon": 88.3300648,
+        "display": "Bagdogra Airport, NH327, Bagdogra, Naxalbari block, Darjeeling, West Bengal, 734014, India",
+        "src": "nominatim"
+    },
+    "air:gop": {
+        "lat": 26.7331535,
+        "lon": 83.4613108,
+        "display": "Gorakhpur Airport, NH727BB, Air Force Area, Gorakhpur, Uttar Pradesh, 273001, India",
+        "src": "nominatim"
+    },
+    "air:vns": {
+        "lat": 25.4509975,
+        "lon": 82.8635994,
+        "display": "Lal Bahadur Shastri International Airport, SH98, Baragaon, Pindra, Varanasi, Uttar Pradesh, 221204, India",
+        "src": "nominatim"
+    },
+    "air:dgh": {
+        "lat": 24.4462688,
+        "lon": 86.7009191,
+        "display": "Deoghar International Airport, MDR229, Deoghar, Jharkhand, 814112, India",
+        "src": "nominatim"
+    },
+    "hosp:aiims-patna": {
+        "lat": 25.5584,
+        "lon": 85.0468,
+        "display": "manual: AIIMS Patna, Phulwari Sharif",
+        "src": "manual"
+    },
+    "hosp:igims": {
+        "lat": 25.6107234,
+        "lon": 85.0886408,
+        "display": "Indira Gandhi Institute of Medical Sciences, machli gali, Patna, Patna Rural, Patna, Bihar, 800014, India",
+        "src": "nominatim"
+    },
+    "hosp:pmch": {
+        "lat": 25.6203287,
+        "lon": 85.1601144,
+        "display": "Patna Medical College and Hospital, Ashok Raj Path, Danapur, Patna, Patna Rural, Patna, Bihar, 800004, India",
+        "src": "nominatim"
+    },
+    "hosp:skmch": {
+        "lat": 26.1065,
+        "lon": 85.4085,
+        "display": "manual: Sri Krishna Medical College and Hospital, Muzaffarpur",
+        "src": "manual"
+    },
+    "hosp:dmch": {
+        "lat": 26.1346452,
+        "lon": 85.9043512,
+        "display": "Darbhanga Medical College and Hospital, Laheriasarai, Bahadurpur, Darbhanga, Bihar, 846003, India",
+        "src": "nominatim"
+    },
+    "hosp:anmmch": {
+        "lat": 24.7717698,
+        "lon": 84.9609831,
+        "display": "Anugrah Narayan Magadh Medical College and Hospital, Gaya-Sherghati Road, Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India",
+        "src": "nominatim"
+    },
+    "hosp:jlnmch": {
+        "lat": 25.258,
+        "lon": 87.021,
+        "display": "manual: Jawaharlal Nehru Medical College and Hospital, Bhagalpur",
+        "src": "manual"
+    },
+    "hosp:gmch-purnia": {
+        "lat": 25.779,
+        "lon": 87.474,
+        "display": "manual: Government Medical College, Purnia",
+        "src": "manual"
+    },
+    "hosp:vims": {
+        "lat": 25.0916911,
+        "lon": 85.5448265,
+        "display": "Vardhman Institute of Medical Sciences, Jal Mandir Road, Pawapuri, Giriak, Nalanda, Bihar, 803115, India",
+        "src": "nominatim"
+    },
+    "hosp:gmc-bettiah": {
+        "lat": 26.7963891,
+        "lon": 84.5007693,
+        "display": "Government medical college & hospital, Bazar Road, Bettiah, Muzaffarpur, Bihar, 845438, India",
+        "src": "nominatim"
+    },
+    "hosp:jnktmch": {
+        "lat": 25.939,
+        "lon": 86.792,
+        "display": "manual: Jan Nayak Karpoori Thakur Medical College, Madhepura",
+        "src": "manual"
+    },
+    "hosp:ims-bhu": {
+        "lat": 25.277,
+        "lon": 82.999,
+        "display": "manual: Sir Sunderlal Hospital, Banaras Hindu University",
+        "src": "manual"
+    },
+    "hosp:nbmch": {
+        "lat": 26.6913181,
+        "lon": 88.3850509,
+        "display": "North Bengal Medical College, Pelku Road, Matigara block, Darjeeling, West Bengal, 734012, India",
+        "src": "nominatim"
+    },
+    "town:patna:Danapur": {
+        "lat": 25.6358901,
+        "lon": 85.0474045,
+        "display": "OSM place=city node (Danapur)",
+        "src": "manual"
+    },
+    "town:patna:Barh": {
+        "lat": 25.4711351,
+        "lon": 85.7060668,
+        "display": "OSM place=town node (Barh)",
+        "src": "manual"
+    },
+    "town:patna:Masaurhi": {
+        "lat": 25.3508773,
+        "lon": 85.0341732,
+        "display": "OSM place=town node (Masaurhi)",
+        "src": "manual"
+    },
+    "town:patna:Paliganj": {
+        "lat": 25.326397,
+        "lon": 84.8021793,
+        "display": "OSM place=city node (Paliganj)",
+        "src": "manual"
+    },
+    "town:patna:Bihta": {
+        "lat": 25.5593812,
+        "lon": 84.8705661,
+        "display": "OSM place=village node (Bihta)",
+        "src": "manual"
+    },
+    "town:patna:Mokama": {
+        "lat": 25.3958052,
+        "lon": 85.9220644,
+        "display": "Mokama, Mokameh, Patna, Bihar, 803302, India",
+        "src": "nominatim"
+    },
+    "town:nalanda:Hilsa": {
+        "lat": 25.3161108,
+        "lon": 85.2818251,
+        "display": "OSM place=town node (Hilsa)",
+        "src": "manual"
+    },
+    "town:nalanda:Rajgir": {
+        "lat": 25.0299973,
+        "lon": 85.4207368,
+        "display": "OSM place=town node (Rajgir)",
+        "src": "manual"
+    },
+    "town:bhojpur:Jagdishpur": {
+        "lat": 25.4818568,
+        "lon": 84.4569121,
+        "display": "Jagdishpur, Bhojpur, Bihar, India",
+        "src": "nominatim"
+    },
+    "town:bhojpur:Piro": {
+        "lat": 25.3319049,
+        "lon": 84.4031976,
+        "display": "OSM place=village node (Piro)",
+        "src": "manual"
+    },
+    "town:buxar:Dumraon": {
+        "lat": 25.5544754,
+        "lon": 84.1490887,
+        "display": "OSM place=town node (Dumraon)",
+        "src": "manual"
+    },
+    "town:rohtas:Dehri-on-Sone": {
+        "lat": 24.90776,
+        "lon": 84.1901412,
+        "display": "OSM place=city node (Dehri-on-Sone)",
+        "src": "manual"
+    },
+    "town:rohtas:Bikramganj": {
+        "lat": 25.2219788,
+        "lon": 84.2653139,
+        "display": "OSM place=town node (Bikramganj)",
+        "src": "manual"
+    },
+    "town:kaimur:Mohania": {
+        "lat": 25.1676579,
+        "lon": 83.621622,
+        "display": "OSM place=town node (Mohania)",
+        "src": "manual"
+    },
+    "town:gaya:Sherghati": {
+        "lat": 24.5684657,
+        "lon": 84.8016642,
+        "display": "OSM place=town node (Sherghati)",
+        "src": "manual"
+    },
+    "town:gaya:Tekari": {
+        "lat": 24.9410997,
+        "lon": 84.8430124,
+        "display": "OSM place=village node (Tekari)",
+        "src": "manual"
+    },
+    "town:nawada:Rajauli": {
+        "lat": 24.644693,
+        "lon": 85.4973193,
+        "display": "OSM place=village node (Rajauli)",
+        "src": "manual"
+    },
+    "town:aurangabad:Daudnagar": {
+        "lat": 25.0335,
+        "lon": 84.4044,
+        "display": "OSM place=village node (Daudnagar)",
+        "src": "manual"
+    },
+    "town:east-champaran:Raxaul": {
+        "lat": 26.9833256,
+        "lon": 84.8523069,
+        "display": "OSM place=town node (Raxaul)",
+        "src": "manual"
+    },
+    "town:east-champaran:Areraj": {
+        "lat": 26.5485873,
+        "lon": 84.6658721,
+        "display": "OSM place=village node (Areraj)",
+        "src": "manual"
+    },
+    "town:east-champaran:Pakaridayal": {
+        "lat": 26.5543618,
+        "lon": 85.0622034,
+        "display": "OSM place=village node (Pakaridayal)",
+        "src": "manual"
+    },
+    "town:east-champaran:Chakia": {
+        "lat": 26.4234072,
+        "lon": 85.0411636,
+        "display": "CHAKIA, East Champaran, Bihar, 845412, India",
+        "src": "nominatim"
+    },
+    "town:east-champaran:Dhaka": {
+        "lat": 26.6741967,
+        "lon": 85.1670195,
+        "display": "OSM place=town node (Dhaka)",
+        "src": "manual"
+    },
+    "town:west-champaran:Bagaha": {
+        "lat": 27.0979483,
+        "lon": 84.0893554,
+        "display": "OSM place=town node (Bagaha)",
+        "src": "manual"
+    },
+    "town:west-champaran:Narkatiaganj": {
+        "lat": 27.0968882,
+        "lon": 84.4585344,
+        "display": "Narkatiaganj, West Champaran, Bihar, India",
+        "src": "nominatim"
+    },
+    "town:sitamarhi:Belsand": {
+        "lat": 26.4422611,
+        "lon": 85.4006159,
+        "display": "OSM place=village node (Belsand)",
+        "src": "manual"
+    },
+    "town:sitamarhi:Pupri": {
+        "lat": 26.470735,
+        "lon": 85.7017232,
+        "display": "OSM place=town node (Pupri)",
+        "src": "manual"
+    },
+    "town:vaishali:Mahua": {
+        "lat": 25.8140778,
+        "lon": 85.397895,
+        "display": "OSM place=village node (Mahua)",
+        "src": "manual"
+    },
+    "town:vaishali:Mahnar": {
+        "lat": 25.6069915,
+        "lon": 85.4840612,
+        "display": "OSM place=town node (Mahnar)",
+        "src": "manual"
+    },
+    "town:saran:Marhaura": {
+        "lat": 25.9662632,
+        "lon": 84.8562955,
+        "display": "OSM place=town node (Marhaura)",
+        "src": "manual"
+    },
+    "town:saran:Sonepur": {
+        "lat": 25.6977651,
+        "lon": 85.1569507,
+        "display": "OSM place=town node (Sonepur)",
+        "src": "manual"
+    },
+    "town:siwan:Maharajganj": {
+        "lat": 26.108443,
+        "lon": 84.5028865,
+        "display": "OSM place=town node (Maharajganj)",
+        "src": "manual"
+    },
+    "town:gopalganj:Hathua": {
+        "lat": 26.3631011,
+        "lon": 84.297561,
+        "display": "OSM place=suburb node (Hathua)",
+        "src": "manual"
+    },
+    "town:darbhanga:Benipur": {
+        "lat": 26.0623441,
+        "lon": 86.1440027,
+        "display": "OSM place=village node (Benipur)",
+        "src": "manual"
+    },
+    "town:darbhanga:Biraul": {
+        "lat": 25.943497,
+        "lon": 86.2546491,
+        "display": "OSM place=village node (Biraul)",
+        "src": "manual"
+    },
+    "town:madhubani:Jhanjharpur": {
+        "lat": 26.2678839,
+        "lon": 86.2789821,
+        "display": "OSM place=town node (Jhanjharpur)",
+        "src": "manual"
+    },
+    "town:madhubani:Benipatti": {
+        "lat": 26.4433519,
+        "lon": 85.9027054,
+        "display": "OSM place=town node (Benipatti)",
+        "src": "manual"
+    },
+    "town:madhubani:Phulparas": {
+        "lat": 26.3546185,
+        "lon": 86.4920258,
+        "display": "OSM place=village node (Phulparas)",
+        "src": "manual"
+    },
+    "town:samastipur:Dalsinghsarai": {
+        "lat": 25.6682672,
+        "lon": 85.8370292,
+        "display": "OSM place=town node (Dalsinghsarai)",
+        "src": "manual"
+    },
+    "town:samastipur:Rosera": {
+        "lat": 25.7798366,
+        "lon": 86.0425441,
+        "display": "Rosera, Samastipur, Bihar, 848210, India",
+        "src": "nominatim"
+    },
+    "town:begusarai:Balia": {
+        "lat": 25.4234048,
+        "lon": 86.313751,
+        "display": "OSM place=town node (Balia)",
+        "src": "manual"
+    },
+    "town:begusarai:Bakhri": {
+        "lat": 25.6001555,
+        "lon": 86.2558659,
+        "display": "OSM place=town node (Bakhri)",
+        "src": "manual"
+    },
+    "town:begusarai:Manjhaul": {
+        "lat": 25.5634067,
+        "lon": 86.1287887,
+        "display": "OSM place=village node (Manjhaul)",
+        "src": "manual"
+    },
+    "town:begusarai:Teghra": {
+        "lat": 25.4920069,
+        "lon": 85.9425973,
+        "display": "OSM place=town node (Teghra)",
+        "src": "manual"
+    },
+    "town:begusarai:Barauni": {
+        "lat": 25.4676424,
+        "lon": 85.9904136,
+        "display": "OSM place=town node (Barauni)",
+        "src": "manual"
+    },
+    "town:khagaria:Gogri": {
+        "lat": 25.4154,
+        "lon": 86.6477,
+        "display": "OSM place=village node (Gogri)",
+        "src": "manual"
+    },
+    "town:munger:Haveli Kharagpur": {
+        "lat": 25.1223619,
+        "lon": 86.5521598,
+        "display": "OSM place=town node (Haveli Kharagpur)",
+        "src": "manual"
+    },
+    "town:munger:Tarapur": {
+        "lat": 25.0922062,
+        "lon": 86.6620874,
+        "display": "OSM place=village node (Tarapur)",
+        "src": "manual"
+    },
+    "town:munger:Jamalpur": {
+        "lat": 25.3138767,
+        "lon": 86.4897172,
+        "display": "OSM place=town node (Jamalpur)",
+        "src": "manual"
+    },
+    "town:purnia:Banmankhi": {
+        "lat": 25.8906128,
+        "lon": 87.1944594,
+        "display": "OSM place=town node (Banmankhi)",
+        "src": "manual"
+    },
+    "town:purnia:Baisi": {
+        "lat": 25.8639349,
+        "lon": 87.7440047,
+        "display": "OSM place=village node (Baisi)",
+        "src": "manual"
+    },
+    "town:purnia:Dhamdaha": {
+        "lat": 25.7370588,
+        "lon": 87.1797112,
+        "display": "OSM place=village node (Dhamdaha)",
+        "src": "manual"
+    },
+    "town:katihar:Barsoi": {
+        "lat": 25.6200714,
+        "lon": 87.9255152,
+        "display": "OSM place=town node (Barsoi)",
+        "src": "manual"
+    },
+    "town:katihar:Manihari": {
+        "lat": 25.3413879,
+        "lon": 87.6195074,
+        "display": "OSM place=town node (Manihari)",
+        "src": "manual"
+    },
+    "town:araria:Forbesganj": {
+        "lat": 26.3049106,
+        "lon": 87.2632847,
+        "display": "OSM place=town node (Forbesganj)",
+        "src": "manual"
+    },
+    "town:araria:Jogbani": {
+        "lat": 26.398946,
+        "lon": 87.2641954,
+        "display": "OSM place=town node (Jogbani)",
+        "src": "manual"
+    },
+    "town:supaul:Birpur": {
+        "lat": 26.5151843,
+        "lon": 87.0084605,
+        "display": "OSM place=town node (Birpur)",
+        "src": "manual"
+    },
+    "town:supaul:Nirmali": {
+        "lat": 26.3070921,
+        "lon": 86.5738696,
+        "display": "OSM place=town node (Nirmali)",
+        "src": "manual"
+    },
+    "town:supaul:Triveniganj": {
+        "lat": 26.1270382,
+        "lon": 86.8872792,
+        "display": "Tribeniganj, Supaul, Bihar, 852139, India",
+        "src": "nominatim"
+    },
+    "town:bhagalpur:Kahalgaon": {
+        "lat": 25.2623176,
+        "lon": 87.2303381,
+        "display": "OSM place=town node (Kahalgaon)",
+        "src": "manual"
+    },
+    "town:bhagalpur:Naugachhia": {
+        "lat": 25.3857731,
+        "lon": 87.0997616,
+        "display": "OSM place=town node (Naugachhia)",
+        "src": "manual"
+    },
+    "town:bhagalpur:Sultanganj": {
+        "lat": 25.2457955,
+        "lon": 86.7367437,
+        "display": "OSM place=town node (Sultanganj)",
+        "src": "manual"
+    },
+    "town:gaya:Bodh Gaya": {
+        "lat": 24.6962612,
+        "lon": 84.9937642,
+        "display": "OSM place=town node (Bodh Gaya)",
+        "src": "manual"
+    },
+    "town:gaya:Neemchak Bathani": {
+        "lat": 24.996677,
+        "lon": 85.2766943,
+        "display": "OSM place=village node (Neemchak Bathani)",
+        "src": "manual"
+    },
+    "town:madhubani:Jainagar": {
+        "lat": 26.5882487,
+        "lon": 86.1402809,
+        "display": "OSM place=town node (Jainagar)",
+        "src": "manual"
+    },
+    "town:samastipur:Shahpur Patori": {
+        "lat": 25.637464,
+        "lon": 85.5818546,
+        "display": "OSM place=town node (Shahpur Patori)",
+        "src": "manual"
+    },
+    "town:madhepura:Udakishunganj": {
+        "lat": 25.677,
+        "lon": 86.9431,
+        "display": "Nominatim: Referral Hospital, Uda Kishanganj (town point)",
+        "src": "manual"
+    },
+    "town:saharsa:Simri Bakhtiyarpur": {
+        "lat": 25.7244622,
+        "lon": 86.5951368,
+        "display": "OSM place=village node (Simri Bakhtiyarpur)",
+        "src": "manual"
+    },
+    "town:jehanabad:Kako": {
+        "lat": 25.2277441,
+        "lon": 85.0643381,
+        "display": "OSM place=village node (Kako)",
+        "src": "manual"
+    },
+    "town:arwal:Kurtha": {
+        "lat": 25.1197197,
+        "lon": 84.8114919,
+        "display": "OSM place=town node (Kurtha)",
+        "src": "manual"
+    },
+    "town:arwal:Karpi": {
+        "lat": 25.1615028,
+        "lon": 84.7299099,
+        "display": "OSM place=village node (Karpi)",
+        "src": "manual"
+    },
+    "town:muzaffarpur:Kanti": {
+        "lat": 26.2145449,
+        "lon": 85.2981785,
+        "display": "OSM place=village node (Kanti)",
+        "src": "manual"
+    },
+    "town:muzaffarpur:Sakra": {
+        "lat": 25.9771779,
+        "lon": 85.5669424,
+        "display": "OSM place=village node (Sakra)",
+        "src": "manual"
+    },
+    "town:muzaffarpur:Saraiya": {
+        "lat": 26.0351042,
+        "lon": 85.1493323,
+        "display": "OSM place=village node (Saraiya)",
+        "src": "manual"
+    },
+    "town:kishanganj:Bahadurganj": {
+        "lat": 26.2618157,
+        "lon": 87.8236798,
+        "display": "OSM place=town node (Bahadurganj)",
+        "src": "manual"
+    },
+    "town:kishanganj:Thakurganj": {
+        "lat": 26.427636,
+        "lon": 88.1300288,
+        "display": "OSM place=town node (Thakurganj)",
+        "src": "manual"
+    },
+    "town:banka:Amarpur": {
+        "lat": 25.0399854,
+        "lon": 86.9028384,
+        "display": "OSM place=town node (Amarpur)",
+        "src": "manual"
+    },
+    "town:banka:Katoria": {
+        "lat": 24.7454407,
+        "lon": 86.7189171,
+        "display": "OSM place=village node (Katoria)",
+        "src": "manual"
+    },
+    "town:banka:Belhar": {
+        "lat": 24.9277347,
+        "lon": 86.5919423,
+        "display": "OSM place=village node (Belhar)",
+        "src": "manual"
+    },
+    "town:sheikhpura:Barbigha": {
+        "lat": 25.2183873,
+        "lon": 85.7365083,
+        "display": "OSM place=town node (Barbigha)",
+        "src": "manual"
+    },
+    "town:jamui:Jhajha": {
+        "lat": 24.7697902,
+        "lon": 86.3775631,
+        "display": "OSM place=town node (Jhajha)",
+        "src": "manual"
+    },
+    "town:jamui:Sikandra": {
+        "lat": 24.9564,
+        "lon": 86.0353,
+        "display": "OSM place=village node (Sikandra)",
+        "src": "manual"
+    },
+    "town:jamui:Chakai": {
+        "lat": 24.5564739,
+        "lon": 86.395885,
+        "display": "OSM place=village node (Chakai)",
+        "src": "manual"
+    },
+    "town:jehanabad:Makhdumpur": {
+        "lat": 25.0739404,
+        "lon": 84.9878729,
+        "display": "Makhdumpur, Jehanabad, Bihar, India",
+        "src": "nominatim"
+    },
+    "town:lakhisarai:Barahiya": {
+        "lat": 25.2635654,
+        "lon": 86.0055479,
+        "display": "Barahiya, Lakhisarai, Bihar, India",
+        "src": "nominatim"
+    }
+}
