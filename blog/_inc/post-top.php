@@ -15,6 +15,7 @@ require_once __DIR__ . '/blog.php';
 // The slug is the file name of the post that included this template.
 $slug = basename(debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS, 1)[0]['file'] ?? get_included_files()[0], '.php');
 $post['slug'] = $slug;
+$post['faqs'] = blog_faqs($post);   // post-bottom.php and the FAQ schema below read $f['q'] / $f['a']
 
 $cat       = BLOG_CATEGORIES[$post['category']] ?? reset(BLOG_CATEGORIES);
 $site      = blog_site_url();

@@ -122,6 +122,7 @@ function load_post($slug) {
   $post = include $file;
   if (!is_array($post)) return null;
   $post['slug'] = $slug;
+  $post['faqs'] = blog_faqs($post);
   return $post;
 }
 
@@ -138,6 +139,18 @@ function all_posts() {
   }
   uasort($posts, function ($a, $b) { return ($a['order'] ?? 999) <=> ($b['order'] ?? 999); });
   return $cache = $posts;
+}
+
+/** A post's FAQs as ['q' => question, 'a' => answer] pairs; an entry may also be written as [question, answer]. */
+function blog_faqs($post) {
+  $out = [];
+  foreach (($post['faqs'] ?? []) as $f) {
+    if (!is_array($f)) continue;
+    $q = trim((string)($f['q'] ?? $f[0] ?? ''));
+    $a = trim((string)($f['a'] ?? $f[1] ?? ''));
+    if ($q !== '' && $a !== '') $out[] = ['q' => $q, 'a' => $a];
+  }
+  return $out;
 }
 
 /** Word count of a post (body source + FAQ answers). */
