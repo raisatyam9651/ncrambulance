@@ -243,7 +243,7 @@ dp_start('Drivers', 'drivers');
 ?>
 <div class="list-head">
   <h1>Drivers <span class="count"><?= count($all) ?></span></h1>
-  <a class="btn btn-main" href="drivers.php?new=1">+ Add a driver</a>
+  <div class="form-acts"><a class="btn btn-line" href="import.php">Import</a> <a class="btn btn-main" href="drivers.php?new=1">+ Add a driver</a></div>
 </div>
 
 <?php if ($done === 'saved' && $doneDriver): ?>
