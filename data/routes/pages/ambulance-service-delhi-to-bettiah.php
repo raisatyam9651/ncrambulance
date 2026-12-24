@@ -13,7 +13,8 @@ return [
     'place'     => 'west-champaran',
     'parents'   => ['ambulance-service-delhi-to-bihar'],
     'aliases'   => ['ambulance-service-delhi-to-west-champaran'],
-    'status'    => 'draft',
+    'status'    => 'published',
+    'published_on' => '2026-12-25',  // set by tools/routes/publish-due.php
     'index'     => true,
     'updated'   => '2026-12-21',
 
