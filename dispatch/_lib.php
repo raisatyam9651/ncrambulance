@@ -457,6 +457,8 @@ function dp_start(string $title, string $nav = ''): void
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1a1147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title><?= h($title) ?> · Ambulance finder</title>
 <link rel="stylesheet" href="app.css?v=<?= $v('app.css') ?>">
 <script src="app.js?v=<?= $v('app.js') ?>" defer></script>

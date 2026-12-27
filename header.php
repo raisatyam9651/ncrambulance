@@ -85,6 +85,12 @@ if (strpos((string)$page_robots, 'noindex') === false) {
 <meta property="og:image" content="<?= e(SITE_URL . $page_og_image) ?>">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1a1147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="<?= DS_CSS ?>">
