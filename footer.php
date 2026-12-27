@@ -30,6 +30,7 @@ $_ftrRoutes = ['/ambulance-service-delhi-to-bihar/' => 'Delhi to Bihar Ambulance
     $_ftrUp . 'prayagraj-to-lucknow-ambulance/' => 'Prayagraj (Allahabad) to Lucknow Ambulance'];
 $_ftrStates = [];
 foreach (loc_published_states() as $_s) if (!isset($_ftrNcr[url_state($_s)])) $_ftrStates[url_state($_s)] = $_s['name'];
+unset($_ftrStates['/ambulance/dadra-and-nagar-haveli-and-daman-and-diu/']);   // left out at the client's request; still in /html-sitemap
 asort($_ftrStates);
 $_ftrTypes = [];
 foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulance', 'cardiac-ambulance',
