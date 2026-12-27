@@ -658,7 +658,7 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .dh-table thead th, .dh-types thead th { border-top: 0; font-size: 13px; font-weight: 600; color: var(--ink-muted); }
 .dh-table td { white-space: nowrap; }
 .dh-table tbody th { font-weight: 700; color: var(--ink); }
-.dh-table td:last-child { padding-right: 0; text-align: right; }
+.dh-table td:last-child, .dh-table thead th:last-child { padding-right: 0; text-align: right; }
 .dh-pick { display: inline-block; padding: 9px 14px; border-radius: 12px; background: var(--purple-100); color: var(--purple-700); font-size: 14px; font-weight: 700; text-decoration: none; }
 .dh-pick:hover { background: var(--purple-600); color: #fff; }
 .dh-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; font-size: 15px; font-weight: 700; color: var(--purple-700); }
