@@ -20,6 +20,11 @@ $body = preg_replace_callback('#<h2([^>]*)>(.*?)</h2>#s', function ($m) use (&$t
   return '<h2' . $attrs . '>' . $m[2] . '</h2>';
 }, $body);
 
+// A link to a post that is still in blog/_queue/ stays plain text until that post is published.
+$body = preg_replace_callback('#<a href="/blog/([a-z0-9-]+)"[^>]*>(.*?)</a>#s', function ($m) {
+  return is_file(blog_dir() . '/' . $m[1] . '.php') ? $m[0] : $m[2];
+}, $body);
+
 $shareText = $post['title'] . ' ' . $canonical;
 $related = array_values(array_filter(array_map('load_post', $post['related'] ?? [])));
 $services = $post['services'] ?? ['emergency'];

@@ -7,9 +7,9 @@ $post = [
   'topic' => 'Kidney stone',
   'category' => 'medical-emergencies',
   'icon' => 'activity',
-  'date' => '2027-01-17',
-  'updated' => '2027-01-17',
-  'order' => 81,
+  'date' => '2027-03-18',
+  'updated' => '2027-03-18',
+  'order' => 84,
   'featured' => false,
   'image_alt' => 'Person holding the side of the lower back because of kidney stone pain',
   'steps_title' => 'Severe Side Pain: What to Do',
@@ -62,6 +62,6 @@ require __DIR__ . '/_inc/post-top.php';
 <h2>After the attack</h2>
 <p>If the doctor asks you to, pass urine through a fine strainer and keep any stone for testing. Knowing the type helps to prevent the next one. Go for the follow-up scan even if the pain has gone, because a stone can block the kidney without causing pain.</p>
 <h2>Lowering the risk</h2>
-<ul><li>Drink water through the day, enough to keep the urine pale. In winter many people forget.</li><li>Cut down on salt.</li><li>Do not stop milk and curd unless a doctor says so.</li><li>Patients with heart or kidney disease must ask how much water is safe for them.</li></ul>
+<ul><li>Drink water through the day, enough to keep the urine pale.</li><li>Cut down on salt.</li><li>Do not stop milk and curd unless a doctor says so.</li><li>Patients with heart or kidney disease must ask how much water is safe for them.</li></ul>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>
