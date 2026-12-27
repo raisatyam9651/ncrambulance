@@ -1,7 +1,7 @@
 <?php
 /**
  * "{District} to Lucknow ambulance" page. The folder page sets $R (its own facts and copy) and includes this file.
- * $R: slug, hindi, lead, body, route_h2, route [paras], local_h2, local [paras], faqs [[q, a]], near [slugs]
+ * $R: slug, aka (old name, optional), hindi, lead, body, route_h2, route [paras], local_h2, local [paras], faqs [[q, a]], near [slugs]
  * No prices (client decision, 27 Dec 2026).
  */
 require_once __DIR__ . '/../inc/lucknow.php';
@@ -21,9 +21,11 @@ $litres = fn($flow) => number_format((int)(ceil($maxH * 60 * $flow / 100) * 100)
 $fill  = fn($s) => strtr($s, ['{km}' => $kmTxt, '{hours}' => $hours, '{sgpgi}' => ltrim(lko_dist($sgpgi), '~')]);
 $local = '/ambulance/uttar-pradesh/' . $slug . '/';
 
-$page_title     = "$C to Lucknow Ambulance Service | Call " . PHONE_NUMBER;
-$page_desc      = "Ambulance from $C to Lucknow for KGMU, SGPGI and other hospitals, about $kmTxt by road: oxygen, ICU and ventilator. Call " . PHONE_NUMBER . ', 24/7.';
-$page_keywords  = "$C to Lucknow ambulance, ambulance from $C to Lucknow, $C to KGMU ambulance, $C to SGPGI ambulance, $C to Medanta Lucknow ambulance, ICU ambulance $C to Lucknow, ventilator ambulance $C to Lucknow, oxygen ambulance $C to Lucknow";
+$aka   = $R['aka'] ?? '';
+$full  = $aka ? "$C ($aka)" : $C;
+$page_title     = "$full to Lucknow Ambulance" . ($aka ? '' : ' Service') . ' | Call ' . PHONE_NUMBER;
+$page_desc      = "Ambulance from $full to Lucknow for KGMU, SGPGI and other hospitals, about $kmTxt by road: oxygen, ICU and ventilator. Call " . PHONE_NUMBER . ', 24/7.';
+$page_keywords  = "$C to Lucknow ambulance, ambulance from $C to Lucknow, $C to KGMU ambulance, $C to SGPGI ambulance, $C to Medanta Lucknow ambulance, ICU ambulance $C to Lucknow, ventilator ambulance $C to Lucknow, oxygen ambulance $C to Lucknow" . ($aka ? ", $aka to Lucknow ambulance, ambulance from $aka to Lucknow" : '');
 $page_tagline   = "$C → Lucknow";
 $page_og_image  = '/assets/img/icu-ambulance.webp';
 $page_canonical = lko_url($slug);
@@ -64,7 +66,7 @@ $svc = fn($s, $text) => loc_is_indexable('uttar-pradesh', 'district-service', $s
 include __DIR__ . '/../header.php';
 ?>
 <main>
-<?= p_hero($crumbs, "24×7 helpline · $C to Lucknow", "$C to Lucknow Ambulance Service", $fill($R['lead']),
+<?= p_hero($crumbs, "24×7 helpline · $C to Lucknow", "$full to Lucknow Ambulance Service", $fill($R['lead']),
     $fill($R['body']) . ' We are a booking and dispatch helpline: a partner operator provides the ambulance, and you agree the vehicle, crew and fare before it leaves.',
     $wa_text, '/assets/img/icu-ambulance.webp', "Ambulance for a patient transfer from $C to Lucknow",
     ["$km to KGMU", "Plan for $hours", 'KGMU, SGPGI, RML, Medanta', 'Oxygen, ICU, ventilator']) ?>
