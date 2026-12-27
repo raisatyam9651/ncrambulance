@@ -596,3 +596,47 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .rt-table caption { caption-side: top; text-align: left; font-weight: 800; font-size: 15px; color: var(--ink); padding: 14px 16px 6px; }
 .rt-after-table { margin-top: 22px; }
 .rt-types li strong { color: var(--ink); }
+/* ---- Noida sector pages (templates/noida-sector.php) ---- */
+.ns-hero { padding: clamp(24px,3vw,40px) 0 clamp(44px,6vw,76px); }
+.ns-hero-in { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px,100%),1fr)); gap: clamp(28px,4vw,56px); align-items: center; margin-top: 26px; }
+.ns .lp-h1 { font-size: clamp(32px,4.2vw,54px); line-height: 1.06; }
+.ns-map { margin: 0; border: 1px solid var(--line); border-radius: 28px; overflow: hidden; background: #F6F4FB; }
+.ns-map img { display: block; width: 100%; height: auto; }
+.ns-sec { padding: clamp(40px,5vw,68px) 0; }
+.ns-sec--alt { background: var(--card); border-block: 1px solid var(--line); }
+.ns-h2 { margin: 0 0 6px; font-weight: 900; font-size: clamp(24px,2.8vw,34px); line-height: 1.12; letter-spacing: -.03em; color: var(--ink); text-wrap: balance; }
+.ns-h3 { margin: 0 0 14px; font-size: 20px; font-weight: 800; color: var(--ink); }
+.ns-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px,100%),1fr)); gap: clamp(24px,4vw,56px); align-items: start; }
+.ns-two--map { align-items: center; }
+.ns-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px,100%),1fr)); gap: 16px; margin-top: 24px; }
+.ns-cards .lp-panel { border-radius: 24px; }
+.ns-note { margin: 20px 0 0; padding: 16px 18px; border-radius: 18px; background: var(--purple-100); color: var(--ink); font-size: 15.5px; line-height: 1.6; max-width: 68ch; }
+.ns-steps { counter-reset: s; display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
+.ns-steps li { counter-increment: s; display: grid; grid-template-columns: 36px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
+.ns-steps li::before { content: counter(s); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: var(--ink); color: #fff; font-weight: 800; }
+.ns-steps strong, .ns .lp-checks strong { color: var(--ink); }
+.ns-bars { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
+.ns-bars li { display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; align-items: end; font-weight: 700; color: var(--ink); }
+.ns-bars small, .ns-hcards span { display: block; font-size: 13.5px; font-weight: 500; color: var(--ink-muted); }
+.ns-bars i { grid-column: 1 / -1; order: 3; height: 10px; border-radius: 99px; background: linear-gradient(90deg,#7C3AED var(--w),var(--line) var(--w)); }
+.ns-hcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px,100%),1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.ns-hcards li { display: grid; gap: 6px; align-content: start; padding: 20px; border: 1px solid var(--line); border-radius: 22px; background: #fff; }
+.ns-hcards b { font-size: 24px; font-weight: 900; color: #DC2626; }
+.ns-hero-list strong { font-size: 18px; color: var(--ink); }
+.ns-hero-list ol { display: grid; margin: 12px 0 16px; padding: 0; list-style: none; }
+.ns-hero-list li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); color: var(--ink-soft); }
+.ns-hero-list b { white-space: nowrap; color: #DC2626; }
+.ns--dark .ns-hero { background: #1a1147; }
+.ns--dark .ns-hero .lp-h1 { background: none; -webkit-text-fill-color: #fff; color: #fff; }
+.ns--dark .ns-hero .lp-lead, .ns--dark .ns-hero .lp-crumbs, .ns--dark .ns-hero .lp-crumbs a { color: rgba(255,255,255,.82); }
+.ns--dark .ns-hero .lp-eyebrow { color: #C4B5FD; }
+.ns--dark .ns-hero .btn-wa { background: #047857; color: #fff; }
+.ns-stats { display: grid; margin: 0; }
+.ns-stats div { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,.18); }
+.ns-stats dt { color: rgba(255,255,255,.82); }
+.ns-stats dd { margin: 0; font-size: 26px; font-weight: 900; color: #fff; white-space: nowrap; }
+.ns--wide .ns-hero-in { display: block; }
+.ns--wide .ns-hero-txt { max-width: 780px; }
+.ns-panel { max-width: 920px; }
+.ns-end { padding: 40px 0 56px; }
+.ns-find { width: 100%; max-width: 420px; padding: 14px 18px; border: 1px solid var(--ink-muted); border-radius: 14px; font: inherit; font-size: 16px; margin: 18px 0; }

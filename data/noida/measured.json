@@ -1,0 +1,5093 @@
+{
+"measured": "2026-12-27",
+"hospitals": {
+"fortis": {
+"name": "Fortis Hospital",
+"sector": "62",
+"basis": "pin"
+},
+"kailash27": {
+"name": "Kailash Hospital & Heart Institute",
+"sector": "27",
+"basis": "pin"
+},
+"kailash71": {
+"name": "Kailash Hospital & Neuro Institute",
+"sector": "71",
+"basis": "pin"
+},
+"metro": {
+"name": "Metro Hospital & Heart Institute",
+"sector": "12",
+"basis": "pin"
+},
+"apollo": {
+"name": "Apollo Hospitals Noida",
+"sector": "26",
+"basis": "pin"
+},
+"medanta": {
+"name": "Medanta Noida",
+"sector": "50",
+"basis": "sector"
+},
+"max": {
+"name": "Max Super Speciality Hospital (earlier Jaypee Hospital)",
+"sector": "128",
+"basis": "pin"
+},
+"yatharth": {
+"name": "Yatharth Super Speciality Hospital",
+"sector": "110",
+"basis": "pin"
+},
+"felix": {
+"name": "Felix Hospital",
+"sector": "137",
+"basis": "pin"
+},
+"district": {
+"name": "District Combined Hospital (government)",
+"sector": "39",
+"basis": "sector"
+},
+"childpgi": {
+"name": "Child PGI (government children's hospital)",
+"sector": "30",
+"basis": "pin"
+},
+"esic": {
+"name": "ESIC Model Hospital",
+"sector": "24",
+"basis": "sector"
+}
+},
+"extra": {
+"aiims": "AIIMS, New Delhi",
+"igi": "IGI Airport Terminal 3",
+"sharda": "Sharda Hospital, Greater Noida"
+},
+"sectors": {
+"1": {
+"c": [
+28.59025,
+77.31225
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+0.6
+]
+],
+"near": [
+"14",
+"2",
+"5",
+"7",
+"6",
+"15",
+"14A"
+],
+"km": {
+"fortis": 10.9,
+"kailash27": 3.6,
+"kailash71": 9.5,
+"metro": 3.9,
+"apollo": 4.0,
+"medanta": 9.5,
+"max": 12.5,
+"yatharth": 13.2,
+"felix": 16.6,
+"district": 6.3,
+"childpgi": 4.7,
+"esic": 5.4,
+"aiims": 13.4,
+"igi": 29.4,
+"sharda": 30.4
+}
+},
+"2": {
+"c": [
+28.58483,
+77.31442
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+0.3
+]
+],
+"near": [
+"15",
+"5",
+"1",
+"3",
+"14",
+"16",
+"4"
+],
+"km": {
+"fortis": 10.1,
+"kailash27": 2.8,
+"kailash71": 8.7,
+"metro": 3.6,
+"apollo": 3.3,
+"medanta": 8.7,
+"max": 11.8,
+"yatharth": 12.5,
+"felix": 15.8,
+"district": 5.5,
+"childpgi": 4.0,
+"esic": 5.4,
+"aiims": 14.0,
+"igi": 30.0,
+"sharda": 29.6
+}
+},
+"3": {
+"c": [
+28.58041,
+77.31906
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 16",
+0.3
+]
+],
+"near": [
+"16",
+"4",
+"19",
+"2",
+"15",
+"17",
+"5"
+],
+"km": {
+"fortis": 8.3,
+"kailash27": 2.3,
+"kailash71": 7.7,
+"metro": 3.9,
+"apollo": 2.5,
+"medanta": 7.5,
+"max": 11.1,
+"yatharth": 11.8,
+"felix": 15.1,
+"district": 4.9,
+"childpgi": 3.2,
+"esic": 4.3,
+"aiims": 13.3,
+"igi": 29.4,
+"sharda": 29.0
+}
+},
+"4": {
+"c": [
+28.58335,
+77.32315
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+0.8
+]
+],
+"near": [
+"9",
+"3",
+"19",
+"5",
+"20",
+"2",
+"16"
+],
+"km": {
+"fortis": 7.8,
+"kailash27": 1.8,
+"kailash71": 7.2,
+"metro": 2.9,
+"apollo": 2.0,
+"medanta": 7.0,
+"max": 11.7,
+"yatharth": 12.4,
+"felix": 15.7,
+"district": 4.5,
+"childpgi": 2.7,
+"esic": 3.8,
+"aiims": 13.9,
+"igi": 30.0,
+"sharda": 29.6
+}
+},
+"5": {
+"c": [
+28.58828,
+77.3189
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+0.8
+]
+],
+"near": [
+"6",
+"2",
+"4",
+"1",
+"9",
+"3",
+"7"
+],
+"km": {
+"fortis": 7.9,
+"kailash27": 2.4,
+"kailash71": 7.7,
+"metro": 2.9,
+"apollo": 2.5,
+"medanta": 7.6,
+"max": 12.8,
+"yatharth": 13.5,
+"felix": 16.8,
+"district": 5.1,
+"childpgi": 3.2,
+"esic": 4.4,
+"aiims": 15.0,
+"igi": 31.1,
+"sharda": 30.7
+}
+},
+"6": {
+"c": [
+28.59337,
+77.31946
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+1.2
+]
+],
+"near": [
+"7",
+"5",
+"8",
+"1",
+"2",
+"9",
+"4"
+],
+"km": {
+"fortis": 8.0,
+"kailash27": 3.1,
+"kailash71": 7.8,
+"metro": 2.9,
+"apollo": 4.1,
+"medanta": 7.6,
+"max": 13.2,
+"yatharth": 13.9,
+"felix": 17.2,
+"district": 7.0,
+"childpgi": 4.0,
+"esic": 4.5,
+"aiims": 15.4,
+"igi": 31.5,
+"sharda": 31.1
+}
+},
+"7": {
+"c": [
+28.59604,
+77.31568
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+1.3
+]
+],
+"near": [
+"6",
+"1",
+"5",
+"8",
+"2",
+"14",
+"15"
+],
+"km": {
+"fortis": 7.4,
+"kailash27": 3.6,
+"kailash71": 8.3,
+"metro": 3.5,
+"apollo": 4.7,
+"medanta": 8.2,
+"max": 13.6,
+"yatharth": 14.3,
+"felix": 17.6,
+"district": 7.4,
+"childpgi": 4.4,
+"esic": 5.0,
+"aiims": 13.6,
+"igi": 29.6,
+"sharda": 31.5
+}
+},
+"8": {
+"c": [
+28.59677,
+77.32537
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+1.9
+]
+],
+"near": [
+"6",
+"7",
+"11",
+"10",
+"5",
+"9",
+"12"
+],
+"km": {
+"fortis": 7.2,
+"kailash27": 3.9,
+"kailash71": 7.1,
+"metro": 2.2,
+"apollo": 3.4,
+"medanta": 6.9,
+"max": 14.5,
+"yatharth": 15.2,
+"felix": 18.6,
+"district": 6.3,
+"childpgi": 4.5,
+"esic": 3.8,
+"aiims": 16.2,
+"igi": 31.6,
+"sharda": 32.4
+}
+},
+"9": {
+"c": [
+28.58616,
+77.32723
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+1.3
+]
+],
+"near": [
+"20",
+"4",
+"10",
+"21",
+"5",
+"19",
+"3"
+],
+"km": {
+"fortis": 7.3,
+"kailash27": 1.6,
+"kailash71": 6.7,
+"metro": 2.5,
+"apollo": 1.7,
+"medanta": 6.5,
+"max": 12.2,
+"yatharth": 12.9,
+"felix": 16.2,
+"district": 4.2,
+"childpgi": 2.4,
+"esic": 3.4,
+"aiims": 14.4,
+"igi": 30.5,
+"sharda": 30.1
+}
+},
+"10": {
+"c": [
+28.59046,
+77.33246
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 16",
+2.0
+]
+],
+"near": [
+"21",
+"9",
+"20",
+"12",
+"8",
+"25",
+"11"
+],
+"km": {
+"fortis": 6.6,
+"kailash27": 2.6,
+"kailash71": 6.0,
+"metro": 1.7,
+"apollo": 2.3,
+"medanta": 5.8,
+"max": 13.2,
+"yatharth": 13.9,
+"felix": 17.2,
+"district": 5.2,
+"childpgi": 3.4,
+"esic": 2.7,
+"aiims": 15.4,
+"igi": 31.5,
+"sharda": 31.1
+}
+},
+"11": {
+"c": [
+28.59963,
+77.33485
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+2.8
+]
+],
+"near": [
+"12",
+"56",
+"8",
+"10",
+"22",
+"21",
+"55"
+],
+"km": {
+"fortis": 6.0,
+"kailash27": 3.7,
+"kailash71": 5.1,
+"metro": 1.0,
+"apollo": 3.1,
+"medanta": 5.7,
+"max": 14.2,
+"yatharth": 15.0,
+"felix": 18.3,
+"district": 6.0,
+"childpgi": 4.2,
+"esic": 3.5,
+"aiims": 16.5,
+"igi": 32.5,
+"sharda": 32.1
+}
+},
+"12": {
+"c": [
+28.59618,
+77.34004
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida City Centre",
+2.9
+]
+],
+"near": [
+"11",
+"56",
+"22",
+"10",
+"21",
+"25A",
+"55"
+],
+"km": {
+"fortis": 5.7,
+"kailash27": 3.2,
+"kailash71": 4.7,
+"metro": 0.6,
+"apollo": 2.7,
+"medanta": 5.0,
+"max": 13.8,
+"yatharth": 14.5,
+"felix": 17.9,
+"district": 4.6,
+"childpgi": 3.8,
+"esic": 2.0,
+"aiims": 16.1,
+"igi": 32.1,
+"sharda": 31.7
+}
+},
+"14": {
+"c": [
+28.58708,
+77.30794
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+0.4
+]
+],
+"near": [
+"1",
+"15",
+"14A",
+"2",
+"15A",
+"5",
+"7"
+],
+"km": {
+"fortis": 10.7,
+"kailash27": 3.3,
+"kailash71": 9.3,
+"metro": 4.3,
+"apollo": 3.8,
+"medanta": 9.2,
+"max": 12.2,
+"yatharth": 13.0,
+"felix": 16.3,
+"district": 6.1,
+"childpgi": 4.5,
+"esic": 6.0,
+"aiims": 12.7,
+"igi": 28.7,
+"sharda": 30.1
+}
+},
+"14A": {
+"c": [
+28.58432,
+77.30235
+],
+"basis": "boundary",
+"metro": [
+[
+"New Ashok Nagar",
+0.5
+]
+],
+"near": [
+"14",
+"15A",
+"15",
+"1",
+"2",
+"16B",
+"16"
+],
+"km": {
+"fortis": 11.8,
+"kailash27": 5.3,
+"kailash71": 10.4,
+"metro": 5.2,
+"apollo": 5.6,
+"medanta": 10.4,
+"max": 11.4,
+"yatharth": 12.1,
+"felix": 15.4,
+"district": 7.2,
+"childpgi": 5.6,
+"esic": 7.1,
+"aiims": 12.0,
+"igi": 28.1,
+"sharda": 29.3
+}
+},
+"15": {
+"c": [
+28.58313,
+77.31156
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+0.2
+]
+],
+"near": [
+"2",
+"14",
+"15A",
+"16",
+"3",
+"1",
+"14A"
+],
+"km": {
+"fortis": 10.0,
+"kailash27": 2.7,
+"kailash71": 8.6,
+"metro": 4.9,
+"apollo": 3.1,
+"medanta": 8.6,
+"max": 11.6,
+"yatharth": 12.4,
+"felix": 15.7,
+"district": 5.4,
+"childpgi": 3.8,
+"esic": 5.3,
+"aiims": 13.7,
+"igi": 29.7,
+"sharda": 29.5
+}
+},
+"15A": {
+"c": [
+28.57826,
+77.3082
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 15",
+0.8
+]
+],
+"near": [
+"16B",
+"15",
+"16",
+"14A",
+"2",
+"16A",
+"14"
+],
+"km": {
+"fortis": 11.0,
+"kailash27": 4.5,
+"kailash71": 9.6,
+"metro": 5.7,
+"apollo": 4.7,
+"medanta": 9.6,
+"max": 10.5,
+"yatharth": 11.2,
+"felix": 14.6,
+"district": 6.4,
+"childpgi": 4.8,
+"esic": 6.3,
+"aiims": 13.1,
+"igi": 29.1,
+"sharda": 28.4
+}
+},
+"16": {
+"c": [
+28.57728,
+77.31526
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+0.3
+]
+],
+"near": [
+"16B",
+"3",
+"17",
+"16A",
+"15A",
+"15",
+"2"
+],
+"km": {
+"fortis": 9.5,
+"kailash27": 2.2,
+"kailash71": 8.1,
+"metro": 4.4,
+"apollo": 2.7,
+"medanta": 8.1,
+"max": 11.2,
+"yatharth": 11.9,
+"felix": 15.2,
+"district": 4.9,
+"childpgi": 3.3,
+"esic": 4.8,
+"aiims": 13.4,
+"igi": 29.4,
+"sharda": 29.0
+}
+},
+"16A": {
+"c": [
+28.57125,
+77.31385
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+0.8
+]
+],
+"near": [
+"16B",
+"17",
+"16",
+"15A",
+"18",
+"3",
+"19"
+],
+"km": {
+"fortis": 10.2,
+"kailash27": 3.7,
+"kailash71": 8.8,
+"metro": 7.4,
+"apollo": 4.0,
+"medanta": 8.8,
+"max": 9.8,
+"yatharth": 10.5,
+"felix": 13.9,
+"district": 5.7,
+"childpgi": 4.1,
+"esic": 5.5,
+"aiims": 12.6,
+"igi": 28.6,
+"sharda": 27.7
+}
+},
+"16B": {
+"c": [
+28.57406,
+77.31171
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+0.7
+]
+],
+"near": [
+"16A",
+"16",
+"15A",
+"17",
+"15",
+"3",
+"2"
+],
+"km": {
+"fortis": 10.3,
+"kailash27": 3.1,
+"kailash71": 8.9,
+"metro": 4.7,
+"apollo": 3.3,
+"medanta": 8.9,
+"max": 11.4,
+"yatharth": 12.1,
+"felix": 15.4,
+"district": 5.7,
+"childpgi": 4.1,
+"esic": 5.2,
+"aiims": 13.6,
+"igi": 29.7,
+"sharda": 29.3
+}
+},
+"17": {
+"c": [
+28.57319,
+77.31947
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+0.6
+]
+],
+"near": [
+"16A",
+"16",
+"18",
+"19",
+"16B",
+"3",
+"27"
+],
+"km": {
+"fortis": 8.9,
+"kailash27": 1.6,
+"kailash71": 7.5,
+"metro": 4.5,
+"apollo": 2.0,
+"medanta": 7.5,
+"max": 11.0,
+"yatharth": 11.7,
+"felix": 15.0,
+"district": 4.3,
+"childpgi": 2.7,
+"esic": 4.2,
+"aiims": 13.2,
+"igi": 29.2,
+"sharda": 28.9
+}
+},
+"18": {
+"c": [
+28.57038,
+77.32501
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 18",
+0.1
+]
+],
+"near": [
+"27",
+"28",
+"17",
+"19",
+"29",
+"16A",
+"16"
+],
+"km": {
+"fortis": 8.5,
+"kailash27": 2.0,
+"kailash71": 7.1,
+"metro": 5.0,
+"apollo": 2.3,
+"medanta": 7.1,
+"max": 10.5,
+"yatharth": 11.2,
+"felix": 14.5,
+"district": 3.9,
+"childpgi": 2.3,
+"esic": 3.8,
+"aiims": 13.9,
+"igi": 29.9,
+"sharda": 28.3
+}
+},
+"19": {
+"c": [
+28.57807,
+77.32432
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+0.6
+]
+],
+"near": [
+"3",
+"4",
+"27",
+"17",
+"20",
+"18",
+"16"
+],
+"km": {
+"fortis": 8.4,
+"kailash27": 1.0,
+"kailash71": 7.0,
+"metro": 4.7,
+"apollo": 1.5,
+"medanta": 7.7,
+"max": 11.3,
+"yatharth": 12.0,
+"felix": 15.4,
+"district": 4.5,
+"childpgi": 2.2,
+"esic": 3.7,
+"aiims": 13.6,
+"igi": 29.6,
+"sharda": 29.2
+}
+},
+"20": {
+"c": [
+28.58298,
+77.33071
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+1.4
+]
+],
+"near": [
+"9",
+"21",
+"26",
+"4",
+"25",
+"19",
+"10"
+],
+"km": {
+"fortis": 7.6,
+"kailash27": 1.0,
+"kailash71": 6.2,
+"metro": 3.3,
+"apollo": 0.8,
+"medanta": 6.0,
+"max": 12.3,
+"yatharth": 13.0,
+"felix": 16.4,
+"district": 3.7,
+"childpgi": 1.8,
+"esic": 2.9,
+"aiims": 14.6,
+"igi": 30.6,
+"sharda": 30.2
+}
+},
+"21": {
+"c": [
+28.58716,
+77.33552
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 16",
+2.0
+]
+],
+"near": [
+"10",
+"25",
+"20",
+"25A",
+"9",
+"26",
+"12"
+],
+"km": {
+"fortis": 6.9,
+"kailash27": 1.7,
+"kailash71": 5.5,
+"metro": 2.8,
+"apollo": 1.2,
+"medanta": 5.3,
+"max": 12.9,
+"yatharth": 13.6,
+"felix": 16.9,
+"district": 3.9,
+"childpgi": 2.1,
+"esic": 2.1,
+"aiims": 15.1,
+"igi": 31.2,
+"sharda": 30.8
+}
+},
+"22": {
+"c": [
+28.59653,
+77.34812
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 34",
+2.3
+]
+],
+"near": [
+"23",
+"55",
+"12",
+"24",
+"56",
+"57",
+"33"
+],
+"km": {
+"fortis": 4.7,
+"kailash27": 3.9,
+"kailash71": 3.7,
+"metro": 1.6,
+"apollo": 3.4,
+"medanta": 5.0,
+"max": 14.5,
+"yatharth": 15.2,
+"felix": 18.6,
+"district": 4.7,
+"childpgi": 3.7,
+"esic": 1.2,
+"aiims": 16.8,
+"igi": 32.8,
+"sharda": 32.4
+}
+},
+"23": {
+"c": [
+28.59243,
+77.35336
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 34",
+1.7
+]
+],
+"near": [
+"33",
+"24",
+"22",
+"33A",
+"53",
+"25A",
+"34"
+],
+"km": {
+"fortis": 4.7,
+"kailash27": 3.8,
+"kailash71": 3.3,
+"metro": 3.2,
+"apollo": 3.0,
+"medanta": 4.2,
+"max": 14.1,
+"yatharth": 14.8,
+"felix": 18.2,
+"district": 4.8,
+"childpgi": 3.0,
+"esic": 1.3,
+"aiims": 17.4,
+"igi": 33.4,
+"sharda": 32.0
+}
+},
+"24": {
+"c": [
+28.5889,
+77.3492
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 34",
+1.7
+]
+],
+"near": [
+"33A",
+"23",
+"25A",
+"33",
+"22",
+"32",
+"35"
+],
+"km": {
+"fortis": 5.1,
+"kailash27": 3.8,
+"kailash71": 3.7,
+"metro": 3.6,
+"apollo": 3.4,
+"medanta": 4.6,
+"max": 14.1,
+"yatharth": 14.8,
+"felix": 18.1,
+"district": 4.7,
+"childpgi": 2.9,
+"esic": 0.0,
+"aiims": 18.6,
+"igi": 34.6,
+"sharda": 31.9
+}
+},
+"25": {
+"c": [
+28.58335,
+77.33888
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 18",
+1.9
+]
+],
+"near": [
+"21",
+"25A",
+"26",
+"31",
+"20",
+"30",
+"10"
+],
+"km": {
+"fortis": 6.3,
+"kailash27": 1.7,
+"kailash71": 4.9,
+"metro": 3.3,
+"apollo": 0.7,
+"medanta": 5.0,
+"max": 12.6,
+"yatharth": 13.4,
+"felix": 16.7,
+"district": 3.4,
+"childpgi": 1.5,
+"esic": 1.6,
+"aiims": 15.6,
+"igi": 31.7,
+"sharda": 30.5
+}
+},
+"25A": {
+"c": [
+28.58623,
+77.34342
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida City Centre",
+1.8
+]
+],
+"near": [
+"25",
+"24",
+"21",
+"33A",
+"31",
+"32",
+"12"
+],
+"km": {
+"fortis": 6.1,
+"kailash27": 2.9,
+"kailash71": 4.7,
+"metro": 3.1,
+"apollo": 2.6,
+"medanta": 4.7,
+"max": 13.2,
+"yatharth": 13.9,
+"felix": 17.3,
+"district": 3.9,
+"childpgi": 2.1,
+"esic": 1.4,
+"aiims": 17.8,
+"igi": 33.8,
+"sharda": 31.1
+}
+},
+"26": {
+"c": [
+28.57831,
+77.33535
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 18",
+1.2
+]
+],
+"near": [
+"30",
+"31",
+"25",
+"20",
+"27",
+"21",
+"28"
+],
+"km": {
+"fortis": 6.8,
+"kailash27": 0.6,
+"kailash71": 5.4,
+"metro": 4.4,
+"apollo": 0.4,
+"medanta": 5.5,
+"max": 11.7,
+"yatharth": 12.4,
+"felix": 15.8,
+"district": 3.0,
+"childpgi": 1.2,
+"esic": 2.1,
+"aiims": 15.1,
+"igi": 31.1,
+"sharda": 29.6
+}
+},
+"27": {
+"c": [
+28.5737,
+77.32807
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 18",
+0.4
+]
+],
+"near": [
+"28",
+"18",
+"19",
+"17",
+"26",
+"29",
+"30"
+],
+"km": {
+"fortis": 8.1,
+"kailash27": 1.0,
+"kailash71": 6.7,
+"metro": 4.7,
+"apollo": 1.5,
+"medanta": 7.0,
+"max": 12.0,
+"yatharth": 12.7,
+"felix": 16.0,
+"district": 3.8,
+"childpgi": 1.9,
+"esic": 3.4,
+"aiims": 14.2,
+"igi": 30.2,
+"sharda": 29.9
+}
+},
+"28": {
+"c": [
+28.57042,
+77.32996
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 18",
+0.4
+]
+],
+"near": [
+"27",
+"18",
+"29",
+"30",
+"19",
+"26",
+"17"
+],
+"km": {
+"fortis": 7.8,
+"kailash27": 1.2,
+"kailash71": 6.4,
+"metro": 5.3,
+"apollo": 1.5,
+"medanta": 6.4,
+"max": 10.9,
+"yatharth": 11.6,
+"felix": 14.9,
+"district": 3.3,
+"childpgi": 1.6,
+"esic": 3.1,
+"aiims": 14.9,
+"igi": 31.0,
+"sharda": 28.8
+}
+},
+"29": {
+"c": [
+28.56806,
+77.3346
+],
+"basis": "boundary",
+"metro": [
+[
+"Botanical Garden",
+0.5
+]
+],
+"near": [
+"28",
+"37",
+"30",
+"27",
+"18",
+"26",
+"38"
+],
+"km": {
+"fortis": 8.3,
+"kailash27": 1.8,
+"kailash71": 6.9,
+"metro": 5.9,
+"apollo": 2.1,
+"medanta": 5.6,
+"max": 9.6,
+"yatharth": 10.3,
+"felix": 13.7,
+"district": 2.4,
+"childpgi": 2.1,
+"esic": 3.6,
+"aiims": 15.3,
+"igi": 31.4,
+"sharda": 27.5
+}
+},
+"30": {
+"c": [
+28.5751,
+77.33818
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+1.2
+]
+],
+"near": [
+"26",
+"31",
+"29",
+"25",
+"28",
+"27",
+"36"
+],
+"km": {
+"fortis": 7.3,
+"kailash27": 1.3,
+"kailash71": 5.9,
+"metro": 4.9,
+"apollo": 1.6,
+"medanta": 5.2,
+"max": 11.6,
+"yatharth": 12.3,
+"felix": 15.7,
+"district": 2.0,
+"childpgi": 0.4,
+"esic": 2.6,
+"aiims": 16.2,
+"igi": 32.2,
+"sharda": 29.5
+}
+},
+"31": {
+"c": [
+28.57757,
+77.34187
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+1.2
+]
+],
+"near": [
+"30",
+"26",
+"25",
+"36",
+"32",
+"25A",
+"21"
+],
+"km": {
+"fortis": 6.5,
+"kailash27": 1.6,
+"kailash71": 5.1,
+"metro": 4.1,
+"apollo": 1.2,
+"medanta": 4.7,
+"max": 11.9,
+"yatharth": 12.6,
+"felix": 15.9,
+"district": 2.1,
+"childpgi": 0.5,
+"esic": 1.8,
+"aiims": 16.4,
+"igi": 32.5,
+"sharda": 29.8
+}
+},
+"32": {
+"c": [
+28.57927,
+77.35123
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida City Centre",
+0.7
+]
+],
+"near": [
+"35",
+"33A",
+"36",
+"31",
+"39A",
+"25A",
+"24"
+],
+"km": {
+"fortis": 6.5,
+"kailash27": 3.3,
+"kailash71": 5.3,
+"metro": 3.1,
+"apollo": 2.9,
+"medanta": 3.6,
+"max": 11.5,
+"yatharth": 10.3,
+"felix": 13.3,
+"district": 2.7,
+"childpgi": 2.5,
+"esic": 1.8,
+"aiims": 18.1,
+"igi": 34.2,
+"sharda": 23.6
+}
+},
+"33": {
+"c": [
+28.58901,
+77.3568
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 34",
+1.2
+]
+],
+"near": [
+"23",
+"53",
+"33A",
+"24",
+"34",
+"35",
+"52"
+],
+"km": {
+"fortis": 4.9,
+"kailash27": 3.5,
+"kailash71": 3.5,
+"metro": 3.4,
+"apollo": 3.2,
+"medanta": 3.0,
+"max": 13.8,
+"yatharth": 14.5,
+"felix": 17.9,
+"district": 3.8,
+"childpgi": 2.7,
+"esic": 1.3,
+"aiims": 18.4,
+"igi": 34.4,
+"sharda": 31.7
+}
+},
+"33A": {
+"c": [
+28.58521,
+77.35132
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida City Centre",
+1.3
+]
+],
+"near": [
+"24",
+"32",
+"33",
+"35",
+"25A",
+"23",
+"34"
+],
+"km": {
+"fortis": 5.7,
+"kailash27": 2.8,
+"kailash71": 4.3,
+"metro": 3.1,
+"apollo": 2.5,
+"medanta": 3.6,
+"max": 13.1,
+"yatharth": 13.8,
+"felix": 17.2,
+"district": 3.3,
+"childpgi": 2.0,
+"esic": 0.9,
+"aiims": 17.7,
+"igi": 33.7,
+"sharda": 31.0
+}
+},
+"34": {
+"c": [
+28.58367,
+77.36206
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 34",
+0.4
+]
+],
+"near": [
+"35",
+"53",
+"33",
+"51",
+"52",
+"33A",
+"32"
+],
+"km": {
+"fortis": 5.3,
+"kailash27": 4.7,
+"kailash71": 3.7,
+"metro": 4.1,
+"apollo": 4.4,
+"medanta": 2.3,
+"max": 12.8,
+"yatharth": 11.6,
+"felix": 14.5,
+"district": 3.0,
+"childpgi": 3.9,
+"esic": 2.5,
+"aiims": 20.4,
+"igi": 35.7,
+"sharda": 24.9
+}
+},
+"35": {
+"c": [
+28.58071,
+77.35658
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida City Centre",
+0.7
+]
+],
+"near": [
+"32",
+"34",
+"33A",
+"33",
+"39A",
+"24",
+"53"
+],
+"km": {
+"fortis": 5.8,
+"kailash27": 4.3,
+"kailash71": 4.3,
+"metro": 4.6,
+"apollo": 4.0,
+"medanta": 2.6,
+"max": 11.9,
+"yatharth": 9.1,
+"felix": 13.7,
+"district": 2.1,
+"childpgi": 3.6,
+"esic": 2.1,
+"aiims": 19.5,
+"igi": 34.9,
+"sharda": 24.0
+}
+},
+"36": {
+"c": [
+28.5714,
+77.34835
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+0.5
+]
+],
+"near": [
+"39",
+"39A",
+"32",
+"31",
+"40",
+"30",
+"37"
+],
+"km": {
+"fortis": 7.0,
+"kailash27": 2.6,
+"kailash71": 5.5,
+"metro": 5.6,
+"apollo": 2.6,
+"medanta": 3.8,
+"max": 10.3,
+"yatharth": 9.1,
+"felix": 12.1,
+"district": 1.2,
+"childpgi": 1.4,
+"esic": 3.3,
+"aiims": 17.9,
+"igi": 33.2,
+"sharda": 22.4
+}
+},
+"37": {
+"c": [
+28.56254,
+77.33957
+],
+"basis": "addresses",
+"metro": [
+[
+"Botanical Garden",
+0.5
+]
+],
+"near": [
+"29",
+"44",
+"43",
+"38",
+"39",
+"28",
+"36"
+],
+"km": {
+"fortis": 8.1,
+"kailash27": 2.6,
+"kailash71": 6.6,
+"metro": 7.0,
+"apollo": 2.8,
+"medanta": 4.9,
+"max": 8.9,
+"yatharth": 9.6,
+"felix": 12.9,
+"district": 1.7,
+"childpgi": 2.2,
+"esic": 4.7,
+"aiims": 16.5,
+"igi": 31.8,
+"sharda": 26.8
+}
+},
+"38": {
+"c": [
+28.55818,
+77.32948
+],
+"basis": "addresses",
+"metro": [
+[
+"Botanical Garden",
+0.8
+]
+],
+"near": [
+"44",
+"94",
+"124",
+"37",
+"29",
+"28",
+"18"
+],
+"km": {
+"fortis": 9.2,
+"kailash27": 4.4,
+"kailash71": 7.7,
+"metro": 7.4,
+"apollo": 4.7,
+"medanta": 6.0,
+"max": 9.1,
+"yatharth": 9.8,
+"felix": 13.1,
+"district": 2.8,
+"childpgi": 3.3,
+"esic": 5.8,
+"aiims": 16.7,
+"igi": 32.0,
+"sharda": 26.9
+}
+},
+"39": {
+"c": [
+28.56675,
+77.35017
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+0.4
+]
+],
+"near": [
+"40",
+"36",
+"43",
+"39A",
+"37",
+"41",
+"32"
+],
+"km": {
+"fortis": 7.6,
+"kailash27": 2.9,
+"kailash71": 6.1,
+"metro": 6.5,
+"apollo": 2.9,
+"medanta": 3.9,
+"max": 10.0,
+"yatharth": 8.6,
+"felix": 11.5,
+"district": 0.5,
+"childpgi": 1.7,
+"esic": 4.2,
+"aiims": 17.6,
+"igi": 33.0,
+"sharda": 21.8
+}
+},
+"39A": {
+"c": [
+28.57212,
+77.35686
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida City Centre",
+0.3
+]
+],
+"near": [
+"36",
+"39",
+"35",
+"32",
+"41",
+"40",
+"50"
+],
+"km": {
+"fortis": 7.9,
+"kailash27": 3.8,
+"kailash71": 6.3,
+"metro": 4.6,
+"apollo": 3.8,
+"medanta": 3.0,
+"max": 10.9,
+"yatharth": 8.5,
+"felix": 11.5,
+"district": 1.1,
+"childpgi": 2.6,
+"esic": 3.2,
+"aiims": 18.6,
+"igi": 33.9,
+"sharda": 21.8
+}
+},
+"40": {
+"c": [
+28.56328,
+77.35384
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+0.9
+]
+],
+"near": [
+"39",
+"43",
+"41",
+"39A",
+"42",
+"36",
+"49"
+],
+"km": {
+"fortis": 8.3,
+"kailash27": 3.5,
+"kailash71": 6.7,
+"metro": 5.7,
+"apollo": 3.5,
+"medanta": 4.2,
+"max": 9.7,
+"yatharth": 7.5,
+"felix": 10.5,
+"district": 1.0,
+"childpgi": 2.4,
+"esic": 4.9,
+"aiims": 18.3,
+"igi": 33.6,
+"sharda": 20.8
+}
+},
+"41": {
+"c": [
+28.56512,
+77.36278
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida City Centre",
+1.2
+]
+],
+"near": [
+"49",
+"50",
+"40",
+"42",
+"39A",
+"48",
+"39"
+],
+"km": {
+"fortis": 8.5,
+"kailash27": 4.8,
+"kailash71": 7.1,
+"metro": 5.1,
+"apollo": 4.8,
+"medanta": 3.5,
+"max": 7.2,
+"yatharth": 7.5,
+"felix": 10.5,
+"district": 1.6,
+"childpgi": 3.6,
+"esic": 3.7,
+"aiims": 19.1,
+"igi": 34.5,
+"sharda": 20.8
+}
+},
+"42": {
+"c": [
+28.55698,
+77.36151
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+1.9
+]
+],
+"near": [
+"46",
+"48",
+"41",
+"49",
+"40",
+"47",
+"43"
+],
+"km": {
+"fortis": 9.6,
+"kailash27": 6.7,
+"kailash71": 7.9,
+"metro": 6.3,
+"apollo": 7.0,
+"medanta": 5.7,
+"max": 6.3,
+"yatharth": 5.5,
+"felix": 10.4,
+"district": 3.3,
+"childpgi": 4.5,
+"esic": 5.0,
+"aiims": 19.3,
+"igi": 34.7,
+"sharda": 24.3
+}
+},
+"43": {
+"c": [
+28.55929,
+77.34957
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+1.0
+]
+],
+"near": [
+"40",
+"39",
+"45",
+"37",
+"42",
+"44",
+"36"
+],
+"km": {
+"fortis": 8.7,
+"kailash27": 4.9,
+"kailash71": 7.1,
+"metro": 8.0,
+"apollo": 5.2,
+"medanta": 5.5,
+"max": 10.0,
+"yatharth": 8.5,
+"felix": 11.5,
+"district": 1.8,
+"childpgi": 2.8,
+"esic": 5.3,
+"aiims": 17.6,
+"igi": 32.9,
+"sharda": 21.8
+}
+},
+"44": {
+"c": [
+28.55554,
+77.33806
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 44",
+0.5
+]
+],
+"near": [
+"37",
+"38",
+"43",
+"45",
+"124",
+"125",
+"29"
+],
+"km": {
+"fortis": 9.9,
+"kailash27": 5.1,
+"kailash71": 8.4,
+"metro": 8.1,
+"apollo": 5.4,
+"medanta": 6.7,
+"max": 8.8,
+"yatharth": 9.6,
+"felix": 12.9,
+"district": 2.8,
+"childpgi": 4.0,
+"esic": 6.5,
+"aiims": 16.8,
+"igi": 32.1,
+"sharda": 26.7
+}
+},
+"45": {
+"c": [
+28.551,
+77.34942
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Office",
+1.3
+]
+],
+"near": [
+"43",
+"46",
+"99",
+"44",
+"97",
+"42",
+"40"
+],
+"km": {
+"fortis": 10.5,
+"kailash27": 6.0,
+"kailash71": 9.0,
+"metro": 9.0,
+"apollo": 6.3,
+"medanta": 7.3,
+"max": 6.1,
+"yatharth": 6.0,
+"felix": 10.3,
+"district": 3.6,
+"childpgi": 4.6,
+"esic": 7.1,
+"aiims": 18.7,
+"igi": 34.0,
+"sharda": 24.1
+}
+},
+"46": {
+"c": [
+28.55237,
+77.36098
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Golf Course",
+2.2
+]
+],
+"near": [
+"42",
+"99",
+"47",
+"48",
+"45",
+"100",
+"43"
+],
+"km": {
+"fortis": 9.7,
+"kailash27": 6.8,
+"kailash71": 8.0,
+"metro": 7.1,
+"apollo": 7.1,
+"medanta": 5.8,
+"max": 5.9,
+"yatharth": 5.1,
+"felix": 10.0,
+"district": 3.6,
+"childpgi": 4.6,
+"esic": 5.7,
+"aiims": 19.4,
+"igi": 34.8,
+"sharda": 23.9
+}
+},
+"47": {
+"c": [
+28.55168,
+77.37121
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 101",
+1.4
+]
+],
+"near": [
+"48",
+"107",
+"100",
+"46",
+"42",
+"99",
+"101"
+],
+"km": {
+"fortis": 8.4,
+"kailash27": 7.7,
+"kailash71": 6.7,
+"metro": 7.2,
+"apollo": 8.0,
+"medanta": 4.5,
+"max": 5.9,
+"yatharth": 4.2,
+"felix": 10.0,
+"district": 4.1,
+"childpgi": 5.6,
+"esic": 5.8,
+"aiims": 20.4,
+"igi": 35.7,
+"sharda": 20.8
+}
+},
+"48": {
+"c": [
+28.55736,
+77.36994
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 76",
+1.3
+]
+],
+"near": [
+"47",
+"49",
+"42",
+"46",
+"41",
+"76",
+"107"
+],
+"km": {
+"fortis": 9.0,
+"kailash27": 6.9,
+"kailash71": 7.3,
+"metro": 6.3,
+"apollo": 7.2,
+"medanta": 5.1,
+"max": 6.7,
+"yatharth": 6.2,
+"felix": 10.8,
+"district": 3.2,
+"childpgi": 4.8,
+"esic": 4.9,
+"aiims": 19.6,
+"igi": 34.9,
+"sharda": 21.4
+}
+},
+"49": {
+"c": [
+28.56415,
+77.36734
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 76",
+1.2
+]
+],
+"near": [
+"41",
+"50",
+"48",
+"42",
+"76",
+"40",
+"39A"
+],
+"km": {
+"fortis": 8.9,
+"kailash27": 5.6,
+"kailash71": 6.7,
+"metro": 5.5,
+"apollo": 5.3,
+"medanta": 4.0,
+"max": 7.0,
+"yatharth": 6.6,
+"felix": 12.2,
+"district": 2.4,
+"childpgi": 4.5,
+"esic": 4.2,
+"aiims": 19.4,
+"igi": 34.8,
+"sharda": 22.5
+}
+},
+"50": {
+"c": [
+28.57105,
+77.36821
+],
+"basis": "boundary",
+"metro": [
+[
+"Rainbow Metro Station",
+1.0
+]
+],
+"near": [
+"49",
+"41",
+"39A",
+"51",
+"76",
+"75",
+"34"
+],
+"km": {
+"fortis": 7.2,
+"kailash27": 5.8,
+"kailash71": 5.5,
+"metro": 5.6,
+"apollo": 5.5,
+"medanta": 2.2,
+"max": 8.3,
+"yatharth": 8.2,
+"felix": 13.0,
+"district": 2.6,
+"childpgi": 4.6,
+"esic": 4.3,
+"aiims": 20.5,
+"igi": 35.9,
+"sharda": 23.3
+}
+},
+"51": {
+"c": [
+28.58163,
+77.36978
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 52",
+0.6
+]
+],
+"near": [
+"34",
+"52",
+"53",
+"50",
+"35",
+"33",
+"71"
+],
+"km": {
+"fortis": 5.3,
+"kailash27": 5.7,
+"kailash71": 3.8,
+"metro": 5.1,
+"apollo": 5.3,
+"medanta": 1.3,
+"max": 12.9,
+"yatharth": 7.7,
+"felix": 14.7,
+"district": 3.1,
+"childpgi": 4.6,
+"esic": 3.5,
+"aiims": 20.5,
+"igi": 35.9,
+"sharda": 25.0
+}
+},
+"52": {
+"c": [
+28.58939,
+77.36815
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 52",
+0.5
+]
+],
+"near": [
+"53",
+"61",
+"34",
+"51",
+"71",
+"33",
+"60"
+],
+"km": {
+"fortis": 4.6,
+"kailash27": 5.4,
+"kailash71": 3.0,
+"metro": 4.8,
+"apollo": 5.1,
+"medanta": 2.7,
+"max": 13.2,
+"yatharth": 12.0,
+"felix": 15.0,
+"district": 3.5,
+"childpgi": 4.6,
+"esic": 3.2,
+"aiims": 20.9,
+"igi": 36.2,
+"sharda": 25.3
+}
+},
+"53": {
+"c": [
+28.59012,
+77.36329
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 52",
+1.0
+]
+],
+"near": [
+"52",
+"33",
+"34",
+"61",
+"23",
+"51",
+"35"
+],
+"km": {
+"fortis": 4.3,
+"kailash27": 4.5,
+"kailash71": 3.3,
+"metro": 3.9,
+"apollo": 4.1,
+"medanta": 2.7,
+"max": 13.2,
+"yatharth": 12.0,
+"felix": 15.0,
+"district": 3.5,
+"childpgi": 3.7,
+"esic": 2.2,
+"aiims": 19.3,
+"igi": 35.4,
+"sharda": 25.3
+}
+},
+"55": {
+"c": [
+28.60345,
+77.34909
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 59",
+2.3
+]
+],
+"near": [
+"57",
+"56",
+"22",
+"58",
+"12",
+"23",
+"11"
+],
+"km": {
+"fortis": 3.8,
+"kailash27": 4.5,
+"kailash71": 3.8,
+"metro": 1.7,
+"apollo": 4.0,
+"medanta": 5.4,
+"max": 15.1,
+"yatharth": 15.8,
+"felix": 19.1,
+"district": 6.1,
+"childpgi": 5.0,
+"esic": 2.5,
+"aiims": 17.3,
+"igi": 33.4,
+"sharda": 33.0
+}
+},
+"56": {
+"c": [
+28.60262,
+77.3424
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 59",
+3.0
+]
+],
+"near": [
+"55",
+"12",
+"11",
+"22",
+"57",
+"58",
+"23"
+],
+"km": {
+"fortis": 4.8,
+"kailash27": 4.3,
+"kailash71": 4.5,
+"metro": 0.9,
+"apollo": 3.8,
+"medanta": 6.2,
+"max": 14.9,
+"yatharth": 15.6,
+"felix": 18.9,
+"district": 5.8,
+"childpgi": 4.9,
+"esic": 2.5,
+"aiims": 17.1,
+"igi": 33.2,
+"sharda": 32.8
+}
+},
+"57": {
+"c": [
+28.6059,
+77.35312
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 59",
+1.9
+]
+],
+"near": [
+"58",
+"55",
+"56",
+"22",
+"59",
+"60",
+"23"
+],
+"km": {
+"fortis": 3.6,
+"kailash27": 4.7,
+"kailash71": 3.4,
+"metro": 2.4,
+"apollo": 4.2,
+"medanta": 5.4,
+"max": 16.2,
+"yatharth": 11.4,
+"felix": 20.3,
+"district": 6.1,
+"childpgi": 5.1,
+"esic": 2.6,
+"aiims": 18.0,
+"igi": 34.0,
+"sharda": 34.1
+}
+},
+"58": {
+"c": [
+28.60629,
+77.35733
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 59",
+1.5
+]
+],
+"near": [
+"57",
+"55",
+"59",
+"60",
+"22",
+"56",
+"61"
+],
+"km": {
+"fortis": 2.6,
+"kailash27": 5.3,
+"kailash71": 3.4,
+"metro": 3.0,
+"apollo": 4.7,
+"medanta": 6.0,
+"max": 16.7,
+"yatharth": 11.2,
+"felix": 20.8,
+"district": 6.7,
+"childpgi": 5.6,
+"esic": 3.1,
+"aiims": 18.6,
+"igi": 34.6,
+"sharda": 26.4
+}
+},
+"59": {
+"c": [
+28.60769,
+77.36662
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 59",
+0.6
+]
+],
+"near": [
+"60",
+"66",
+"58",
+"64",
+"61",
+"57",
+"62"
+],
+"km": {
+"fortis": 1.7,
+"kailash27": 6.5,
+"kailash71": 2.6,
+"metro": 3.6,
+"apollo": 5.4,
+"medanta": 5.7,
+"max": 13.0,
+"yatharth": 10.2,
+"felix": 20.8,
+"district": 6.7,
+"childpgi": 5.6,
+"esic": 3.8,
+"aiims": 19.2,
+"igi": 35.2,
+"sharda": 26.2
+}
+},
+"60": {
+"c": [
+28.60211,
+77.36641
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 61",
+0.8
+]
+],
+"near": [
+"61",
+"59",
+"58",
+"66",
+"71",
+"53",
+"57"
+],
+"km": {
+"fortis": 2.6,
+"kailash27": 5.4,
+"kailash71": 2.1,
+"metro": 3.3,
+"apollo": 5.1,
+"medanta": 4.9,
+"max": 15.7,
+"yatharth": 10.1,
+"felix": 19.8,
+"district": 5.7,
+"childpgi": 4.6,
+"esic": 3.2,
+"aiims": 20.3,
+"igi": 36.3,
+"sharda": 25.1
+}
+},
+"61": {
+"c": [
+28.59719,
+77.36891
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 61",
+0.4
+]
+],
+"near": [
+"60",
+"71",
+"52",
+"53",
+"59",
+"66",
+"70"
+],
+"km": {
+"fortis": 3.3,
+"kailash27": 5.3,
+"kailash71": 2.0,
+"metro": 4.3,
+"apollo": 5.0,
+"medanta": 4.2,
+"max": 15.6,
+"yatharth": 8.7,
+"felix": 19.7,
+"district": 5.6,
+"childpgi": 4.5,
+"esic": 3.1,
+"aiims": 20.2,
+"igi": 36.2,
+"sharda": 24.7
+}
+},
+"62": {
+"c": [
+28.6211,
+77.3643
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 62",
+1.0
+]
+],
+"near": [
+"59",
+"63",
+"64",
+"58",
+"66",
+"57",
+"60"
+],
+"km": {
+"fortis": 1.1,
+"kailash27": 9.4,
+"kailash71": 4.3,
+"metro": 5.1,
+"apollo": 6.9,
+"medanta": 7.4,
+"max": 14.7,
+"yatharth": 11.9,
+"felix": 16.5,
+"district": 9.3,
+"childpgi": 8.6,
+"esic": 5.3,
+"aiims": 23.4,
+"igi": 36.9,
+"sharda": 25.9
+}
+},
+"63": {
+"c": [
+28.61863,
+77.38013
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 62",
+0.7
+]
+],
+"near": [
+"64",
+"65",
+"66",
+"67",
+"63A",
+"62",
+"59"
+],
+"km": {
+"fortis": 2.4,
+"kailash27": 8.6,
+"kailash71": 2.9,
+"metro": 6.8,
+"apollo": 8.2,
+"medanta": 6.6,
+"max": 13.9,
+"yatharth": 11.1,
+"felix": 17.1,
+"district": 8.4,
+"childpgi": 7.8,
+"esic": 6.4,
+"aiims": 25.5,
+"igi": 39.0,
+"sharda": 23.7
+}
+},
+"63A": {
+"c": [
+28.62084,
+77.39551
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Electronic City",
+2.2
+]
+],
+"near": [
+"65",
+"63",
+"67",
+"64"
+],
+"km": {
+"fortis": 4.5,
+"kailash27": 10.7,
+"kailash71": 5.0,
+"metro": 8.9,
+"apollo": 10.3,
+"medanta": 8.3,
+"max": 15.1,
+"yatharth": 13.0,
+"felix": 16.0,
+"district": 9.7,
+"childpgi": 11.1,
+"esic": 8.5,
+"aiims": 26.4,
+"igi": 39.9,
+"sharda": 22.6
+}
+},
+"64": {
+"c": [
+28.61242,
+77.37712
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 62",
+0.6
+]
+],
+"near": [
+"66",
+"65",
+"63",
+"67",
+"59",
+"60",
+"62"
+],
+"km": {
+"fortis": 1.9,
+"kailash27": 8.0,
+"kailash71": 2.6,
+"metro": 6.2,
+"apollo": 7.7,
+"medanta": 6.1,
+"max": 13.3,
+"yatharth": 10.6,
+"felix": 15.1,
+"district": 7.9,
+"childpgi": 7.2,
+"esic": 5.8,
+"aiims": 22.9,
+"igi": 39.9,
+"sharda": 23.7
+}
+},
+"65": {
+"c": [
+28.61234,
+77.38443
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 62",
+1.2
+]
+],
+"near": [
+"64",
+"67",
+"63",
+"66",
+"63A",
+"59",
+"70"
+],
+"km": {
+"fortis": 2.5,
+"kailash27": 8.7,
+"kailash71": 2.7,
+"metro": 6.9,
+"apollo": 8.4,
+"medanta": 6.7,
+"max": 15.5,
+"yatharth": 13.3,
+"felix": 16.3,
+"district": 7.9,
+"childpgi": 7.9,
+"esic": 6.5,
+"aiims": 23.5,
+"igi": 40.0,
+"sharda": 22.9
+}
+},
+"66": {
+"c": [
+28.60715,
+77.37544
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 59",
+0.3
+]
+],
+"near": [
+"64",
+"67",
+"59",
+"60",
+"65",
+"61",
+"63"
+],
+"km": {
+"fortis": 2.2,
+"kailash27": 6.9,
+"kailash71": 1.8,
+"metro": 5.8,
+"apollo": 6.5,
+"medanta": 4.9,
+"max": 12.1,
+"yatharth": 9.4,
+"felix": 14.0,
+"district": 6.7,
+"childpgi": 6.0,
+"esic": 4.6,
+"aiims": 21.7,
+"igi": 37.7,
+"sharda": 24.2
+}
+},
+"67": {
+"c": [
+28.60581,
+77.38389
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 70",
+0.6
+]
+],
+"near": [
+"65",
+"66",
+"64",
+"70",
+"71",
+"63",
+"73"
+],
+"km": {
+"fortis": 3.4,
+"kailash27": 7.5,
+"kailash71": 1.9,
+"metro": 6.4,
+"apollo": 7.1,
+"medanta": 5.9,
+"max": 17.7,
+"yatharth": 10.4,
+"felix": 16.3,
+"district": 7.1,
+"childpgi": 6.6,
+"esic": 5.2,
+"aiims": 22.3,
+"igi": 38.3,
+"sharda": 22.9
+}
+},
+"70": {
+"c": [
+28.59498,
+77.38375
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 70",
+0.6
+]
+],
+"near": [
+"73",
+"71",
+"122",
+"67",
+"61",
+"120",
+"66"
+],
+"km": {
+"fortis": 5.0,
+"kailash27": 7.1,
+"kailash71": 1.5,
+"metro": 6.0,
+"apollo": 6.8,
+"medanta": 3.9,
+"max": 11.5,
+"yatharth": 8.8,
+"felix": 15.4,
+"district": 5.2,
+"childpgi": 6.3,
+"esic": 4.9,
+"aiims": 21.9,
+"igi": 38.0,
+"sharda": 22.0
+}
+},
+"71": {
+"c": [
+28.59467,
+77.37614
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 61",
+0.5
+]
+],
+"near": [
+"70",
+"61",
+"73",
+"52",
+"60",
+"53",
+"66"
+],
+"km": {
+"fortis": 4.4,
+"kailash27": 6.4,
+"kailash71": 0.8,
+"metro": 5.4,
+"apollo": 6.1,
+"medanta": 3.4,
+"max": 10.6,
+"yatharth": 7.9,
+"felix": 12.5,
+"district": 5.2,
+"childpgi": 5.6,
+"esic": 4.2,
+"aiims": 21.3,
+"igi": 37.3,
+"sharda": 23.1
+}
+},
+"73": {
+"c": [
+28.59049,
+77.38422
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 51",
+1.0
+]
+],
+"near": [
+"70",
+"71",
+"122",
+"120",
+"52",
+"61",
+"67"
+],
+"km": {
+"fortis": 5.1,
+"kailash27": 7.2,
+"kailash71": 2.3,
+"metro": 6.5,
+"apollo": 6.8,
+"medanta": 3.2,
+"max": 10.8,
+"yatharth": 8.1,
+"felix": 12.7,
+"district": 4.6,
+"childpgi": 6.1,
+"esic": 4.9,
+"aiims": 22.0,
+"igi": 37.3,
+"sharda": 22.4
+}
+},
+"74": {
+"c": [
+28.57221,
+77.39076
+],
+"basis": "addresses",
+"metro": [
+[
+"Rainbow Metro Station",
+1.2
+]
+],
+"near": [
+"77",
+"117",
+"75",
+"78",
+"116",
+"76",
+"79"
+],
+"km": {
+"fortis": 8.0,
+"kailash27": 10.2,
+"kailash71": 6.3,
+"metro": 9.6,
+"apollo": 9.9,
+"medanta": 4.1,
+"max": 9.7,
+"yatharth": 6.9,
+"felix": 10.5,
+"district": 6.9,
+"childpgi": 8.3,
+"esic": 8.0,
+"aiims": 24.3,
+"igi": 39.6,
+"sharda": 18.8
+}
+},
+"75": {
+"c": [
+28.57236,
+77.3827
+],
+"basis": "addresses",
+"metro": [
+[
+"Rainbow Metro Station",
+0.5
+]
+],
+"near": [
+"74",
+"76",
+"78",
+"77",
+"117",
+"50",
+"51"
+],
+"km": {
+"fortis": 7.6,
+"kailash27": 9.8,
+"kailash71": 5.9,
+"metro": 9.2,
+"apollo": 9.5,
+"medanta": 3.7,
+"max": 9.1,
+"yatharth": 6.4,
+"felix": 11.0,
+"district": 6.5,
+"childpgi": 8.0,
+"esic": 7.6,
+"aiims": 23.9,
+"igi": 39.2,
+"sharda": 19.8
+}
+},
+"76": {
+"c": [
+28.56534,
+77.37969
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 76",
+0.0
+]
+],
+"near": [
+"78",
+"75",
+"101",
+"49",
+"77",
+"50",
+"48"
+],
+"km": {
+"fortis": 7.1,
+"kailash27": 9.3,
+"kailash71": 5.4,
+"metro": 8.7,
+"apollo": 9.0,
+"medanta": 3.2,
+"max": 7.0,
+"yatharth": 4.3,
+"felix": 8.9,
+"district": 6.0,
+"childpgi": 7.5,
+"esic": 7.1,
+"aiims": 21.2,
+"igi": 36.6,
+"sharda": 19.2
+}
+},
+"77": {
+"c": [
+28.56789,
+77.39218
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 76",
+1.3
+]
+],
+"near": [
+"74",
+"78",
+"116",
+"117",
+"79",
+"75",
+"76"
+],
+"km": {
+"fortis": 9.1,
+"kailash27": 11.4,
+"kailash71": 7.4,
+"metro": 10.8,
+"apollo": 11.0,
+"medanta": 5.3,
+"max": 9.1,
+"yatharth": 6.3,
+"felix": 9.9,
+"district": 8.0,
+"childpgi": 9.5,
+"esic": 9.1,
+"aiims": 23.3,
+"igi": 38.6,
+"sharda": 18.2
+}
+},
+"78": {
+"c": [
+28.56422,
+77.3879
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 76",
+0.8
+]
+],
+"near": [
+"77",
+"79",
+"76",
+"74",
+"101",
+"75",
+"116"
+],
+"km": {
+"fortis": 7.9,
+"kailash27": 10.1,
+"kailash71": 6.2,
+"metro": 9.5,
+"apollo": 9.8,
+"medanta": 4.0,
+"max": 7.8,
+"yatharth": 5.1,
+"felix": 9.7,
+"district": 6.8,
+"childpgi": 8.3,
+"esic": 7.9,
+"aiims": 22.0,
+"igi": 37.4,
+"sharda": 19.9
+}
+},
+"79": {
+"c": [
+28.559,
+77.39285
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 101",
+0.8
+]
+],
+"near": [
+"78",
+"101",
+"116",
+"77",
+"81",
+"76",
+"74"
+],
+"km": {
+"fortis": 9.3,
+"kailash27": 10.5,
+"kailash71": 7.6,
+"metro": 10.9,
+"apollo": 10.8,
+"medanta": 5.4,
+"max": 7.0,
+"yatharth": 4.9,
+"felix": 8.6,
+"district": 6.8,
+"childpgi": 8.4,
+"esic": 9.3,
+"aiims": 23.2,
+"igi": 38.5,
+"sharda": 18.9
+}
+},
+"81": {
+"c": [
+28.5493,
+77.38994
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 81",
+0.0
+]
+],
+"near": [
+"101",
+"79",
+"107",
+"78",
+"47",
+"110",
+"116"
+],
+"km": {
+"fortis": 9.9,
+"kailash27": 10.6,
+"kailash71": 8.2,
+"metro": 9.9,
+"apollo": 10.9,
+"medanta": 6.1,
+"max": 5.7,
+"yatharth": 3.5,
+"felix": 7.3,
+"district": 6.9,
+"childpgi": 8.5,
+"esic": 8.6,
+"aiims": 23.3,
+"igi": 38.6,
+"sharda": 17.6
+}
+},
+"82": {
+"c": [
+28.53029,
+77.38922
+],
+"basis": "addresses",
+"metro": [
+[
+"NSEZ",
+0.6
+]
+],
+"near": [
+"110",
+"93",
+"83",
+"92",
+"108",
+"93A",
+"84A"
+],
+"km": {
+"fortis": 12.1,
+"kailash27": 14.3,
+"kailash71": 10.4,
+"metro": 11.4,
+"apollo": 14.6,
+"medanta": 8.2,
+"max": 3.2,
+"yatharth": 1.0,
+"felix": 5.5,
+"district": 8.3,
+"childpgi": 11.2,
+"esic": 10.0,
+"aiims": 24.2,
+"igi": 40.2,
+"sharda": 16.9
+}
+},
+"83": {
+"c": [
+28.52531,
+77.3977
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+0.4
+]
+],
+"near": [
+"92",
+"82",
+"84",
+"85",
+"93",
+"84A",
+"110"
+],
+"km": {
+"fortis": 12.6,
+"kailash27": 11.7,
+"kailash71": 10.9,
+"metro": 14.8,
+"apollo": 12.0,
+"medanta": 8.7,
+"max": 4.8,
+"yatharth": 2.6,
+"felix": 3.4,
+"district": 8.6,
+"childpgi": 9.6,
+"esic": 12.1,
+"aiims": 24.4,
+"igi": 39.7,
+"sharda": 16.3
+}
+},
+"84": {
+"c": [
+28.52837,
+77.40774
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+1.3
+]
+],
+"near": [
+"84A",
+"83",
+"85",
+"88",
+"90",
+"92",
+"82"
+],
+"km": {
+"fortis": 13.4,
+"kailash27": 12.5,
+"kailash71": 11.7,
+"metro": 15.5,
+"apollo": 12.8,
+"medanta": 9.5,
+"max": 5.6,
+"yatharth": 3.4,
+"felix": 4.7,
+"district": 9.4,
+"childpgi": 10.4,
+"esic": 12.9,
+"aiims": 25.2,
+"igi": 40.5,
+"sharda": 16.5
+}
+},
+"84A": {
+"c": [
+28.53294,
+77.40635
+],
+"basis": "boundary",
+"metro": [
+[
+"NSEZ",
+1.1
+]
+],
+"near": [
+"84",
+"83",
+"82",
+"85",
+"88",
+"92",
+"110"
+],
+"km": {
+"fortis": 13.2,
+"kailash27": 12.3,
+"kailash71": 11.5,
+"metro": 15.4,
+"apollo": 12.6,
+"medanta": 9.3,
+"max": 5.4,
+"yatharth": 3.2,
+"felix": 5.1,
+"district": 9.2,
+"childpgi": 10.2,
+"esic": 12.7,
+"aiims": 25.0,
+"igi": 40.3,
+"sharda": 14.8
+}
+},
+"85": {
+"c": [
+28.51762,
+77.40461
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 137",
+0.8
+]
+],
+"near": [
+"90",
+"137",
+"92",
+"83",
+"84",
+"136",
+"93B"
+],
+"km": {
+"fortis": 14.9,
+"kailash27": 15.4,
+"kailash71": 13.2,
+"metro": 17.1,
+"apollo": 15.7,
+"medanta": 11.0,
+"max": 5.4,
+"yatharth": 4.5,
+"felix": 2.0,
+"district": 10.9,
+"childpgi": 11.9,
+"esic": 17.2,
+"aiims": 25.3,
+"igi": 41.3,
+"sharda": 17.4
+}
+},
+"88": {
+"c": [
+28.52926,
+77.42393
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+2.8
+]
+],
+"near": [
+"84",
+"84A",
+"90"
+],
+"km": {
+"fortis": 15.3,
+"kailash27": 14.5,
+"kailash71": 13.6,
+"metro": 17.6,
+"apollo": 14.8,
+"medanta": 11.9,
+"max": 7.6,
+"yatharth": 5.4,
+"felix": 4.4,
+"district": 11.4,
+"childpgi": 12.4,
+"esic": 14.9,
+"aiims": 27.2,
+"igi": 42.5,
+"sharda": 14.2
+}
+},
+"90": {
+"c": [
+28.51409,
+77.41179
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 137",
+0.9
+]
+],
+"near": [
+"137",
+"85",
+"136",
+"142",
+"84",
+"92",
+"83"
+],
+"km": {
+"fortis": 15.3,
+"kailash27": 16.1,
+"kailash71": 13.6,
+"metro": 17.5,
+"apollo": 16.4,
+"medanta": 11.4,
+"max": 6.0,
+"yatharth": 5.2,
+"felix": 2.9,
+"district": 11.3,
+"childpgi": 12.3,
+"esic": 14.8,
+"aiims": 26.0,
+"igi": 42.0,
+"sharda": 17.7
+}
+},
+"92": {
+"c": [
+28.51936,
+77.39397
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+0.4
+]
+],
+"near": [
+"83",
+"93B",
+"93A",
+"93",
+"85",
+"82",
+"110"
+],
+"km": {
+"fortis": 13.8,
+"kailash27": 13.5,
+"kailash71": 12.0,
+"metro": 15.9,
+"apollo": 13.8,
+"medanta": 9.9,
+"max": 3.1,
+"yatharth": 3.0,
+"felix": 4.1,
+"district": 9.7,
+"childpgi": 10.8,
+"esic": 15.3,
+"aiims": 23.4,
+"igi": 39.4,
+"sharda": 18.9
+}
+},
+"93": {
+"c": [
+28.52399,
+77.38562
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+1.1
+]
+],
+"near": [
+"93A",
+"82",
+"110",
+"108",
+"92",
+"93B",
+"83"
+],
+"km": {
+"fortis": 12.9,
+"kailash27": 12.4,
+"kailash71": 11.2,
+"metro": 16.1,
+"apollo": 12.7,
+"medanta": 9.0,
+"max": 2.3,
+"yatharth": 1.4,
+"felix": 4.1,
+"district": 9.7,
+"childpgi": 12.7,
+"esic": 14.2,
+"aiims": 22.3,
+"igi": 38.3,
+"sharda": 19.3
+}
+},
+"93A": {
+"c": [
+28.51703,
+77.38448
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+1.3
+]
+],
+"near": [
+"93B",
+"93",
+"132",
+"92",
+"108",
+"82",
+"128"
+],
+"km": {
+"fortis": 14.0,
+"kailash27": 12.9,
+"kailash71": 12.3,
+"metro": 16.6,
+"apollo": 13.2,
+"medanta": 10.1,
+"max": 2.6,
+"yatharth": 2.5,
+"felix": 4.3,
+"district": 12.6,
+"childpgi": 13.2,
+"esic": 14.7,
+"aiims": 22.8,
+"igi": 38.8,
+"sharda": 18.3
+}
+},
+"93B": {
+"c": [
+28.51403,
+77.38853
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+1.2
+]
+],
+"near": [
+"93A",
+"92",
+"93",
+"132",
+"136",
+"83",
+"85"
+],
+"km": {
+"fortis": 14.4,
+"kailash27": 13.9,
+"kailash71": 12.7,
+"metro": 17.5,
+"apollo": 14.1,
+"medanta": 10.5,
+"max": 3.0,
+"yatharth": 2.9,
+"felix": 3.7,
+"district": 10.1,
+"childpgi": 14.2,
+"esic": 15.7,
+"aiims": 23.7,
+"igi": 39.8,
+"sharda": 18.8
+}
+},
+"94": {
+"c": [
+28.55188,
+77.32272
+],
+"basis": "boundary",
+"metro": [
+[
+"Okhla Bird Sanctuary",
+0.2
+]
+],
+"near": [
+"124",
+"38",
+"125",
+"44",
+"37",
+"18",
+"29"
+],
+"km": {
+"fortis": 12.5,
+"kailash27": 6.0,
+"kailash71": 11.1,
+"metro": 9.7,
+"apollo": 6.3,
+"medanta": 7.9,
+"max": 9.2,
+"yatharth": 9.9,
+"felix": 13.3,
+"district": 4.7,
+"childpgi": 5.3,
+"esic": 7.8,
+"aiims": 15.8,
+"igi": 30.0,
+"sharda": 27.1
+}
+},
+"97": {
+"c": [
+28.54084,
+77.35497
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Office",
+1.8
+]
+],
+"near": [
+"99",
+"98",
+"127",
+"45",
+"126",
+"104",
+"46"
+],
+"km": {
+"fortis": 10.8,
+"kailash27": 7.9,
+"kailash71": 9.0,
+"metro": 8.3,
+"apollo": 8.2,
+"medanta": 6.9,
+"max": 4.6,
+"yatharth": 4.4,
+"felix": 8.8,
+"district": 5.2,
+"childpgi": 6.3,
+"esic": 6.9,
+"aiims": 21.0,
+"igi": 37.0,
+"sharda": 22.6
+}
+},
+"98": {
+"c": [
+28.53475,
+77.36108
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Office",
+2.6
+]
+],
+"near": [
+"105",
+"104",
+"97",
+"99",
+"100",
+"127",
+"107"
+],
+"km": {
+"fortis": 11.4,
+"kailash27": 9.3,
+"kailash71": 9.6,
+"metro": 13.0,
+"apollo": 9.6,
+"medanta": 7.5,
+"max": 3.3,
+"yatharth": 4.0,
+"felix": 7.5,
+"district": 9.0,
+"childpgi": 9.6,
+"esic": 11.1,
+"aiims": 19.2,
+"igi": 35.2,
+"sharda": 21.3
+}
+},
+"99": {
+"c": [
+28.54551,
+77.35972
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Office",
+2.2
+]
+],
+"near": [
+"97",
+"46",
+"100",
+"45",
+"98",
+"104",
+"42"
+],
+"km": {
+"fortis": 10.4,
+"kailash27": 7.2,
+"kailash71": 8.7,
+"metro": 8.0,
+"apollo": 7.5,
+"medanta": 6.5,
+"max": 4.9,
+"yatharth": 4.8,
+"felix": 9.1,
+"district": 4.6,
+"childpgi": 5.6,
+"esic": 6.6,
+"aiims": 19.8,
+"igi": 35.2,
+"sharda": 22.9
+}
+},
+"100": {
+"c": [
+28.54382,
+77.36901
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 101",
+2.1
+]
+],
+"near": [
+"107",
+"104",
+"47",
+"99",
+"105",
+"46",
+"98"
+],
+"km": {
+"fortis": 9.3,
+"kailash27": 9.1,
+"kailash71": 7.5,
+"metro": 8.5,
+"apollo": 9.4,
+"medanta": 5.4,
+"max": 4.8,
+"yatharth": 3.1,
+"felix": 8.9,
+"district": 5.4,
+"childpgi": 7.0,
+"esic": 7.1,
+"aiims": 21.1,
+"igi": 37.1,
+"sharda": 19.3
+}
+},
+"101": {
+"c": [
+28.55605,
+77.38495
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 101",
+0.0
+]
+],
+"near": [
+"79",
+"81",
+"78",
+"76",
+"47",
+"48",
+"77"
+],
+"km": {
+"fortis": 9.0,
+"kailash27": 9.7,
+"kailash71": 7.3,
+"metro": 9.0,
+"apollo": 10.0,
+"medanta": 5.2,
+"max": 5.9,
+"yatharth": 3.8,
+"felix": 7.5,
+"district": 6.0,
+"childpgi": 7.6,
+"esic": 7.7,
+"aiims": 22.4,
+"igi": 37.7,
+"sharda": 17.9
+}
+},
+"104": {
+"c": [
+28.53677,
+77.36779
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 81",
+2.6
+]
+],
+"near": [
+"105",
+"98",
+"100",
+"107",
+"99",
+"97",
+"108"
+],
+"km": {
+"fortis": 9.9,
+"kailash27": 10.2,
+"kailash71": 8.2,
+"metro": 9.0,
+"apollo": 10.5,
+"medanta": 6.0,
+"max": 3.7,
+"yatharth": 4.4,
+"felix": 7.9,
+"district": 6.0,
+"childpgi": 7.1,
+"esic": 7.7,
+"aiims": 20.1,
+"igi": 36.1,
+"sharda": 21.7
+}
+},
+"105": {
+"c": [
+28.53389,
+77.36774
+],
+"basis": "boundary",
+"metro": [
+[
+"NSEZ",
+2.6
+]
+],
+"near": [
+"104",
+"98",
+"100",
+"108",
+"107",
+"97",
+"99"
+],
+"km": {
+"fortis": 12.0,
+"kailash27": 10.3,
+"kailash71": 10.2,
+"metro": 14.0,
+"apollo": 10.6,
+"medanta": 8.1,
+"max": 3.1,
+"yatharth": 2.5,
+"felix": 7.2,
+"district": 10.0,
+"childpgi": 10.6,
+"esic": 12.1,
+"aiims": 20.2,
+"igi": 36.2,
+"sharda": 21.0
+}
+},
+"107": {
+"c": [
+28.5451,
+77.37453
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 81",
+1.6
+]
+],
+"near": [
+"100",
+"47",
+"104",
+"105",
+"48",
+"99",
+"46"
+],
+"km": {
+"fortis": 8.9,
+"kailash27": 8.8,
+"kailash71": 7.1,
+"metro": 8.1,
+"apollo": 9.0,
+"medanta": 5.0,
+"max": 4.8,
+"yatharth": 3.1,
+"felix": 9.0,
+"district": 5.0,
+"childpgi": 6.6,
+"esic": 6.7,
+"aiims": 21.2,
+"igi": 37.2,
+"sharda": 22.8
+}
+},
+"108": {
+"c": [
+28.52548,
+77.37613
+],
+"basis": "boundary",
+"metro": [
+[
+"NSEZ",
+2.0
+]
+],
+"near": [
+"93",
+"128",
+"110",
+"105",
+"93A",
+"82",
+"132"
+],
+"km": {
+"fortis": 12.6,
+"kailash27": 10.8,
+"kailash71": 10.9,
+"metro": 14.5,
+"apollo": 11.1,
+"medanta": 8.7,
+"max": 2.3,
+"yatharth": 2.1,
+"felix": 5.6,
+"district": 10.5,
+"childpgi": 11.2,
+"esic": 12.7,
+"aiims": 20.7,
+"igi": 36.7,
+"sharda": 20.0
+}
+},
+"110": {
+"c": [
+28.5321,
+77.38517
+],
+"basis": "addresses",
+"metro": [
+[
+"NSEZ",
+0.9
+]
+],
+"near": [
+"82",
+"93",
+"108",
+"83",
+"92",
+"93A",
+"105"
+],
+"km": {
+"fortis": 11.8,
+"kailash27": 13.9,
+"kailash71": 10.1,
+"metro": 11.1,
+"apollo": 14.2,
+"medanta": 8.0,
+"max": 2.7,
+"yatharth": 0.0,
+"felix": 5.1,
+"district": 8.0,
+"childpgi": 10.9,
+"esic": 9.7,
+"aiims": 23.8,
+"igi": 39.8,
+"sharda": 16.6
+}
+},
+"116": {
+"c": [
+28.56549,
+77.39847
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 101",
+1.7
+]
+],
+"near": [
+"77",
+"79",
+"117",
+"78",
+"74",
+"101",
+"75"
+],
+"km": {
+"fortis": 9.4,
+"kailash27": 11.6,
+"kailash71": 7.7,
+"metro": 11.0,
+"apollo": 11.3,
+"medanta": 5.5,
+"max": 7.7,
+"yatharth": 5.5,
+"felix": 9.3,
+"district": 8.3,
+"childpgi": 9.8,
+"esic": 9.4,
+"aiims": 23.5,
+"igi": 38.9,
+"sharda": 17.3
+}
+},
+"117": {
+"c": [
+28.57408,
+77.39677
+],
+"basis": "addresses",
+"metro": [
+[
+"Rainbow Metro Station",
+1.8
+]
+],
+"near": [
+"74",
+"77",
+"116",
+"120",
+"75",
+"78",
+"79"
+],
+"km": {
+"fortis": 8.2,
+"kailash27": 10.4,
+"kailash71": 5.8,
+"metro": 9.8,
+"apollo": 10.0,
+"medanta": 4.3,
+"max": 8.7,
+"yatharth": 7.1,
+"felix": 10.4,
+"district": 7.0,
+"childpgi": 8.5,
+"esic": 8.1,
+"aiims": 24.4,
+"igi": 39.8,
+"sharda": 18.1
+}
+},
+"120": {
+"c": [
+28.58659,
+77.39599
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 70",
+2.0
+]
+],
+"near": [
+"122",
+"73",
+"117",
+"70",
+"74",
+"123",
+"75"
+],
+"km": {
+"fortis": 7.0,
+"kailash27": 8.9,
+"kailash71": 3.8,
+"metro": 8.3,
+"apollo": 8.6,
+"medanta": 3.7,
+"max": 10.3,
+"yatharth": 8.2,
+"felix": 12.0,
+"district": 6.4,
+"childpgi": 7.9,
+"esic": 6.7,
+"aiims": 23.8,
+"igi": 39.1,
+"sharda": 19.6
+}
+},
+"122": {
+"c": [
+28.59239,
+77.39394
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 70",
+1.4
+]
+],
+"near": [
+"120",
+"73",
+"70",
+"123",
+"71",
+"67",
+"117"
+],
+"km": {
+"fortis": 6.4,
+"kailash27": 8.3,
+"kailash71": 3.2,
+"metro": 7.7,
+"apollo": 8.0,
+"medanta": 4.4,
+"max": 11.0,
+"yatharth": 8.8,
+"felix": 12.6,
+"district": 5.8,
+"childpgi": 7.3,
+"esic": 6.1,
+"aiims": 23.2,
+"igi": 38.5,
+"sharda": 20.2
+}
+},
+"123": {
+"c": [
+28.59867,
+77.40825
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 70",
+2.5
+]
+],
+"near": [
+"122",
+"120"
+],
+"km": {
+"fortis": 6.1,
+"kailash27": 9.5,
+"kailash71": 4.4,
+"metro": 8.9,
+"apollo": 9.2,
+"medanta": 5.6,
+"max": 12.4,
+"yatharth": 10.3,
+"felix": 13.3,
+"district": 7.0,
+"childpgi": 8.4,
+"esic": 7.3,
+"aiims": 24.4,
+"igi": 42.9,
+"sharda": 19.9
+}
+},
+"124": {
+"c": [
+28.54876,
+77.32759
+],
+"basis": "boundary",
+"metro": [
+[
+"Okhla Bird Sanctuary",
+0.7
+]
+],
+"near": [
+"125",
+"94",
+"38",
+"44",
+"37",
+"126",
+"45"
+],
+"km": {
+"fortis": 11.9,
+"kailash27": 5.4,
+"kailash71": 10.5,
+"metro": 9.1,
+"apollo": 5.7,
+"medanta": 8.3,
+"max": 9.6,
+"yatharth": 10.3,
+"felix": 13.6,
+"district": 5.1,
+"childpgi": 5.7,
+"esic": 7.2,
+"aiims": 15.3,
+"igi": 31.3,
+"sharda": 27.5
+}
+},
+"125": {
+"c": [
+28.5452,
+77.33088
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Office",
+0.7
+]
+],
+"near": [
+"124",
+"94",
+"44",
+"38",
+"126",
+"45",
+"127"
+],
+"km": {
+"fortis": 12.9,
+"kailash27": 6.4,
+"kailash71": 11.5,
+"metro": 10.1,
+"apollo": 6.7,
+"medanta": 9.2,
+"max": 6.7,
+"yatharth": 7.8,
+"felix": 14.6,
+"district": 6.0,
+"childpgi": 6.7,
+"esic": 8.2,
+"aiims": 16.3,
+"igi": 30.9,
+"sharda": 28.4
+}
+},
+"126": {
+"c": [
+28.53651,
+77.34315
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Office",
+1.1
+]
+],
+"near": [
+"127",
+"97",
+"125",
+"45",
+"98",
+"99",
+"124"
+],
+"km": {
+"fortis": 14.5,
+"kailash27": 7.9,
+"kailash71": 13.1,
+"metro": 11.6,
+"apollo": 8.2,
+"medanta": 9.5,
+"max": 4.8,
+"yatharth": 5.9,
+"felix": 9.4,
+"district": 7.6,
+"childpgi": 8.3,
+"esic": 9.7,
+"aiims": 17.8,
+"igi": 33.8,
+"sharda": 23.3
+}
+},
+"127": {
+"c": [
+28.53319,
+77.34716
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Office",
+1.6
+]
+],
+"near": [
+"126",
+"97",
+"98",
+"99",
+"45",
+"105",
+"104"
+],
+"km": {
+"fortis": 14.6,
+"kailash27": 8.0,
+"kailash71": 13.2,
+"metro": 11.7,
+"apollo": 8.3,
+"medanta": 9.6,
+"max": 4.9,
+"yatharth": 6.0,
+"felix": 9.5,
+"district": 7.7,
+"childpgi": 8.4,
+"esic": 9.9,
+"aiims": 17.9,
+"igi": 33.9,
+"sharda": 23.4
+}
+},
+"128": {
+"c": [
+28.51984,
+77.36889
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 83",
+2.7
+]
+],
+"near": [
+"108",
+"132",
+"93A",
+"105",
+"93",
+"98",
+"133"
+],
+"km": {
+"fortis": 12.9,
+"kailash27": 11.0,
+"kailash71": 11.2,
+"metro": 14.7,
+"apollo": 11.3,
+"medanta": 9.0,
+"max": 0.5,
+"yatharth": 3.0,
+"felix": 6.0,
+"district": 10.7,
+"childpgi": 11.4,
+"esic": 12.8,
+"aiims": 20.9,
+"igi": 36.9,
+"sharda": 21.2
+}
+},
+"132": {
+"c": [
+28.51207,
+77.37679
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 83",
+2.2
+]
+],
+"near": [
+"93A",
+"133",
+"128",
+"93B",
+"108",
+"93",
+"92"
+],
+"km": {
+"fortis": 18.8,
+"kailash27": 12.3,
+"kailash71": 17.4,
+"metro": 15.9,
+"apollo": 12.5,
+"medanta": 10.5,
+"max": 1.5,
+"yatharth": 3.5,
+"felix": 5.5,
+"district": 11.9,
+"childpgi": 12.6,
+"esic": 14.1,
+"aiims": 22.1,
+"igi": 38.2,
+"sharda": 21.7
+}
+},
+"133": {
+"c": [
+28.50354,
+77.37286
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 83",
+3.1
+]
+],
+"near": [
+"132",
+"128",
+"93A",
+"93B"
+],
+"km": {
+"fortis": 20.5,
+"kailash27": 14.0,
+"kailash71": 19.1,
+"metro": 17.6,
+"apollo": 14.2,
+"medanta": 12.2,
+"max": 3.3,
+"yatharth": 5.3,
+"felix": 6.0,
+"district": 13.6,
+"childpgi": 14.3,
+"esic": 15.8,
+"aiims": 23.8,
+"igi": 39.9,
+"sharda": 21.7
+}
+},
+"135": {
+"c": [
+28.499,
+77.39897
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 142",
+1.3
+]
+],
+"near": [
+"136",
+"168",
+"142",
+"137",
+"93B",
+"90",
+"85"
+],
+"km": {
+"fortis": 20.8,
+"kailash27": 14.3,
+"kailash71": 19.4,
+"metro": 18.0,
+"apollo": 14.6,
+"medanta": 12.5,
+"max": 4.2,
+"yatharth": 5.7,
+"felix": 4.2,
+"district": 14.0,
+"childpgi": 14.6,
+"esic": 16.1,
+"aiims": 24.2,
+"igi": 40.2,
+"sharda": 17.5
+}
+},
+"136": {
+"c": [
+28.50535,
+77.39988
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 137",
+0.7
+]
+],
+"near": [
+"135",
+"137",
+"142",
+"85",
+"93B",
+"90",
+"168"
+],
+"km": {
+"fortis": 20.6,
+"kailash27": 14.0,
+"kailash71": 19.2,
+"metro": 17.7,
+"apollo": 14.3,
+"medanta": 12.2,
+"max": 4.1,
+"yatharth": 4.8,
+"felix": 2.1,
+"district": 13.7,
+"childpgi": 14.4,
+"esic": 15.8,
+"aiims": 23.9,
+"igi": 39.9,
+"sharda": 16.1
+}
+},
+"137": {
+"c": [
+28.50967,
+77.40794
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 137",
+0.4
+]
+],
+"near": [
+"90",
+"136",
+"85",
+"142",
+"135",
+"168",
+"92"
+],
+"km": {
+"fortis": 15.4,
+"kailash27": 15.2,
+"kailash71": 13.7,
+"metro": 18.9,
+"apollo": 15.5,
+"medanta": 11.5,
+"max": 5.8,
+"yatharth": 5.0,
+"felix": 0.8,
+"district": 11.4,
+"childpgi": 15.6,
+"esic": 17.0,
+"aiims": 25.1,
+"igi": 41.1,
+"sharda": 16.2
+}
+},
+"142": {
+"c": [
+28.50004,
+77.41285
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 142",
+0.1
+]
+],
+"near": [
+"168",
+"143B",
+"137",
+"143",
+"135",
+"136",
+"90"
+],
+"km": {
+"fortis": 23.0,
+"kailash27": 16.5,
+"kailash71": 21.6,
+"metro": 20.1,
+"apollo": 16.7,
+"medanta": 13.2,
+"max": 6.5,
+"yatharth": 6.6,
+"felix": 2.1,
+"district": 16.1,
+"childpgi": 16.8,
+"esic": 18.3,
+"aiims": 26.3,
+"igi": 42.4,
+"sharda": 14.7
+}
+},
+"143": {
+"c": [
+28.50194,
+77.42654
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 143",
+0.9
+]
+],
+"near": [
+"143B",
+"142",
+"144",
+"168",
+"90",
+"137"
+],
+"km": {
+"fortis": 18.7,
+"kailash27": 17.9,
+"kailash71": 17.0,
+"metro": 21.6,
+"apollo": 18.2,
+"medanta": 14.0,
+"max": 8.0,
+"yatharth": 7.8,
+"felix": 3.6,
+"district": 13.9,
+"childpgi": 18.3,
+"esic": 19.7,
+"aiims": 27.8,
+"igi": 43.8,
+"sharda": 14.6
+}
+},
+"143B": {
+"c": [
+28.49619,
+77.42198
+],
+"basis": "boundary",
+"metro": [
+[
+"Noida Sector 143",
+0.2
+]
+],
+"near": [
+"143",
+"142",
+"168",
+"144",
+"137"
+],
+"km": {
+"fortis": 22.8,
+"kailash27": 16.3,
+"kailash71": 21.4,
+"metro": 20.0,
+"apollo": 16.6,
+"medanta": 14.5,
+"max": 6.3,
+"yatharth": 7.1,
+"felix": 3.1,
+"district": 16.0,
+"childpgi": 16.6,
+"esic": 18.1,
+"aiims": 26.2,
+"igi": 42.2,
+"sharda": 13.7
+}
+},
+"144": {
+"c": [
+28.48629,
+77.43307
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 144",
+0.0
+]
+],
+"near": [
+"145",
+"143B",
+"143"
+],
+"km": {
+"fortis": 24.2,
+"kailash27": 17.7,
+"kailash71": 22.8,
+"metro": 21.4,
+"apollo": 18.0,
+"medanta": 15.9,
+"max": 7.7,
+"yatharth": 8.5,
+"felix": 4.5,
+"district": 17.4,
+"childpgi": 18.0,
+"esic": 19.5,
+"aiims": 27.6,
+"igi": 43.6,
+"sharda": 13.8
+}
+},
+"145": {
+"c": [
+28.479,
+77.44241
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 145",
+0.0
+]
+],
+"near": [
+"144",
+"146"
+],
+"km": {
+"fortis": 25.4,
+"kailash27": 18.9,
+"kailash71": 24.0,
+"metro": 22.6,
+"apollo": 19.2,
+"medanta": 17.1,
+"max": 9.0,
+"yatharth": 10.5,
+"felix": 5.7,
+"district": 18.6,
+"childpgi": 19.2,
+"esic": 20.7,
+"aiims": 28.8,
+"igi": 44.8,
+"sharda": 8.4
+}
+},
+"146": {
+"c": [
+28.46883,
+77.45518
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 146",
+0.0
+]
+],
+"near": [
+"147",
+"145"
+],
+"km": {
+"fortis": 27.1,
+"kailash27": 20.6,
+"kailash71": 25.7,
+"metro": 24.3,
+"apollo": 20.9,
+"medanta": 18.8,
+"max": 10.7,
+"yatharth": 12.2,
+"felix": 7.4,
+"district": 20.3,
+"childpgi": 20.9,
+"esic": 22.4,
+"aiims": 30.5,
+"igi": 46.5,
+"sharda": 8.9
+}
+},
+"147": {
+"c": [
+28.45933,
+77.46616
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 147",
+0.0
+]
+],
+"near": [
+"146",
+"148"
+],
+"km": {
+"fortis": 32.4,
+"kailash27": 25.9,
+"kailash71": 31.0,
+"metro": 29.6,
+"apollo": 26.2,
+"medanta": 24.1,
+"max": 15.9,
+"yatharth": 17.5,
+"felix": 13.0,
+"district": 25.6,
+"childpgi": 26.2,
+"esic": 27.7,
+"aiims": 35.8,
+"igi": 51.8,
+"sharda": 7.7
+}
+},
+"148": {
+"c": [
+28.44806,
+77.4766
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 148",
+0.0
+]
+],
+"near": [
+"147",
+"150"
+],
+"km": {
+"fortis": 30.9,
+"kailash27": 24.3,
+"kailash71": 29.5,
+"metro": 28.0,
+"apollo": 24.6,
+"medanta": 22.6,
+"max": 14.4,
+"yatharth": 15.9,
+"felix": 11.4,
+"district": 24.0,
+"childpgi": 24.7,
+"esic": 26.1,
+"aiims": 34.2,
+"igi": 50.2,
+"sharda": 7.4
+}
+},
+"150": {
+"c": [
+28.42948,
+77.482
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 148",
+2.1
+]
+],
+"near": [
+"148"
+],
+"km": {
+"fortis": 33.3,
+"kailash27": 26.7,
+"kailash71": 31.9,
+"metro": 30.4,
+"apollo": 27.0,
+"medanta": 25.0,
+"max": 16.8,
+"yatharth": 18.3,
+"felix": 13.8,
+"district": 26.4,
+"childpgi": 27.1,
+"esic": 28.6,
+"aiims": 36.6,
+"igi": 52.6,
+"sharda": 8.9
+}
+},
+"168": {
+"c": [
+28.49412,
+77.40956
+],
+"basis": "addresses",
+"metro": [
+[
+"Noida Sector 142",
+0.6
+]
+],
+"near": [
+"142",
+"135",
+"143B",
+"136",
+"137",
+"143"
+],
+"km": {
+"fortis": 22.3,
+"kailash27": 15.7,
+"kailash71": 20.9,
+"metro": 19.4,
+"apollo": 16.0,
+"medanta": 14.0,
+"max": 5.6,
+"yatharth": 7.2,
+"felix": 3.9,
+"district": 15.4,
+"childpgi": 16.1,
+"esic": 17.5,
+"aiims": 25.6,
+"igi": 41.6,
+"sharda": 17.2
+}
+}
+}
+}

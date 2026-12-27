@@ -90,6 +90,23 @@ foreach (AIIMS_STATES as $stSlug) {
     }
 }
 
+// 2b. Noida sector pages: the directory, plus each sector page from its release date (data/noida/release.php).
+require_once __DIR__ . '/inc/noida.php';
+$nsMod = $maxMtime(['templates/noida-sector.php', 'inc/noida.php', 'data/noida/measured.json']);
+$add('/ambulance/noida/sectors/', max($sharedDate, $nsMod, $maxMtime(['ambulance/noida/sectors/index.php'])), '0.8');
+foreach (noida_release() as $relOn => $list) foreach ($list as $sn) {
+    if (noida_is_indexable($sn)) {
+        $relStamp = (!defined('STAGED_INDEXING') || !STAGED_INDEXING) ? '' : $relOn;
+        $add(noida_url($sn), max($sharedDate, $nsMod, $relStamp, $maxMtime(['ambulance/noida/sector-' . strtolower($sn) . '/index.php'])), '0.6', '/assets/img/noida/sector-' . strtolower($sn) . '.svg');
+    }
+}
+if (!defined('STAGED_INDEXING') || !STAGED_INDEXING) {
+    foreach (glob(__DIR__ . '/ambulance/noida/sector-*/index.php') ?: [] as $nf) {
+        $sn = substr(basename(dirname($nf)), strlen('sector-'));
+        if (noida_is_indexable($sn)) $add(noida_url($sn), max($sharedDate, $nsMod, date('Y-m-d', filemtime($nf))), '0.6', '/assets/img/noida/sector-' . strtolower($sn) . '.svg');
+    }
+}
+
 // 3b. Delhi-to-destination route pages (data/routes/pages): only published pages that are not held back with 'index' => false.
 require_once __DIR__ . '/inc/routes.php';
 $childLive = [];   // a hub's list of links changes when one of its pages goes live (daily release): count that as a change of the hub
