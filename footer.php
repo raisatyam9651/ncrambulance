@@ -3,7 +3,8 @@ require_once __DIR__ . '/inc/locations.php';
 $static_page = !empty($static_page);
 
 /*
- * Footer: ambulance types, the Delhi and Delhi to Bihar pages, then the copyright and legal row.
+ * Footer: about us and contact, ambulance types, Delhi NCR pages, main routes, every state page
+ * (service areas), then the copyright and legal row. All other pages are listed in /html-sitemap.
  * On location pages (state, district and service pages, which set $AREAS with
  * loc_areas_for_state()) each type links to that place's service page, the same URL the page
  * body links to. Everywhere else the types link to the services section of the home page.
@@ -14,6 +15,22 @@ $_ftrCtx   = is_array($_ftrAreas) ? ($_ftrAreas['ctx'] ?? null) : null;
 $_ftrState = $_ftrCtx ? loc_state($_ftrCtx['state']) : null;
 $_ftrDist  = ($_ftrState && !empty($_ftrCtx['district'])) ? ($_ftrState['districts'][$_ftrCtx['district']] ?? null) : null;
 $_ftrSvc   = loc_services();
+$_ftrPath  = strtok($_SERVER['REQUEST_URI'] ?? '', '?');
+$_ftrLinks = function (array $items) use ($_ftrPath) {
+    $h = '';
+    foreach ($items as $href => $name) $h .= '<li><a href="' . e($href) . '"' . ($_ftrPath === $href ? ' aria-current="page"' : '') . '>' . e($name) . "</a></li>\n";
+    return $h;
+};
+$_ftrNcr = ['/ambulance/delhi/' => 'Ambulance Service in Delhi', '/ambulance/gurgaon/' => 'Gurgaon', '/ambulance/noida/' => 'Noida', '/ambulance/greater-noida/' => 'Greater Noida',
+    '/ambulance/ghaziabad/' => 'Ghaziabad', '/ambulance/faridabad/' => 'Faridabad', '/ambulance/delhi/dwarka/' => 'Dwarka', '/ambulance/noida/sectors/' => 'All Noida sectors'];
+$_ftrUp = '/ambulance/uttar-pradesh/';
+$_ftrRoutes = ['/ambulance-service-delhi-to-bihar/' => 'Delhi to Bihar Ambulance', '/ambulance/bihar/patna-to-delhi-ambulance/' => 'Patna to Delhi Ambulance',
+    $_ftrUp . 'lucknow-to-delhi-ambulance/' => 'Lucknow to Delhi Ambulance', $_ftrUp . 'ambulance-to-lucknow/' => 'Ambulance to Lucknow',
+    $_ftrUp . 'gorakhpur-to-lucknow-ambulance/' => 'Gorakhpur to Lucknow Ambulance', $_ftrUp . 'varanasi-to-lucknow-ambulance/' => 'Varanasi to Lucknow Ambulance',
+    $_ftrUp . 'prayagraj-to-lucknow-ambulance/' => 'Prayagraj (Allahabad) to Lucknow Ambulance'];
+$_ftrStates = [];
+foreach (loc_published_states() as $_s) if (!isset($_ftrNcr[url_state($_s)])) $_ftrStates[url_state($_s)] = $_s['name'];
+asort($_ftrStates);
 $_ftrTypes = [];
 foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulance', 'cardiac-ambulance',
           'ventilator-ambulance', 'neonatal', 'patient-transfer-ambulance', 'air-ambulance'] as $_t) {
@@ -25,31 +42,45 @@ foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulanc
 ?>
 <footer class="ftr">
   <div class="ftr-wrap">
-    <div class="ftr-top">
-      <a href="/" class="ftr-brand">
-        <span class="ftr-mark">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16.5V8.5a1 1 0 0 1 1-1h9v9"></path><path d="M13 10.5h3.6l3.4 3.6v2.4h-2.6"></path><circle cx="7.5" cy="17.5" r="2"></circle><circle cx="16.5" cy="17.5" r="2"></circle><path d="M6 11h4M8 9v4"></path></svg>
-        </span>
-        <span class="ftr-brand-name"><?= e(BRAND) ?></span>
-      </a>
-      <a href="tel:<?= PHONE_TEL ?>" class="ftr-tel">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
-        <?= e(PHONE_DISPLAY) ?>
-      </a>
+    <div class="ftr-cols">
+      <section class="ftr-about" aria-labelledby="ftr-about-title">
+        <a href="/" class="ftr-brand">
+          <span class="ftr-mark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16.5V8.5a1 1 0 0 1 1-1h9v9"></path><path d="M13 10.5h3.6l3.4 3.6v2.4h-2.6"></path><circle cx="7.5" cy="17.5" r="2"></circle><circle cx="16.5" cy="17.5" r="2"></circle><path d="M6 11h4M8 9v4"></path></svg>
+          </span>
+          <span class="ftr-brand-name"><?= e(BRAND) ?></span>
+        </a>
+        <h2 id="ftr-about-title" class="ftr-col-title">About Us</h2>
+        <p><?= e(BRAND) ?> is a 24/7 ambulance booking and dispatch helpline based in Gurugram. Tell us where the patient is, the hospital and their condition. We find a partner ambulance with the right equipment, and you agree the crew and fare before it leaves.</p>
+        <a href="tel:<?= PHONE_TEL ?>" class="ftr-tel">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
+          <?= e(PHONE_DISPLAY) ?>
+        </a>
+        <address><?= e(BUSINESS_ADDRESS) ?></address>
+        <p class="ftr-more"><a href="/#about">More about us</a> <a href="/contact">Contact us</a></p>
+      </section>
+      <nav aria-labelledby="ftr-svc-title">
+        <h2 id="ftr-svc-title" class="ftr-col-title">Ambulance Services</h2>
+        <ul class="ftr-list">
+<?php foreach ($_ftrTypes as [$_name, $_href, $_cur]): ?>
+          <li><a href="<?= e($_href) ?>"<?= $_cur ? ' aria-current="page"' : '' ?>><?= e($_name) ?></a></li>
+<?php endforeach; ?>
+        </ul>
+      </nav>
+      <nav aria-labelledby="ftr-ncr-title">
+        <h2 id="ftr-ncr-title" class="ftr-col-title">Delhi NCR</h2>
+        <ul class="ftr-list"><?= $_ftrLinks($_ftrNcr) ?></ul>
+      </nav>
+      <nav aria-labelledby="ftr-routes-title">
+        <h2 id="ftr-routes-title" class="ftr-col-title">Popular Routes</h2>
+        <ul class="ftr-list ftr-list--one"><?= $_ftrLinks($_ftrRoutes) ?></ul>
+      </nav>
     </div>
 
-    <nav class="ftr-svc" aria-labelledby="ftr-svc-title">
-      <h2 id="ftr-svc-title" class="ftr-col-title">Ambulance Services</h2>
-      <ul class="ftr-svc-list">
-<?php foreach ($_ftrTypes as [$_name, $_href, $_cur]): ?>
-        <li><a href="<?= e($_href) ?>"<?= $_cur ? ' aria-current="page"' : '' ?>><?= e($_name) ?></a></li>
-<?php endforeach; ?>
-<?php foreach (['/ambulance/delhi/' => 'Ambulance Service in Delhi', '/ambulance-service-delhi-to-bihar/' => 'Delhi to Bihar Ambulance',
-    '/ambulance/uttar-pradesh/ambulance-to-lucknow/' => 'Ambulance to Lucknow', '/ambulance/uttar-pradesh/gorakhpur-to-lucknow-ambulance/' => 'Gorakhpur to Lucknow Ambulance',
-    '/ambulance/uttar-pradesh/varanasi-to-lucknow-ambulance/' => 'Varanasi to Lucknow Ambulance', '/ambulance/uttar-pradesh/prayagraj-to-lucknow-ambulance/' => 'Prayagraj (Allahabad) to Lucknow Ambulance'] as $_href => $_name): ?>
-        <li><a href="<?= e($_href) ?>"<?= strtok($_SERVER['REQUEST_URI'] ?? '', '?') === $_href ? ' aria-current="page"' : '' ?>><?= e($_name) ?></a></li>
-<?php endforeach; ?>
-      </ul>
+    <nav class="ftr-areas" aria-labelledby="ftr-areas-title">
+      <h2 id="ftr-areas-title" class="ftr-col-title">Service Areas</h2>
+      <ul class="ftr-areas-list"><?= $_ftrLinks($_ftrStates) ?></ul>
+      <p class="ftr-more"><a href="/ambulance/">All locations in India</a> <a href="/html-sitemap">All districts and routes</a></p>
     </nav>
 
     <div class="ftr-bottom">
