@@ -709,6 +709,8 @@ include __DIR__ . '/../../header.php';
       <p class="hp-cover-p">
         Our emergency ambulance network extends across all major neighborhoods and localities in Noida, including: <strong>Sectors 15, 18, 62, 63, Noida Extension, Greater Noida West</strong>. We ensure rapid response times to these areas for both emergency and planned patient transfers.
       </p>
+      <p class="hp-cover-p">Local pages: <a href="/ambulance/noida/sector-62/" class="lp-link">Sector 62</a> · <a href="/ambulance/noida/sector-18/" class="lp-link">Sector 18</a> · <a href="/ambulance/noida/sector-50/" class="lp-link">Sector 50</a> · <a href="/ambulance/noida/sector-128/" class="lp-link">Sector 128</a> · <a href="/ambulance/noida/sector-137/" class="lp-link">Sector 137</a> · <a href="/ambulance/noida/sector-27/" class="lp-link">Sector 27</a> · <a href="/ambulance/noida/sector-12/" class="lp-link">Sector 12</a> · <a href="/ambulance/noida/sector-39/" class="lp-link">Sector 39</a> · <a href="/ambulance/noida/sector-30/" class="lp-link">Sector 30</a> · <a href="/ambulance/noida/sector-110/" class="lp-link">Sector 110</a> · <a href="/ambulance/noida/sector-71/" class="lp-link">Sector 71</a> · <a href="/ambulance/noida/sector-15/" class="lp-link">Sector 15</a> · <a href="/ambulance/noida/sector-16/" class="lp-link">Sector 16</a> · <a href="/ambulance/noida/sector-63/" class="lp-link">Sector 63</a> · <a href="/ambulance/noida/sector-78/" class="lp-link">Sector 78</a> · <a href="/ambulance/noida/sector-93/" class="lp-link">Sector 93</a> · <a href="/ambulance/noida/sector-150/" class="lp-link">Sector 150</a></p>
+      <p class="hp-cover-p"><a href="/ambulance/noida/sectors/" class="lp-link">Find the nearest hospital by Noida sector</a></p>
     </div>
   </section>
   
