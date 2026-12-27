@@ -44,7 +44,9 @@ foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulanc
 <?php foreach ($_ftrTypes as [$_name, $_href, $_cur]): ?>
         <li><a href="<?= e($_href) ?>"<?= $_cur ? ' aria-current="page"' : '' ?>><?= e($_name) ?></a></li>
 <?php endforeach; ?>
-<?php foreach (['/ambulance/delhi/' => 'Ambulance Service in Delhi', '/ambulance-service-delhi-to-bihar/' => 'Delhi to Bihar Ambulance'] as $_href => $_name): ?>
+<?php foreach (['/ambulance/delhi/' => 'Ambulance Service in Delhi', '/ambulance-service-delhi-to-bihar/' => 'Delhi to Bihar Ambulance',
+    '/ambulance/uttar-pradesh/ambulance-to-lucknow/' => 'Ambulance to Lucknow', '/ambulance/uttar-pradesh/gorakhpur-to-lucknow-ambulance/' => 'Gorakhpur to Lucknow Ambulance',
+    '/ambulance/uttar-pradesh/varanasi-to-lucknow-ambulance/' => 'Varanasi to Lucknow Ambulance', '/ambulance/uttar-pradesh/prayagraj-to-lucknow-ambulance/' => 'Prayagraj (Allahabad) to Lucknow Ambulance'] as $_href => $_name): ?>
         <li><a href="<?= e($_href) ?>"<?= strtok($_SERVER['REQUEST_URI'] ?? '', '?') === $_href ? ' aria-current="page"' : '' ?>><?= e($_name) ?></a></li>
 <?php endforeach; ?>
       </ul>
