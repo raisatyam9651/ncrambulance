@@ -483,7 +483,7 @@ include __DIR__ . '/header.php';
 
       <div data-reveal class="hp-cities-grid">
         <div class="hp-city-card">
-          <h3><a href="/ambulance/delhi/">Delhi</a></h3>
+          <h3><a href="/ambulance/delhi/">Ambulance service in Delhi</a></h3>
           <div class="hp-chips">
             <span>South Delhi</span><span>North Delhi</span><span>East Delhi</span><span>West Delhi</span><span>Central Delhi</span><a href="/ambulance/delhi/dwarka/"><span>Dwarka</span></a><span>Rohini</span><span>Saket</span><span>Vasant Kunj</span><span>Janakpuri</span><span>Lajpat Nagar</span><span>Karol Bagh</span>
           </div>

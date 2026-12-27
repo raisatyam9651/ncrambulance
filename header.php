@@ -4,6 +4,7 @@
  * Optional variables a page can set BEFORE including this file:
  *   $page_title, $page_desc, $page_canonical (path, e.g. '/contact'), $page_robots,
  *   $page_schema (array of JSON-LD objects), $page_og_image (path),
+ *   $page_og_title, $page_og_desc (default: title and description),
  *   $page_tagline (small line under the logo),
  *   $static_page = true  -> server-rendered page without the design-component runtime (fast, used by location pages).
  */
@@ -79,8 +80,8 @@ if (strpos((string)$page_robots, 'noindex') === false) {
 <?php endif; ?>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="<?= e(BRAND) ?>">
-<meta property="og:title" content="<?= e($page_title) ?>">
-<meta property="og:description" content="<?= e($page_desc) ?>">
+<meta property="og:title" content="<?= e($page_og_title ?? $page_title) ?>">
+<meta property="og:description" content="<?= e($page_og_desc ?? $page_desc) ?>">
 <meta property="og:url" content="<?= e(SITE_URL . $page_canonical) ?>">
 <meta property="og:image" content="<?= e(SITE_URL . $page_og_image) ?>">
 <meta name="twitter:card" content="summary_large_image">
