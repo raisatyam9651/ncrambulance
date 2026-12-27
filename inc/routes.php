@@ -97,6 +97,7 @@ function route_is_published($slug) { $p = route_page($slug); return $p && ($p['s
 function route_is_indexable($slug) {
     $p = route_page($slug);
     if (!route_is_published($slug) || !($p['index'] ?? true)) return false;
+    if (!defined('STAGED_INDEXING') || !STAGED_INDEXING) return true;
     return empty($p['index_from']) || date('Y-m-d') >= $p['index_from'];
 }
 /** Old or alternative URL slug (a page's 'aliases') → the page it should 301 to. */
