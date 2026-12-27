@@ -634,5 +634,641 @@
         "lon": 86.0055479,
         "display": "Barahiya, Lakhisarai, Bihar, India",
         "src": "nominatim"
+    },
+    "hq:lucknow": {
+        "lat": 26.8381,
+        "lon": 80.9346001,
+        "display": "Lucknow, Uttar Pradesh, 226027, India",
+        "src": "nominatim"
+    },
+    "hq:varanasi": {
+        "lat": 25.3356491,
+        "lon": 83.0076292,
+        "display": "Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+        "src": "nominatim"
+    },
+    "hq:gorakhpur": {
+        "lat": 26.7600217,
+        "lon": 83.3668129,
+        "display": "Gorakhpur, Uttar Pradesh, 273001, India",
+        "src": "nominatim"
+    },
+    "hq:prayagraj": {
+        "lat": 25.4381302,
+        "lon": 81.8338005,
+        "display": "Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India",
+        "src": "nominatim"
+    },
+    "hq:azamgarh": {
+        "lat": 26.0654351,
+        "lon": 83.184439,
+        "display": "Azamgarh, Uttar Pradesh, 276001, India",
+        "src": "nominatim"
+    },
+    "hq:ballia": {
+        "lat": 25.7557446,
+        "lon": 84.1503303,
+        "display": "Ballia, Uttar Pradesh, 277001, India",
+        "src": "nominatim"
+    },
+    "hq:deoria": {
+        "lat": 26.504,
+        "lon": 83.78,
+        "display": "manual: Deoria",
+        "src": "manual"
+    },
+    "hq:kushinagar": {
+        "lat": 26.9036455,
+        "lon": 83.9793208,
+        "display": "Padrauna, Kushinagar, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "hq:basti": {
+        "lat": 26.796,
+        "lon": 82.733,
+        "display": "manual: Basti",
+        "src": "manual"
+    },
+    "hq:jaunpur": {
+        "lat": 25.7472,
+        "lon": 82.689,
+        "display": "Jaunpur, Uttar Pradesh, 222001, India",
+        "src": "nominatim"
+    },
+    "hq:ghazipur": {
+        "lat": 25.5874162,
+        "lon": 83.5903956,
+        "display": "Ghazipur, Uttar Pradesh, 233001, India",
+        "src": "nominatim"
+    },
+    "hq:mau": {
+        "lat": 25.942,
+        "lon": 83.561,
+        "display": "manual: Mau",
+        "src": "manual"
+    },
+    "hq:sant-kabir-nagar": {
+        "lat": 26.7725573,
+        "lon": 83.0691401,
+        "display": "Khalilabad, Sant Kabir Nagar, Uttar Pradesh, 272175, India",
+        "src": "nominatim"
+    },
+    "hq:siddharthnagar": {
+        "lat": 27.2793034,
+        "lon": 83.0855607,
+        "display": "Naugarh, Siddharthnagar, Uttar Pradesh, 272203, India",
+        "src": "nominatim"
+    },
+    "hq:maharajganj": {
+        "lat": 27.1445227,
+        "lon": 83.5623424,
+        "display": "Maharajganj, Mahrajganj, Uttar Pradesh, 273303, India",
+        "src": "nominatim"
+    },
+    "hq:ambedkar-nagar": {
+        "lat": 26.4200687,
+        "lon": 82.5382541,
+        "display": "Akbarpur, Ambedkar Nagar, Uttar Pradesh, 224122, India",
+        "src": "nominatim"
+    },
+    "hq:ayodhya": {
+        "lat": 26.7990707,
+        "lon": 82.2052321,
+        "display": "Ayodhya, Faizabad, Ayodhya, Uttar Pradesh, 224123, India",
+        "src": "nominatim"
+    },
+    "hq:sultanpur": {
+        "lat": 26.2588602,
+        "lon": 82.0716893,
+        "display": "Sultanpur, Uttar Pradesh, 228001, India",
+        "src": "nominatim"
+    },
+    "hq:amethi": {
+        "lat": 26.2071366,
+        "lon": 81.69259,
+        "display": "Gauriganj, Amethi, Uttar Pradesh, 227409, India",
+        "src": "nominatim"
+    },
+    "hq:raebareli": {
+        "lat": 26.2086769,
+        "lon": 81.2186298,
+        "display": "Raebareli, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "hq:pratapgarh": {
+        "lat": 25.8974011,
+        "lon": 81.9373652,
+        "display": "Pratapgarh, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "hq:kaushambi": {
+        "lat": 25.5306196,
+        "lon": 81.3749382,
+        "display": "Manjhanpur, Kaushambi, Uttar Pradesh, 212207, India",
+        "src": "nominatim"
+    },
+    "hq:fatehpur": {
+        "lat": 25.93,
+        "lon": 80.813,
+        "display": "manual: Fatehpur",
+        "src": "manual"
+    },
+    "hq:kanpur-nagar": {
+        "lat": 26.4609135,
+        "lon": 80.3217588,
+        "display": "Kanpur, Kanpur Nagar, Uttar Pradesh, 208012, India",
+        "src": "nominatim"
+    },
+    "hq:gonda": {
+        "lat": 27.1334827,
+        "lon": 81.9619743,
+        "display": "Gonda, Uttar Pradesh, 271001, India",
+        "src": "nominatim"
+    },
+    "hq:balrampur": {
+        "lat": 27.4295126,
+        "lon": 82.1854602,
+        "display": "Balrampur, Uttar Pradesh, 271201, India",
+        "src": "nominatim"
+    },
+    "hq:bahraich": {
+        "lat": 27.5752,
+        "lon": 81.5954,
+        "display": "Bahraich, Uttar Pradesh, 271801, India",
+        "src": "nominatim"
+    },
+    "hq:shravasti": {
+        "lat": 27.7033838,
+        "lon": 81.9338433,
+        "display": "Bhinga, Sharavasti, Uttar Pradesh, 271831, India",
+        "src": "nominatim"
+    },
+    "hq:barabanki": {
+        "lat": 26.9274097,
+        "lon": 81.1948375,
+        "display": "Barabanki, Nawabganj, Barabanki, Uttar Pradesh, 225001, India",
+        "src": "nominatim"
+    },
+    "hq:sitapur": {
+        "lat": 27.5615568,
+        "lon": 80.6840082,
+        "display": "Sitapur, Uttar Pradesh, 261001, India",
+        "src": "nominatim"
+    },
+    "hq:hardoi": {
+        "lat": 27.396604,
+        "lon": 80.125328,
+        "display": "Hardoi, Uttar Pradesh, 241001, India",
+        "src": "nominatim"
+    },
+    "hq:lakhimpur-kheri": {
+        "lat": 27.946309,
+        "lon": 80.7815166,
+        "display": "Lakhimpur, Lakhimpur Kheri, Uttar Pradesh, 262701, India",
+        "src": "nominatim"
+    },
+    "hq:unnao": {
+        "lat": 26.543584,
+        "lon": 80.487148,
+        "display": "Unnao, Uttar Pradesh, 209801, India",
+        "src": "nominatim"
+    },
+    "hq:chandauli": {
+        "lat": 25.26,
+        "lon": 83.268,
+        "display": "manual: Chandauli",
+        "src": "manual"
+    },
+    "hq:bhadohi": {
+        "lat": 25.3334864,
+        "lon": 82.465065,
+        "display": "Gyanpur, Sant Ravidas Nagar, Uttar Pradesh, 221304, India",
+        "src": "nominatim"
+    },
+    "hq:mirzapur": {
+        "lat": 25.146,
+        "lon": 82.569,
+        "display": "manual: Mirzapur",
+        "src": "manual"
+    },
+    "hq:sonbhadra": {
+        "lat": 24.6898057,
+        "lon": 83.0653008,
+        "display": "Robertsganj, Sonbhadra, Uttar Pradesh, 231216, India",
+        "src": "nominatim"
+    },
+    "hq:banda": {
+        "lat": 25.4737796,
+        "lon": 80.3312729,
+        "display": "Banda, Uttar Pradesh, 210001, India",
+        "src": "nominatim"
+    },
+    "hq:chitrakoot": {
+        "lat": 25.2158257,
+        "lon": 80.9164001,
+        "display": "Chitrakoot Dham, Karwi, Chitrakoot, Uttar Pradesh, 210205, India",
+        "src": "nominatim"
+    },
+    "hq:jhansi": {
+        "lat": 25.4502464,
+        "lon": 78.5800085,
+        "display": "Jhansi, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:lucknow:Malihabad": {
+        "lat": 26.9231953,
+        "lon": 80.7100459,
+        "display": "Malihabad, Lucknow, Uttar Pradesh, 226102, India",
+        "src": "nominatim"
+    },
+    "town:lucknow:Mohanlalganj": {
+        "lat": 26.680635,
+        "lon": 80.9830834,
+        "display": "Mohanlalganj, Lucknow, Uttar Pradesh, 226301, India",
+        "src": "nominatim"
+    },
+    "town:lucknow:Bakshi Ka Talab": {
+        "lat": 26.9837375,
+        "lon": 80.9207025,
+        "display": "Bakshi Ka Talab, Lucknow, Uttar Pradesh, 226201, India",
+        "src": "nominatim"
+    },
+    "town:lucknow:Kakori": {
+        "lat": 26.869005,
+        "lon": 80.7877429,
+        "display": "Kakori, Sarojani Nagar, Lucknow, Uttar Pradesh, 226101, India",
+        "src": "nominatim"
+    },
+    "town:varanasi:Pindra": {
+        "lat": 25.4659085,
+        "lon": 82.9362515,
+        "display": "Pindra, Varanasi, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:varanasi:Ramnagar": {
+        "lat": 25.2701522,
+        "lon": 83.0299258,
+        "display": "Ramnagar, Sadar, Varanasi, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:varanasi:Rajatalab": {
+        "lat": 25.2680554,
+        "lon": 82.8461488,
+        "display": "Rajatalab, Sadar, Varanasi, Uttar Pradesh, 221311, India",
+        "src": "nominatim"
+    },
+    "town:gorakhpur:Bansgaon": {
+        "lat": 26.5504353,
+        "lon": 83.3498616,
+        "display": "Bansgaon, Gorakhpur, Uttar Pradesh, 273403, India",
+        "src": "nominatim"
+    },
+    "town:gorakhpur:Sahjanwa": {
+        "lat": 26.7615749,
+        "lon": 83.2158152,
+        "display": "Sahjanwa, Gorakhpur, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:gorakhpur:Chauri Chaura": {
+        "lat": 26.6247913,
+        "lon": 83.5598396,
+        "display": "Chauri Chaura, Gorakhpur, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:gorakhpur:Gola Bazar": {
+        "lat": 26.3449263,
+        "lon": 83.353147,
+        "display": "Gola Bazar, Gola, Gorakhpur, Uttar Pradesh, 273408, India",
+        "src": "nominatim"
+    },
+    "town:gorakhpur:Campierganj": {
+        "lat": 26.9987251,
+        "lon": 83.2789658,
+        "display": "Campierganj, Gorakhpur, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:gorakhpur:Barhalganj": {
+        "lat": 26.28326,
+        "lon": 83.5066212,
+        "display": "Barhalganj, Gola, Gorakhpur, Uttar Pradesh, 273402, India",
+        "src": "nominatim"
+    },
+    "town:prayagraj:Phulpur": {
+        "lat": 25.5341163,
+        "lon": 82.0213137,
+        "display": "Phulpur, Prayagraj, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:prayagraj:Handia": {
+        "lat": 25.43533,
+        "lon": 82.1890599,
+        "display": "Handia, Prayagraj, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:prayagraj:Soraon": {
+        "lat": 25.6080827,
+        "lon": 81.8463559,
+        "display": "Soraon, Prayagraj, Uttar Pradesh, 212502, India",
+        "src": "nominatim"
+    },
+    "town:prayagraj:Meja": {
+        "lat": 25.1429932,
+        "lon": 82.1053674,
+        "display": "Meja, Prayagraj, Uttar Pradesh, 212302, India",
+        "src": "nominatim"
+    },
+    "town:prayagraj:Koraon": {
+        "lat": 24.9978827,
+        "lon": 82.0718342,
+        "display": "Koraon, Prayagraj, Uttar Pradesh, 212306, India",
+        "src": "nominatim"
+    },
+    "town:prayagraj:Shankargarh": {
+        "lat": 25.1836065,
+        "lon": 81.6166539,
+        "display": "Shankargarh, Bara, Prayagraj, Uttar Pradesh, 212108, India",
+        "src": "nominatim"
+    },
+    "town:azamgarh:Mubarakpur": {
+        "lat": 26.0875514,
+        "lon": 83.2905851,
+        "display": "Mubarakpur, Azamgarh, Uttar Pradesh, 276404, India",
+        "src": "nominatim"
+    },
+    "town:azamgarh:Phulpur": {
+        "lat": 26.078108,
+        "lon": 82.87422,
+        "display": "Phulpur, Azamgarh, Uttar Pradesh, 276304, India",
+        "src": "nominatim"
+    },
+    "town:azamgarh:Lalganj": {
+        "lat": 25.8024606,
+        "lon": 82.9987693,
+        "display": "Lalganj, Azamgarh, Uttar Pradesh, 276202, India",
+        "src": "nominatim"
+    },
+    "town:azamgarh:Mehnagar": {
+        "lat": 25.878145,
+        "lon": 83.1135892,
+        "display": "Mehnagar, Azamgarh, Uttar Pradesh, 276204, India",
+        "src": "nominatim"
+    },
+    "town:azamgarh:Atraulia": {
+        "lat": 26.3337222,
+        "lon": 82.9473843,
+        "display": "Atraulia, Burhanpur, Azamgarh, Uttar Pradesh, 223223, India",
+        "src": "nominatim"
+    },
+    "town:azamgarh:Jiyanpur": {
+        "lat": 26.1537329,
+        "lon": 83.3322531,
+        "display": "Jianpur, Sagri, Azamgarh, Uttar Pradesh, 276140, India",
+        "src": "nominatim"
+    },
+    "town:ballia:Rasra": {
+        "lat": 25.8861049,
+        "lon": 83.8825267,
+        "display": "Rasra, Ballia, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:ballia:Bansdih": {
+        "lat": 25.8832696,
+        "lon": 84.2186379,
+        "display": "Bansdih, Ballia, Uttar Pradesh, 277202, India",
+        "src": "nominatim"
+    },
+    "town:ballia:Belthara Road": {
+        "lat": 26.0816572,
+        "lon": 83.8167864,
+        "display": "Belthara Road, Ballia, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:ballia:Sikanderpur": {
+        "lat": 26.0221954,
+        "lon": 84.0621145,
+        "display": "Sikanderpur, Ballia, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:ballia:Bairia": {
+        "lat": 25.7688999,
+        "lon": 84.4710445,
+        "display": "Bairia, Ballia, Uttar Pradesh, 277201, India",
+        "src": "nominatim"
+    },
+    "town:deoria:Salempur": {
+        "lat": 26.2967211,
+        "lon": 83.921322,
+        "display": "Salempur, Deoria, Uttar Pradesh, 274509, India",
+        "src": "nominatim"
+    },
+    "town:deoria:Rudrapur": {
+        "lat": 26.4442289,
+        "lon": 83.6103804,
+        "display": "Rudrapur, Deoria, Uttar Pradesh, 274204, India",
+        "src": "nominatim"
+    },
+    "town:deoria:Barhaj": {
+        "lat": 26.2964543,
+        "lon": 83.7568964,
+        "display": "Barhaj, Deoria, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:deoria:Bhatpar Rani": {
+        "lat": 26.3073807,
+        "lon": 84.0314626,
+        "display": "Bhatpar Rani, Deoria, Uttar Pradesh, 274506, India",
+        "src": "nominatim"
+    },
+    "town:kushinagar:Kasia": {
+        "lat": 26.7518971,
+        "lon": 83.9138063,
+        "display": "Kasia, Kushinagar, Kasya, Kushinagar, Uttar Pradesh, 274402, India",
+        "src": "nominatim"
+    },
+    "town:kushinagar:Hata": {
+        "lat": 26.7403,
+        "lon": 83.7441,
+        "display": "Hata, Kushinagar, Uttar Pradesh, 274203, India",
+        "src": "nominatim"
+    },
+    "town:kushinagar:Tamkuhi Raj": {
+        "lat": 26.7495796,
+        "lon": 84.1384164,
+        "display": "Tamkuhi Raj, Kushinagar, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:kushinagar:Khadda": {
+        "lat": 27.1784019,
+        "lon": 83.8715042,
+        "display": "Khadda, Padrauna, Kushinagar, Uttar Pradesh, 273415, India",
+        "src": "nominatim"
+    },
+    "town:basti:Harraiya": {
+        "lat": 26.7954637,
+        "lon": 82.4631697,
+        "display": "Harraiya, Basti, Uttar Pradesh, 272155, India",
+        "src": "nominatim"
+    },
+    "town:basti:Rudhauli": {
+        "lat": 26.9571608,
+        "lon": 82.8621162,
+        "display": "Rudhauli, Basti, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:basti:Bhanpur": {
+        "lat": 26.98276,
+        "lon": 82.6885872,
+        "display": "Bhanpur, Basti, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:jaunpur:Shahganj": {
+        "lat": 26.0186438,
+        "lon": 82.6172019,
+        "display": "Shahganj, Jaunpur, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:jaunpur:Machhlishahr": {
+        "lat": 25.6875311,
+        "lon": 82.4109017,
+        "display": "Machhlishahr, Jaunpur, Uttar Pradesh, 222143, India",
+        "src": "nominatim"
+    },
+    "town:jaunpur:Mariahu": {
+        "lat": 25.6047132,
+        "lon": 82.6033192,
+        "display": "Mariahu, Jaunpur, Uttar Pradesh, 222161, India",
+        "src": "nominatim"
+    },
+    "town:jaunpur:Kerakat": {
+        "lat": 25.6379094,
+        "lon": 82.9159648,
+        "display": "Kerakat, 262, Kerakat, Jaunpur, Uttar Pradesh, 222142, India",
+        "src": "nominatim"
+    },
+    "town:jaunpur:Badlapur": {
+        "lat": 25.8923297,
+        "lon": 82.4524702,
+        "display": "Badlapur, Jaunpur, Uttar Pradesh, 222125, India",
+        "src": "nominatim"
+    },
+    "town:ghazipur:Mohammadabad": {
+        "lat": 25.6255036,
+        "lon": 83.7556768,
+        "display": "Mohammadabad, Ghazipur, Uttar Pradesh, 233227, India",
+        "src": "nominatim"
+    },
+    "town:ghazipur:Saidpur": {
+        "lat": 25.5837885,
+        "lon": 83.2637704,
+        "display": "Saidpur, Ghazipur, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:ghazipur:Zamania": {
+        "lat": 25.4550875,
+        "lon": 83.6694705,
+        "display": "Zamania, Ghazipur, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:ghazipur:Jakhania": {
+        "lat": 25.7424426,
+        "lon": 83.3696866,
+        "display": "Jakhania, Ghazipur, Uttar Pradesh, 275203, India",
+        "src": "nominatim"
+    },
+    "town:ghazipur:Dildarnagar": {
+        "lat": 25.4196587,
+        "lon": 83.6713697,
+        "display": "Dildarnagar, Zamania, Ghazipur, Uttar Pradesh, 232326, India",
+        "src": "nominatim"
+    },
+    "town:mau:Ghosi": {
+        "lat": 26.1233184,
+        "lon": 83.545699,
+        "display": "Ghosi, Mau, Uttar Pradesh, 275304, India",
+        "src": "nominatim"
+    },
+    "town:mau:Madhuban": {
+        "lat": 26.1431699,
+        "lon": 83.6787753,
+        "display": "Madhuban, Mau, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:mau:Muhammadabad Gohna": {
+        "lat": 25.9544412,
+        "lon": 83.4044146,
+        "display": "Muhammadabad Gohna, Mau, Uttar Pradesh, India",
+        "src": "nominatim"
+    },
+    "town:mau:Kopaganj": {
+        "lat": 26.0205442,
+        "lon": 83.5685545,
+        "display": "Kopaganj, Maunath Bhanjan, Mau, Uttar Pradesh, 275305, India",
+        "src": "nominatim"
+    },
+    "air:lko": {
+        "lat": 26.7608025,
+        "lon": 80.8936031,
+        "display": "Chaudhary Charan Singh International Airport, Kanpur-Lucknow Road, Amausi, Lucknow, Uttar Pradesh, 226001, India",
+        "src": "nominatim"
+    },
+    "air:ixd": {
+        "lat": 25.4368983,
+        "lon": 81.7342102,
+        "display": "Allahabad Bamrauli Airport, Old Runway, Bamrauli, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India",
+        "src": "nominatim"
+    },
+    "air:ayj": {
+        "lat": 26.7489176,
+        "lon": 82.157608,
+        "display": "Maharishi Valmiki International Airport, Ayodhya airport road, Naka, Faizabad, Ayodhya, Uttar Pradesh, 224001, India",
+        "src": "nominatim"
+    },
+    "air:azh": {
+        "lat": 26.156067,
+        "lon": 83.1161368,
+        "display": "Azamgarh Airport, NH28, Sagri, Azamgarh, Uttar Pradesh, 276141, India",
+        "src": "nominatim"
+    },
+    "air:kbk": {
+        "lat": 26.776191,
+        "lon": 83.8899372,
+        "display": "Kushinagar International Airport, Airport Road, Kasia, Kushinagar, Kasya, Kushinagar, Uttar Pradesh, 274403, India",
+        "src": "nominatim"
+    },
+    "hosp:kgmu": {
+        "lat": 26.8670236,
+        "lon": 80.9154604,
+        "display": "King George's Medical University, Shah Mina Road, Chowk, Lucknow, Uttar Pradesh, 226003, India",
+        "src": "nominatim"
+    },
+    "hosp:brd": {
+        "lat": 26.815612,
+        "lon": 83.3998309,
+        "display": "BRD Medical College Station, medical college road, Gorakhpur, Uttar Pradesh, 273001, India",
+        "src": "nominatim"
+    },
+    "hosp:aiims-gkp": {
+        "lat": 26.7434045,
+        "lon": 83.4224942,
+        "display": "All India Institute of Medical Sciences, Gorakhpur, Gorakhpur Airport Road, Air Force Area, Gorakhpur, Uttar Pradesh, 273001, India",
+        "src": "nominatim"
+    },
+    "hosp:sgpgi": {
+        "lat": 26.7464,
+        "lon": 80.9361,
+        "display": "SGPGI, Lucknow",
+        "src": "nominatim, other spelling"
+    },
+    "hosp:srn": {
+        "lat": 25.4454,
+        "lon": 81.8454,
+        "display": "Swaroop Rani Hospital, Prayagraj",
+        "src": "nominatim, other spelling"
+    },
+    "hosp:gmc-azamgarh": {
+        "lat": 25.9044,
+        "lon": 83.2062,
+        "display": "Govt. Medical College & Super Facility Hospital Azamgarh (Chakrapanpur)",
+        "src": "nominatim, other spelling"
     }
 }

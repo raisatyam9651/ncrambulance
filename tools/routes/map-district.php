@@ -18,7 +18,8 @@ if (!is_dir($outDir)) mkdir($outDir, 0777, true);
 $W = 1000; $H = 825;
 // Projection: lon 76.7–88.6 across x 40–960; y scaled by 1/cos(26.5°) so shapes are not squashed.
 $kx = 920 / 11.9; $ky = $kx / cos(deg2rad(26.5));
-$xy = fn($lon, $lat) => [round(40 + ($lon - 76.7) * $kx, 1), round(150 + (29.35 - $lat) * $ky, 1)];
+$latTop = 29.35;
+$xy = function ($lon, $lat) use (&$kx, &$ky, &$latTop) { return [round(40 + ($lon - 76.7) * $kx, 1), round(150 + ($latTop - $lat) * $ky, 1)]; };
 $pts = fn(array $ll) => implode(' ', array_map(fn($p) => implode(',', $xy($p[0], $p[1])), $ll));
 $esc = fn($s) => htmlspecialchars($s, ENT_QUOTES | ENT_XML1);
 $halo = 'paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round"';
@@ -28,6 +29,8 @@ $viaTowns = ['Lucknow' => [80.95, 26.85], 'Prayagraj' => [81.85, 25.44], 'Gorakh
     'Sasaram' => [84.03, 24.95], 'Aurangabad' => [84.37, 24.75], 'Gaya' => [85.00, 24.79], 'Chhapra' => [84.73, 25.78], 'Hajipur' => [85.21, 25.69],
     'Gopalganj' => [84.44, 26.46], 'Begusarai' => [86.13, 25.42], 'Munger' => [86.47, 25.38], 'Saharsa' => [86.60, 25.88], 'Bihar Sharif' => [85.52, 25.20],
     'Ballia' => [84.15, 25.76], 'Ayodhya' => [82.20, 26.79], 'Kanpur' => [80.33, 26.45], 'Agra' => [78.01, 27.18], 'Ghazipur' => [83.58, 25.58]];
+// More towns for maps of Uttar Pradesh, where the route stays inside the state
+$viaUP = ['Basti' => [82.73, 26.80], 'Jaunpur' => [82.69, 25.75], 'Azamgarh' => [83.18, 26.07], 'Raebareli' => [81.24, 26.23], 'Hardoi' => [80.13, 27.40], 'Budaun' => [79.12, 28.03]];
 // Boxes already taken on the canvas: [x1, y1, x2, y2]
 $hit = function (array $box, array $taken) { foreach ($taken as $t) if ($box[0] < $t[2] + 6 && $box[2] > $t[0] - 6 && $box[1] < $t[3] + 6 && $box[3] > $t[1] - 6) return true; return false; };
 $km2 = function ($a, $b) { $dx = ($a[0] - $b[0]) * 111.3 * cos(deg2rad(26.5)); $dy = ($a[1] - $b[1]) * 111.3; return hypot($dx, $dy); };
@@ -40,6 +43,9 @@ $segDist = function ($p, $a, $b) use ($km2) { // approx km from p to segment ab
 $made = 0;
 foreach (route_pages() as $slug => $P) {
     if (($P['type'] ?? '') !== 'district' || ($only && !in_array($slug, $only, true))) continue;
+    // Uttar Pradesh is drawn larger (lon 76.7–85.7); its far south, which no route here reaches, is cut off
+    [$kx, $latTop] = $P['state'] === 'bihar' ? [920 / 11.9, 29.35] : [102, 29.15];
+    $ky = $kx / cos(deg2rad(26.5));
     $D = route_dest($P['state']);
     $G = json_decode(file_get_contents(__DIR__ . "/../../data/routes/geometry/{$P['state']}-routes.json"), true);
     $PL = $D['places'][$P['place']];
@@ -56,16 +62,22 @@ foreach (route_pages() as $slug => $P) {
     $s[] = '<text x="48" y="64" font-size="15" font-weight="800" letter-spacing="3" fill="#7C3AED">AMBULANCE ROUTE BY ROAD</text>';
     $s[] = '<text x="46" y="112" font-size="42" font-weight="900" letter-spacing="-1" fill="#1a1147">Delhi to ' . $esc($hq) . '</text>';
     if ($hq !== $PL['name']) $s[] = '<text x="48" y="140" font-size="17" font-weight="600" fill="#6B6489">' . $esc($PL['name']) . ' district, ' . $esc($D['name']) . '</text>';
-    // Bihar outline and labels
-    $s[] = '<polygon points="' . $pts($D['outline']) . '" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>';
+    // Outline of the destination state and labels
+    $s[] = '' . ($P['state'] === 'bihar' ? '<polygon' : '<clipPath id="c"><rect x="0" y="156" width="1000" height="452"/></clipPath><polygon clip-path="url(#c)"') . ' points="' . $pts($D['outline']) . '" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>';
+    if ($P['state'] === 'bihar') {
     [$bx, $by] = $xy(86.6, 24.75);
     $s[] = '<text x="' . $bx . '" y="' . $by . '" text-anchor="middle" font-size="17" font-weight="900" letter-spacing="5" fill="#A78BFA">BIHAR</text>';
     [$ux, $uy] = $xy(78.3, 25.0);
     $s[] = '<text x="' . $ux . '" y="' . $uy . '" font-size="15" font-weight="800" letter-spacing="3" fill="#C9C5D6">UTTAR PRADESH</text>';
+    } else {
+        [$ux, $uy] = $xy(...($D['label_at'] ?? [80, 25]));
+        $s[] = '<text x="' . $ux . '" y="' . $uy . '" text-anchor="middle" font-size="17" font-weight="900" letter-spacing="5" fill="#A78BFA">' . $esc(mb_strtoupper($D['name'])) . '</text>';
+    }
     // Other district headquarters, faint
     foreach ($D['places'] as $k => $o) {
         if ($k === $P['place'] || empty($o['m'])) continue;
         [$x, $y] = $xy($o['m']['hq_lon'], $o['m']['hq_lat']);
+        if ($y > 604) continue;
         $s[] = '<circle cx="' . $x . '" cy="' . $y . '" r="3" fill="#C4B5FD"/>';
     }
     // Route line with a white casing
@@ -74,11 +86,11 @@ foreach (route_pages() as $slug => $P) {
     // Via towns near the line (not crowding the ends)
     [$dx0, $dy0] = $xy(...$dest);
     $labels = 0; $placed = [];
-    $right = $dx0 < 800; $dw = 13 * mb_strlen($hq) + 24;
+    $right = $dx0 < ($P['state'] === 'bihar' ? 800 : 840); $dw = 13 * mb_strlen($hq) + 24;
     [$ox0, $oy0] = $xy(...$G['origin']);
     $taken = [[$dx0 - 14, $dy0 - 14, $dx0 + 14, $dy0 + 14], $right ? [$dx0 + 14, $dy0 - 16, $dx0 + $dw, $dy0 + 12] : [$dx0 - $dw, $dy0 - 16, $dx0 - 14, $dy0 + 12],
         [$ox0 - 30, $oy0 - 12, $ox0 + 30, $oy0 + 36]];
-    foreach ($viaTowns as $tn => $tp) {
+    foreach ($P['state'] === 'bihar' ? $viaTowns : $viaTowns + $viaUP as $tn => $tp) {
         if ($labels >= 4 || $tn === $hq) continue;
         $near = INF;
         for ($i = 1; $i < count($line); $i++) $near = min($near, $segDist($tp, $line[$i - 1], $line[$i]));

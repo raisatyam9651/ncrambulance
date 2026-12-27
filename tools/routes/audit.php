@@ -131,7 +131,8 @@ foreach ($pages as $slug => $p) {
 }
 
 // ---------------------------------------------------------------- similarity
-$refs = ['/ambulance/bihar/', '/ambulance/bihar/patna-to-delhi-ambulance/', '/ambulance/bihar/muzaffarpur-to-delhi-ambulance/'];
+$refs = ['/ambulance/bihar/', '/ambulance/bihar/patna-to-delhi-ambulance/', '/ambulance/bihar/muzaffarpur-to-delhi-ambulance/',
+    '/ambulance/uttar-pradesh/', '/ambulance/uttar-pradesh/lucknow-to-delhi-ambulance/', '/ambulance/uttar-pradesh/gorakhpur-to-delhi-ambulance/'];
 foreach ($refs as $r) { [$c, $h] = $render($r); if ($c === 200) { [, $x] = $dom($h); $texts["(existing) $r"] = $shingles($mainText($x)); } }
 $keys = array_keys($texts);
 echo "\nMain-content similarity (5-word shingles, Jaccard):\n";

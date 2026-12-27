@@ -33,5 +33,11 @@ return [
         '2027-01-01' => ['ambulance-service-delhi-to-khagaria', 'ambulance-service-delhi-to-kaimur', 'ambulance-service-delhi-to-munger'],
         '2027-01-02' => ['ambulance-service-delhi-to-jehanabad', 'ambulance-service-delhi-to-lakhisarai', 'ambulance-service-delhi-to-arwal'],
         '2027-01-03' => ['ambulance-service-delhi-to-sheohar', 'ambulance-service-delhi-to-sheikhpura'],
+        // Uttar Pradesh: hub first, then the first 12 districts
+        '2027-01-04' => ['ambulance-service-delhi-to-uttar-pradesh', 'ambulance-service-delhi-to-lucknow', 'ambulance-service-delhi-to-varanasi'],
+        '2027-01-05' => ['ambulance-service-delhi-to-gorakhpur', 'ambulance-service-delhi-to-prayagraj', 'ambulance-service-delhi-to-azamgarh'],
+        '2027-01-06' => ['ambulance-service-delhi-to-ballia', 'ambulance-service-delhi-to-deoria', 'ambulance-service-delhi-to-jaunpur'],
+        '2027-01-07' => ['ambulance-service-delhi-to-kushinagar', 'ambulance-service-delhi-to-basti', 'ambulance-service-delhi-to-ghazipur'],
+        '2027-01-08' => ['ambulance-service-delhi-to-mau'],
     ],
 ];

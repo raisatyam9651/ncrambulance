@@ -4,6 +4,7 @@
  * Vars from route.php: $P (page record), $preview (bool).
  * Each page brings its own copy; this file only decides markup, so pages do not share paragraphs.
  */
+$GLOBALS['ROUTE_STATE'] = $P['state'];   // {km:place} and friends look the place up in this state first
 $H   = $P['hero'];
 $url = route_url($P['slug']);
 $wa  = $H['wa'] ?? ('Hi, I need an ambulance: ' . $P['crumb']);
@@ -197,7 +198,7 @@ case 'enquiry':
 <?= $sec($b['id']) ?>
     <div class="hp-book-box rt-book">
       <?= $head($b) ?>
-      <?= route_enquiry_form($b['dest_default'] ?? '', $opts, $b['id']) ?>
+      <?= route_enquiry_form($b['dest_default'] ?? '', $opts, $b['id'], $dest['name']) ?>
     </div>
   </div>
 </section>

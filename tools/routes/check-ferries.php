@@ -11,6 +11,7 @@ $root = dirname(__DIR__, 2);
 require $root . '/config.php';
 require $root . '/inc/routes.php';
 $state = $argv[1] ?? 'bihar';
+$GLOBALS['ROUTE_STATE'] = $state;   // place slugs are looked up in this state
 $gc = json_decode(file_get_contents(__DIR__ . '/measure/geo-cache-2.json'), true);
 $pick = ['aiims' => [77.2100, 28.5672], 'igi' => [77.0868, 28.5562], 'noida' => [77.3260, 28.5708], 'medanta' => [77.0405, 28.4396], 'anand-vihar' => [77.3159, 28.6469]];
 $cacheF = __DIR__ . '/build/ferry-cache.json';

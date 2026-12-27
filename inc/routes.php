@@ -140,17 +140,20 @@ function route_hours($km) {
     return $lo === $hi ? "{$lo} hours" : "{$lo}–{$hi} hours";
 }
 
-/** Look up a place in any destination file: "bihar:patna" or just "patna" (Bihar by default). */
+/**
+ * Look up a place: "bihar:patna", or just "patna" for a place in the state of the page being rendered
+ * ($GLOBALS['ROUTE_STATE'], set by templates/route-page.php), then in Bihar.
+ */
 function route_place($key) {
-    [$st, $slug] = strpos($key, ':') !== false ? explode(':', $key, 2) : ['bihar', $key];
-    $d = route_dest($st);
-    return $d['places'][$slug] ?? null;
+    if (strpos($key, ':') !== false) { [$st, $slug] = explode(':', $key, 2); return route_dest($st)['places'][$slug] ?? null; }
+    return route_dest($GLOBALS['ROUTE_STATE'] ?? 'bihar')['places'][$key] ?? route_dest('bihar')['places'][$key] ?? null;
 }
 
 /**
  * Inline tokens used in page copy (copy is escaped first, tokens are expanded after):
  *   {phone} {phone_raw}            the business number from config.php
- *   {km:patna} {hrs:patna}         verified distance / planning estimate for a place
+ *   {km:patna} {hrs:patna}         verified distance / planning estimate for a place of the page's own state
+ *   {km:bihar:patna}               the same for a place in another state
  *   {pick:siwan:igi}               road distance from a Delhi pickup (aiims, igi, noida, medanta, anand-vihar)
  *   {town:siwan:Maharajganj}       road distance from AIIMS New Delhi to a town in the district
  *   {townhq:siwan:Maharajganj}     road distance from the district HQ to that town
@@ -252,7 +255,7 @@ function route_areas_context($currentSlug) {
 }
 
 /** Enquiry form: opens WhatsApp with the details filled in. Nothing is stored on the website. */
-function route_enquiry_form($destDefault, array $destOptions, $formId = 'enquiry') {
+function route_enquiry_form($destDefault, array $destOptions, $formId = 'enquiry', $stateName = 'Bihar') {
     $types = ['Not sure, please advise', 'Patient transfer (oxygen, stretcher)', 'ALS ambulance', 'ICU ambulance', 'Ventilator ambulance', 'Dead body (mortuary) ambulance', 'Air ambulance'];
     $needs = ['Oxygen during the journey', 'Patient cannot sit (stretcher)', 'Doctor or nurse on board', 'Patient on ventilator', 'Wheelchair at pickup or drop', 'Family member travelling'];
     ob_start(); ?>
@@ -261,7 +264,7 @@ function route_enquiry_form($destDefault, array $destOptions, $formId = 'enquiry
     <label class="hp-field"><span class="hp-label">Your name</span><input name="name" type="text" autocomplete="name" required class="hp-input" placeholder="Name of the person booking"></label>
     <label class="hp-field"><span class="hp-label">Mobile number</span><input name="mobile" type="tel" inputmode="tel" autocomplete="tel" required class="hp-input" placeholder="10-digit mobile number" pattern="[0-9+ ]{10,14}"></label>
     <label class="hp-field"><span class="hp-label">Pickup in Delhi NCR</span><input name="pickup" type="text" required class="hp-input" placeholder="Hospital and ward, or address"></label>
-    <label class="hp-field"><span class="hp-label">Destination in Bihar</span>
+    <label class="hp-field"><span class="hp-label">Destination in <?= e($stateName) ?></span>
       <input name="drop" type="text" required class="hp-input" list="<?= e($formId) ?>-dest" value="<?= e($destDefault) ?>" placeholder="District, town or hospital">
       <datalist id="<?= e($formId) ?>-dest"><?php foreach ($destOptions as $o): ?><option value="<?= e($o) ?>"><?php endforeach; ?></datalist>
     </label>
