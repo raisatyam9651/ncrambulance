@@ -69,6 +69,10 @@ foreach ($states as $s) {
     }
     $list = $links(array_map(fn($r) => [$r['url'], $r['city'] . ' to Delhi Ambulance'], array_values(aiims_routes_for_state($s['slug']))));
     if ($list) $block .= '<h4>' . e($s['name']) . ' to Delhi</h4>' . $list;
+    if ($s['slug'] === 'uttar-pradesh') {
+        $list = $links(array_merge([[lko_hub_url(), 'Ambulance to Lucknow: all districts']], array_map(fn($x) => [lko_url($x), lko_name($x) . ' to Lucknow Ambulance'], lko_slugs())));
+        if ($list) $block .= '<h4>Uttar Pradesh to Lucknow</h4>' . $list;
+    }
     $n = substr_count($block, '<li>');
     if ($n) $html .= '<details class="sm-state"><summary><h3>' . e($s['name']) . '</h3> <span>' . $n . ' page' . ($n === 1 ? '' : 's') . '</span></summary>' . $block . '</details>';
 }

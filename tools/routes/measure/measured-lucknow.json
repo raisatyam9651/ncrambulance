@@ -1,0 +1,1964 @@
+{
+ "measured": "2026-12-27",
+ "districts": {
+  "ambedkar-nagar": {
+   "hq": [
+    26.4201,
+    82.5383
+   ],
+   "km": {
+    "*": {
+     "kgmu": 188,
+     "sgpgi": 186
+    },
+    "Tanda": {
+     "kgmu": 196,
+     "sgpgi": 209
+    },
+    "Jalalpur": {
+     "kgmu": 215,
+     "sgpgi": 213
+    }
+   },
+   "roads": [
+    [
+     "Purvanchal Expressway",
+     135
+    ],
+    [
+     "NH128",
+     26
+    ],
+    [
+     "NH731",
+     11
+    ]
+   ],
+   "order": [
+    "NH128",
+    "Purvanchal Expressway",
+    "NH731"
+   ]
+  },
+  "amethi": {
+   "hq": [
+    26.2071,
+    81.6926
+   ],
+   "km": {
+    "*": {
+     "kgmu": 126,
+     "sgpgi": 114
+    },
+    "Jagdishpur": {
+     "kgmu": 87,
+     "sgpgi": 85
+    },
+    "Musafirkhana": {
+     "kgmu": 93,
+     "sgpgi": 91
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     75
+    ],
+    [
+     "NH931A",
+     22
+    ],
+    [
+     "NH128",
+     15
+    ]
+   ],
+   "order": [
+    "NH128",
+    "NH931A",
+    "NH731"
+   ]
+  },
+  "auraiya": {
+   "hq": [
+    26.5201,
+    79.4714
+   ],
+   "km": {
+    "Auraiya": {
+     "kgmu": 195,
+     "sgpgi": 192
+    },
+    "Bidhuna": {
+     "kgmu": 168,
+     "sgpgi": 175
+    },
+    "Dibiyapur": {
+     "kgmu": 173,
+     "sgpgi": 200
+    }
+   },
+   "roads": [
+    [
+     "NH19",
+     97
+    ],
+    [
+     "NE6",
+     56
+    ],
+    [
+     "NH27",
+     20
+    ],
+    [
+     "-",
+     17
+    ]
+   ],
+   "order": [
+    "-",
+    "NH19",
+    "NH27",
+    "NE6"
+   ]
+  },
+  "ayodhya": {
+   "hq": [
+    26.7991,
+    82.2052
+   ],
+   "km": {
+    "*": {
+     "kgmu": 137,
+     "sgpgi": 146
+    },
+    "Rudauli": {
+     "kgmu": 91,
+     "sgpgi": 100
+    },
+    "Bikapur": {
+     "kgmu": 147,
+     "sgpgi": 156
+    }
+   },
+   "roads": [
+    [
+     "NH27; NH330",
+     124
+    ]
+   ],
+   "order": [
+    "NH27; NH330"
+   ]
+  },
+  "azamgarh": {
+   "hq": [
+    26.0654,
+    83.1844
+   ],
+   "km": {
+    "*": {
+     "kgmu": 266,
+     "sgpgi": 263
+    },
+    "Phulpur": {
+     "kgmu": 240,
+     "sgpgi": 238
+    },
+    "Atraulia": {
+     "kgmu": 245,
+     "sgpgi": 243
+    }
+   },
+   "roads": [
+    [
+     "Purvanchal Expressway",
+     231
+    ],
+    [
+     "NH731",
+     11
+    ],
+    [
+     "-",
+     9
+    ]
+   ],
+   "order": [
+    "-",
+    "Purvanchal Expressway",
+    "NH731"
+   ]
+  },
+  "bahraich": {
+   "hq": [
+    27.5752,
+    81.5954
+   ],
+   "km": {
+    "*": {
+     "kgmu": 127,
+     "sgpgi": 136
+    },
+    "Nanpara": {
+     "kgmu": 162,
+     "sgpgi": 170
+    },
+    "Kaiserganj": {
+     "kgmu": 94,
+     "sgpgi": 103
+    }
+   },
+   "roads": [
+    [
+     "NH927",
+     93
+    ],
+    [
+     "NH27",
+     14
+    ]
+   ],
+   "order": [
+    "NH927",
+    "NH27"
+   ]
+  },
+  "ballia": {
+   "hq": [
+    25.7557,
+    84.1503
+   ],
+   "km": {
+    "*": {
+     "kgmu": 383,
+     "sgpgi": 381
+    },
+    "Rasra": {
+     "kgmu": 356,
+     "sgpgi": 354
+    }
+   },
+   "roads": [
+    [
+     "Purvanchal Expressway",
+     231
+    ],
+    [
+     "NH128B",
+     100
+    ],
+    [
+     "NH731",
+     11
+    ],
+    [
+     "NH31",
+     11
+    ],
+    [
+     "-",
+     11
+    ]
+   ],
+   "order": [
+    "-",
+    "NH31",
+    "NH128B",
+    "Purvanchal Expressway",
+    "NH731"
+   ]
+  },
+  "balrampur": {
+   "hq": [
+    27.4295,
+    82.1855
+   ],
+   "km": {
+    "*": {
+     "kgmu": 159,
+     "sgpgi": 168
+    },
+    "Tulsipur": {
+     "kgmu": 186,
+     "sgpgi": 195
+    },
+    "Utraula": {
+     "kgmu": 184,
+     "sgpgi": 193
+    }
+   },
+   "roads": [
+    [
+     "NH330B",
+     47
+    ],
+    [
+     "NH330",
+     40
+    ],
+    [
+     "NH927",
+     39
+    ],
+    [
+     "NH27",
+     14
+    ]
+   ],
+   "order": [
+    "NH330",
+    "NH330B",
+    "NH927",
+    "NH27"
+   ]
+  },
+  "banda": {
+   "hq": [
+    25.4738,
+    80.3313
+   ],
+   "km": {
+    "*": {
+     "kgmu": 201,
+     "sgpgi": 185
+    },
+    "Atarra": {
+     "kgmu": 206,
+     "sgpgi": 191
+    },
+    "Baberu": {
+     "kgmu": 168,
+     "sgpgi": 152
+    }
+   },
+   "roads": [
+    [
+     "NH335",
+     110
+    ],
+    [
+     "NH30",
+     38
+    ],
+    [
+     "SH13",
+     37
+    ]
+   ],
+   "order": [
+    "NH335",
+    "SH13",
+    "NH30"
+   ]
+  },
+  "barabanki": {
+   "hq": [
+    26.9274,
+    81.1948
+   ],
+   "km": {
+    "*": {
+     "kgmu": 30,
+     "sgpgi": 39
+    },
+    "Haidergarh": {
+     "kgmu": 58,
+     "sgpgi": 64
+    },
+    "Fatehpur": {
+     "kgmu": 58,
+     "sgpgi": 67
+    },
+    "Ramsanehighat": {
+     "kgmu": 62,
+     "sgpgi": 71
+    }
+   },
+   "roads": [
+    [
+     "NH27",
+     14
+    ]
+   ],
+   "order": [
+    "NH27"
+   ]
+  },
+  "bareilly": {
+   "hq": [
+    28.3551,
+    79.4179
+   ],
+   "km": {
+    "Bareilly": {
+     "kgmu": 244,
+     "sgpgi": 259
+    },
+    "Faridpur": {
+     "kgmu": 222,
+     "sgpgi": 237
+    },
+    "Nawabganj": {
+     "kgmu": 253,
+     "sgpgi": 268
+    },
+    "Baheri": {
+     "kgmu": 289,
+     "sgpgi": 304
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     156
+    ],
+    [
+     "NH30",
+     69
+    ],
+    [
+     "-",
+     12
+    ]
+   ],
+   "order": [
+    "-",
+    "NH30",
+    "NH731"
+   ]
+  },
+  "basti": {
+   "hq": [
+    26.796,
+    82.733
+   ],
+   "km": {
+    "*": {
+     "kgmu": 200,
+     "sgpgi": 209
+    },
+    "Harraiya": {
+     "kgmu": 171,
+     "sgpgi": 180
+    },
+    "Rudhauli": {
+     "kgmu": 242,
+     "sgpgi": 251
+    }
+   },
+   "roads": [
+    [
+     "NH27; NH330",
+     127
+    ],
+    [
+     "NH27; NH28",
+     59
+    ]
+   ],
+   "order": [
+    "NH27; NH28",
+    "NH27; NH330"
+   ]
+  },
+  "bhadohi": {
+   "hq": [
+    25.3335,
+    82.4651
+   ],
+   "km": {
+    "*": {
+     "kgmu": 271,
+     "sgpgi": 256
+    },
+    "Bhadohi": {
+     "kgmu": 272,
+     "sgpgi": 268
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     92
+    ],
+    [
+     "NEX",
+     83
+    ],
+    [
+     "NH19",
+     75
+    ]
+   ],
+   "order": [
+    "NH19",
+    "NEX",
+    "NH30"
+   ]
+  },
+  "chitrakoot": {
+   "hq": [
+    25.2158,
+    80.9164
+   ],
+   "km": {
+    "*": {
+     "kgmu": 230,
+     "sgpgi": 214
+    },
+    "Manikpur": {
+     "kgmu": 233,
+     "sgpgi": 218
+    },
+    "Rajapur": {
+     "kgmu": 194,
+     "sgpgi": 178
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     124
+    ],
+    [
+     "NH731A",
+     44
+    ],
+    [
+     "Sirathu-Dhata Road",
+     34
+    ],
+    [
+     "-",
+     16
+    ]
+   ],
+   "order": [
+    "-",
+    "NH731A",
+    "Sirathu-Dhata Road",
+    "NH30"
+   ]
+  },
+  "etawah": {
+   "hq": [
+    26.8195,
+    79.0601
+   ],
+   "km": {
+    "Etawah": {
+     "kgmu": 213,
+     "sgpgi": 220
+    },
+    "Jaswantnagar": {
+     "kgmu": 229,
+     "sgpgi": 237
+    },
+    "Bharthana": {
+     "kgmu": 198,
+     "sgpgi": 206
+    }
+   },
+   "roads": [
+    [
+     "Agra - Lucknow Expressway",
+     185
+    ],
+    [
+     "NH234",
+     15
+    ]
+   ],
+   "order": [
+    "NH234",
+    "Agra - Lucknow Expressway"
+   ]
+  },
+  "farrukhabad": {
+   "hq": [
+    27.3633,
+    79.628
+   ],
+   "km": {
+    "Fatehgarh": {
+     "kgmu": 186,
+     "sgpgi": 193
+    },
+    "Kaimganj": {
+     "kgmu": 212,
+     "sgpgi": 220
+    },
+    "Farrukhabad": {
+     "kgmu": 186,
+     "sgpgi": 193
+    }
+   },
+   "roads": [
+    [
+     "NEX",
+     96
+    ],
+    [
+     "Agra - Lucknow Expressway",
+     49
+    ],
+    [
+     "NH730C",
+     18
+    ]
+   ],
+   "order": [
+    "NH730C",
+    "NEX",
+    "Agra - Lucknow Expressway"
+   ]
+  },
+  "fatehpur": {
+   "hq": [
+    25.93,
+    80.813
+   ],
+   "km": {
+    "*": {
+     "kgmu": 122,
+     "sgpgi": 107
+    },
+    "Bindki": {
+     "kgmu": 133,
+     "sgpgi": 130
+    },
+    "Khaga": {
+     "kgmu": 154,
+     "sgpgi": 139
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     38
+    ],
+    [
+     "SH13",
+     37
+    ],
+    [
+     "NH335",
+     33
+    ]
+   ],
+   "order": [
+    "NH335",
+    "SH13",
+    "NH30"
+   ]
+  },
+  "gonda": {
+   "hq": [
+    27.1335,
+    81.962
+   ],
+   "km": {
+    "*": {
+     "kgmu": 117,
+     "sgpgi": 126
+    },
+    "Colonelganj": {
+     "kgmu": 96,
+     "sgpgi": 104
+    },
+    "Mankapur": {
+     "kgmu": 148,
+     "sgpgi": 157
+    },
+    "Tarabganj": {
+     "kgmu": 127,
+     "sgpgi": 136
+    }
+   },
+   "roads": [
+    [
+     "NH330B",
+     45
+    ],
+    [
+     "NH927",
+     39
+    ],
+    [
+     "NH27",
+     14
+    ]
+   ],
+   "order": [
+    "NH330B",
+    "NH927",
+    "NH27"
+   ]
+  },
+  "gorakhpur": {
+   "hq": [
+    26.76,
+    83.3668
+   ],
+   "km": {
+    "*": {
+     "kgmu": 271,
+     "sgpgi": 280
+    },
+    "Sahjanwa": {
+     "kgmu": 253,
+     "sgpgi": 262
+    },
+    "Chauri Chaura": {
+     "kgmu": 296,
+     "sgpgi": 305
+    },
+    "Gola Bazar": {
+     "kgmu": 277,
+     "sgpgi": 286
+    }
+   },
+   "roads": [
+    [
+     "NH27; NH330",
+     124
+    ],
+    [
+     "NH27",
+     122
+    ],
+    [
+     "-",
+     17
+    ]
+   ],
+   "order": [
+    "-",
+    "NH27",
+    "NH27; NH330"
+   ]
+  },
+  "hardoi": {
+   "hq": [
+    27.3966,
+    80.1253
+   ],
+   "km": {
+    "*": {
+     "kgmu": 106,
+     "sgpgi": 121
+    },
+    "Sandila": {
+     "kgmu": 64,
+     "sgpgi": 79
+    },
+    "Shahabad": {
+     "kgmu": 135,
+     "sgpgi": 150
+    },
+    "Bilgram": {
+     "kgmu": 111,
+     "sgpgi": 125
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     99
+    ]
+   ],
+   "order": [
+    "NH731"
+   ]
+  },
+  "jalaun": {
+   "hq": [
+    25.9864,
+    79.4535
+   ],
+   "km": {
+    "Orai": {
+     "kgmu": 201,
+     "sgpgi": 198
+    },
+    "Konch": {
+     "kgmu": 236,
+     "sgpgi": 232
+    },
+    "Kalpi": {
+     "kgmu": 192,
+     "sgpgi": 188
+    }
+   },
+   "roads": [
+    [
+     "NH27",
+     132
+    ],
+    [
+     "NE6",
+     56
+    ],
+    [
+     "-",
+     9
+    ]
+   ],
+   "order": [
+    "-",
+    "NH27",
+    "NE6"
+   ]
+  },
+  "jaunpur": {
+   "hq": [
+    25.7472,
+    82.689
+   ],
+   "km": {
+    "*": {
+     "kgmu": 235,
+     "sgpgi": 232
+    },
+    "Shahganj": {
+     "kgmu": 231,
+     "sgpgi": 229
+    },
+    "Badlapur": {
+     "kgmu": 202,
+     "sgpgi": 200
+    },
+    "Machhlishahr": {
+     "kgmu": 230,
+     "sgpgi": 215
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     215
+    ]
+   ],
+   "order": [
+    "NH731"
+   ]
+  },
+  "kannauj": {
+   "hq": [
+    27.0632,
+    79.8524
+   ],
+   "km": {
+    "Kannauj": {
+     "kgmu": 123,
+     "sgpgi": 131
+    },
+    "Chhibramau": {
+     "kgmu": 149,
+     "sgpgi": 157
+    },
+    "Tirwa": {
+     "kgmu": 142,
+     "sgpgi": 149
+    }
+   },
+   "roads": [
+    [
+     "Agra - Lucknow Expressway",
+     82
+    ],
+    [
+     "-",
+     22
+    ],
+    [
+     "NH34",
+     12
+    ]
+   ],
+   "order": [
+    "-",
+    "NH34",
+    "Agra - Lucknow Expressway"
+   ]
+  },
+  "kanpur-dehat": {
+   "hq": [
+    26.3832,
+    79.9488
+   ],
+   "km": {
+    "Akbarpur": {
+     "kgmu": 133,
+     "sgpgi": 129
+    },
+    "Pukhrayan": {
+     "kgmu": 152,
+     "sgpgi": 149
+    },
+    "Rasulabad": {
+     "kgmu": 125,
+     "sgpgi": 132
+    }
+   },
+   "roads": [
+    [
+     "NE6",
+     56
+    ],
+    [
+     "NH19",
+     46
+    ],
+    [
+     "NH27",
+     20
+    ]
+   ],
+   "order": [
+    "NH19",
+    "NH27",
+    "NE6"
+   ]
+  },
+  "kanpur-nagar": {
+   "hq": [
+    26.4609,
+    80.3218
+   ],
+   "km": {
+    "*": {
+     "kgmu": 93,
+     "sgpgi": 90
+    },
+    "Bilhaur": {
+     "kgmu": 112,
+     "sgpgi": 127
+    },
+    "Ghatampur": {
+     "kgmu": 127,
+     "sgpgi": 123
+    }
+   },
+   "roads": [
+    [
+     "NE6",
+     56
+    ],
+    [
+     "NH27",
+     19
+    ],
+    [
+     "NH34",
+     9
+    ]
+   ],
+   "order": [
+    "NH34",
+    "NH27",
+    "NE6"
+   ]
+  },
+  "kaushambi": {
+   "hq": [
+    25.5306,
+    81.3749
+   ],
+   "km": {
+    "*": {
+     "kgmu": 171,
+     "sgpgi": 156
+    },
+    "Sirathu": {
+     "kgmu": 156,
+     "sgpgi": 141
+    },
+    "Chail": {
+     "kgmu": 208,
+     "sgpgi": 192
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     124
+    ],
+    [
+     "-",
+     21
+    ],
+    [
+     "MDR145E",
+     14
+    ]
+   ],
+   "order": [
+    "-",
+    "MDR145E",
+    "NH30"
+   ]
+  },
+  "lakhimpur-kheri": {
+   "hq": [
+    27.9463,
+    80.7815
+   ],
+   "km": {
+    "*": {
+     "kgmu": 128,
+     "sgpgi": 151
+    },
+    "Gola Gokarannath": {
+     "kgmu": 160,
+     "sgpgi": 183
+    },
+    "Palia Kalan": {
+     "kgmu": 204,
+     "sgpgi": 227
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     74
+    ],
+    [
+     "SH21",
+     43
+    ]
+   ],
+   "order": [
+    "SH21",
+    "NH30"
+   ]
+  },
+  "maharajganj": {
+   "hq": [
+    27.1445,
+    83.5623
+   ],
+   "km": {
+    "*": {
+     "kgmu": 300,
+     "sgpgi": 308
+    }
+   },
+   "roads": [
+    [
+     "NH27; NH330",
+     124
+    ],
+    [
+     "NH27",
+     72
+    ],
+    [
+     "NH328",
+     56
+    ],
+    [
+     "NH730",
+     28
+    ]
+   ],
+   "order": [
+    "NH730",
+    "NH328",
+    "NH27",
+    "NH27; NH330"
+   ]
+  },
+  "mahoba": {
+   "hq": [
+    25.2887,
+    79.8792
+   ],
+   "km": {
+    "Mahoba": {
+     "kgmu": 234,
+     "sgpgi": 230
+    },
+    "Charkhari": {
+     "kgmu": 253,
+     "sgpgi": 250
+    },
+    "Kulpahar": {
+     "kgmu": 257,
+     "sgpgi": 254
+    }
+   },
+   "roads": [
+    [
+     "NH34",
+     139
+    ],
+    [
+     "NE6",
+     56
+    ],
+    [
+     "NH27",
+     20
+    ]
+   ],
+   "order": [
+    "NH34",
+    "NH27",
+    "NE6"
+   ]
+  },
+  "mainpuri": {
+   "hq": [
+    27.2271,
+    79.0272
+   ],
+   "km": {
+    "Mainpuri": {
+     "kgmu": 212,
+     "sgpgi": 220
+    },
+    "Bhongaon": {
+     "kgmu": 196,
+     "sgpgi": 204
+    },
+    "Karhal": {
+     "kgmu": 226,
+     "sgpgi": 234
+    }
+   },
+   "roads": [
+    [
+     "NH34",
+     96
+    ],
+    [
+     "Agra - Lucknow Expressway",
+     82
+    ],
+    [
+     "-",
+     14
+    ],
+    [
+     "SH84",
+     13
+    ]
+   ],
+   "order": [
+    "-",
+    "SH84",
+    "NH34",
+    "Agra - Lucknow Expressway"
+   ]
+  },
+  "mirzapur": {
+   "hq": [
+    25.146,
+    82.569
+   ],
+   "km": {
+    "*": {
+     "kgmu": 291,
+     "sgpgi": 275
+    },
+    "Chunar": {
+     "kgmu": 321,
+     "sgpgi": 306
+    },
+    "Lalganj": {
+     "kgmu": 310,
+     "sgpgi": 295
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     92
+    ],
+    [
+     "NEX",
+     83
+    ],
+    [
+     "NH19",
+     75
+    ],
+    [
+     "MDR156E",
+     18
+    ]
+   ],
+   "order": [
+    "MDR156E",
+    "NH19",
+    "NEX",
+    "NH30"
+   ]
+  },
+  "pilibhit": {
+   "hq": [
+    28.6295,
+    79.8054
+   ],
+   "km": {
+    "Pilibhit": {
+     "kgmu": 255,
+     "sgpgi": 270
+    },
+    "Puranpur": {
+     "kgmu": 234,
+     "sgpgi": 256
+    },
+    "Bisalpur": {
+     "kgmu": 222,
+     "sgpgi": 237
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     163
+    ],
+    [
+     "NH731K",
+     84
+    ]
+   ],
+   "order": [
+    "NH731K",
+    "NH731"
+   ]
+  },
+  "pratapgarh": {
+   "hq": [
+    25.8974,
+    81.9374
+   ],
+   "km": {
+    "*": {
+     "kgmu": 170,
+     "sgpgi": 154
+    },
+    "Kunda": {
+     "kgmu": 160,
+     "sgpgi": 145
+    },
+    "Lalganj": {
+     "kgmu": 144,
+     "sgpgi": 128
+    },
+    "Patti": {
+     "kgmu": 189,
+     "sgpgi": 187
+    }
+   },
+   "roads": [
+    [
+     "NH31",
+     84
+    ],
+    [
+     "NH30",
+     70
+    ]
+   ],
+   "order": [
+    "NH31",
+    "NH30"
+   ]
+  },
+  "prayagraj": {
+   "hq": [
+    25.4381,
+    81.8338
+   ],
+   "km": {
+    "*": {
+     "kgmu": 213,
+     "sgpgi": 198
+    },
+    "Phulpur": {
+     "kgmu": 220,
+     "sgpgi": 204
+    },
+    "Soraon": {
+     "kgmu": 193,
+     "sgpgi": 178
+    },
+    "Meja": {
+     "kgmu": 258,
+     "sgpgi": 242
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     103
+    ],
+    [
+     "NEX",
+     83
+    ]
+   ],
+   "order": [
+    "NH30",
+    "NEX"
+   ]
+  },
+  "raebareli": {
+   "hq": [
+    26.2087,
+    81.2186
+   ],
+   "km": {
+    "*": {
+     "kgmu": 88,
+     "sgpgi": 73
+    },
+    "Lalganj": {
+     "kgmu": 88,
+     "sgpgi": 73
+    },
+    "Dalmau": {
+     "kgmu": 115,
+     "sgpgi": 100
+    },
+    "Unchahar": {
+     "kgmu": 115,
+     "sgpgi": 100
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     70
+    ]
+   ],
+   "order": [
+    "NH30"
+   ]
+  },
+  "sant-kabir-nagar": {
+   "hq": [
+    26.7726,
+    83.0691
+   ],
+   "km": {
+    "*": {
+     "kgmu": 236,
+     "sgpgi": 245
+    },
+    "Mehdawal": {
+     "kgmu": 243,
+     "sgpgi": 252
+    }
+   },
+   "roads": [
+    [
+     "NH27; NH330",
+     124
+    ],
+    [
+     "NH27",
+     99
+    ]
+   ],
+   "order": [
+    "NH27",
+    "NH27; NH330"
+   ]
+  },
+  "shravasti": {
+   "hq": [
+    27.7034,
+    81.9338
+   ],
+   "km": {
+    "*": {
+     "kgmu": 165,
+     "sgpgi": 174
+    }
+   },
+   "roads": [
+    [
+     "NH927",
+     93
+    ],
+    [
+     "SH96A",
+     39
+    ],
+    [
+     "NH27",
+     14
+    ]
+   ],
+   "order": [
+    "SH96A",
+    "NH927",
+    "NH27"
+   ]
+  },
+  "siddharthnagar": {
+   "hq": [
+    27.2793,
+    83.0856
+   ],
+   "km": {
+    "*": {
+     "kgmu": 271,
+     "sgpgi": 280
+    },
+    "Bansi": {
+     "kgmu": 250,
+     "sgpgi": 259
+    },
+    "Domariyaganj": {
+     "kgmu": 209,
+     "sgpgi": 217
+    },
+    "Itwa": {
+     "kgmu": 252,
+     "sgpgi": 261
+    }
+   },
+   "roads": [
+    [
+     "NH27; NH330",
+     124
+    ],
+    [
+     "NH28",
+     71
+    ],
+    [
+     "NH27",
+     64
+    ]
+   ],
+   "order": [
+    "NH28",
+    "NH27",
+    "NH27; NH330"
+   ]
+  },
+  "sitapur": {
+   "hq": [
+    27.5616,
+    80.684
+   ],
+   "km": {
+    "*": {
+     "kgmu": 85,
+     "sgpgi": 108
+    },
+    "Biswan": {
+     "kgmu": 77,
+     "sgpgi": 110
+    },
+    "Laharpur": {
+     "kgmu": 107,
+     "sgpgi": 139
+    },
+    "Mahmudabad": {
+     "kgmu": 75,
+     "sgpgi": 84
+    }
+   },
+   "roads": [
+    [
+     "NH30",
+     76
+    ]
+   ],
+   "order": [
+    "NH30"
+   ]
+  },
+  "sultanpur": {
+   "hq": [
+    26.2589,
+    82.0717
+   ],
+   "km": {
+    "*": {
+     "kgmu": 146,
+     "sgpgi": 144
+    },
+    "Kadipur": {
+     "kgmu": 189,
+     "sgpgi": 187
+    },
+    "Lambhua": {
+     "kgmu": 167,
+     "sgpgi": 165
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     128
+    ]
+   ],
+   "order": [
+    "NH731"
+   ]
+  },
+  "unnao": {
+   "hq": [
+    26.5436,
+    80.4871
+   ],
+   "km": {
+    "*": {
+     "kgmu": 63,
+     "sgpgi": 59
+    },
+    "Bangarmau": {
+     "kgmu": 75,
+     "sgpgi": 83
+    },
+    "Purwa": {
+     "kgmu": 53,
+     "sgpgi": 52
+    },
+    "Safipur": {
+     "kgmu": 63,
+     "sgpgi": 87
+    }
+   },
+   "roads": [
+    [
+     "NH27",
+     45
+    ]
+   ],
+   "order": [
+    "NH27"
+   ]
+  },
+  "varanasi": {
+   "hq": [
+    25.3356,
+    83.0076
+   ],
+   "km": {
+    "*": {
+     "kgmu": 299,
+     "sgpgi": 297
+    },
+    "Pindra": {
+     "kgmu": 291,
+     "sgpgi": 289
+    },
+    "Ramnagar": {
+     "kgmu": 307,
+     "sgpgi": 316
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     214
+    ],
+    [
+     "NH31",
+     64
+    ]
+   ],
+   "order": [
+    "NH31",
+    "NH731"
+   ]
+  },
+  "mau": {
+   "hq": [
+    25.942,
+    83.561
+   ],
+   "km": {
+    "*": {
+     "kgmu": 312,
+     "sgpgi": 309
+    },
+    "Ghosi": {
+     "kgmu": 313,
+     "sgpgi": 317
+    }
+   },
+   "roads": [
+    [
+     "Purvanchal Expressway",
+     231
+    ],
+    [
+     "NH128B",
+     48
+    ],
+    [
+     "NH731",
+     11
+    ],
+    [
+     "-",
+     10
+    ]
+   ],
+   "order": [
+    "-",
+    "NH128B",
+    "Purvanchal Expressway",
+    "NH731"
+   ]
+  },
+  "ghazipur": {
+   "hq": [
+    25.5874,
+    83.5904
+   ],
+   "km": {
+    "*": {
+     "kgmu": 349,
+     "sgpgi": 347
+    },
+    "Saidpur": {
+     "kgmu": 306,
+     "sgpgi": 304
+    }
+   },
+   "roads": [
+    [
+     "Purvanchal Expressway",
+     295
+    ],
+    [
+     "NH24",
+     27
+    ],
+    [
+     "NH731",
+     11
+    ]
+   ],
+   "order": [
+    "NH24",
+    "Purvanchal Expressway",
+    "NH731"
+   ]
+  },
+  "deoria": {
+   "hq": [
+    26.504,
+    83.78
+   ],
+   "km": {
+    "*": {
+     "kgmu": 321,
+     "sgpgi": 330
+    },
+    "Salempur": {
+     "kgmu": 351,
+     "sgpgi": 364
+    }
+   },
+   "roads": [
+    [
+     "NH27",
+     127
+    ],
+    [
+     "NH27; NH330",
+     124
+    ],
+    [
+     "NH727A",
+     35
+    ],
+    [
+     "NH 27; NH 28",
+     19
+    ]
+   ],
+   "order": [
+    "NH727A",
+    "NH 27; NH 28",
+    "NH27",
+    "NH27; NH330"
+   ]
+  },
+  "kushinagar": {
+   "hq": [
+    26.9036,
+    83.9793
+   ],
+   "km": {
+    "*": {
+     "kgmu": 338,
+     "sgpgi": 347
+    },
+    "Kasia": {
+     "kgmu": 329,
+     "sgpgi": 338
+    }
+   },
+   "roads": [
+    [
+     "NH27; NH330",
+     124
+    ],
+    [
+     "NH328",
+     90
+    ],
+    [
+     "NH27",
+     72
+    ],
+    [
+     "NH730",
+     39
+    ]
+   ],
+   "order": [
+    "NH730",
+    "NH328",
+    "NH27",
+    "NH27; NH330"
+   ]
+  },
+  "chandauli": {
+   "hq": [
+    25.26,
+    83.268
+   ],
+   "km": {
+    "*": {
+     "kgmu": 328,
+     "sgpgi": 337
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     214
+    ],
+    [
+     "NH31",
+     64
+    ],
+    [
+     "-",
+     22
+    ]
+   ],
+   "order": [
+    "-",
+    "NH31",
+    "NH731"
+   ]
+  },
+  "jhansi": {
+   "hq": [
+    25.4502,
+    78.58
+   ],
+   "km": {
+    "*": {
+     "kgmu": 316,
+     "sgpgi": 312
+    },
+    "Mauranipur": {
+     "kgmu": 323,
+     "sgpgi": 319
+    }
+   },
+   "roads": [
+    [
+     "NH27",
+     245
+    ],
+    [
+     "NE6",
+     56
+    ],
+    [
+     "-",
+     11
+    ]
+   ],
+   "order": [
+    "-",
+    "NH27",
+    "NE6"
+   ]
+  },
+  "budaun": {
+   "hq": [
+    28.0367,
+    79.1234
+   ],
+   "km": {
+    "Budaun": {
+     "kgmu": 266,
+     "sgpgi": 274
+    }
+   },
+   "roads": [
+    [
+     "NEX",
+     190
+    ],
+    [
+     "Agra - Lucknow Expressway",
+     49
+    ],
+    [
+     "NH21",
+     10
+    ]
+   ],
+   "order": [
+    "NH21",
+    "NEX",
+    "Agra - Lucknow Expressway"
+   ]
+  },
+  "firozabad": {
+   "hq": [
+    27.1528,
+    78.3991
+   ],
+   "km": {
+    "Firozabad": {
+     "kgmu": 287,
+     "sgpgi": 294
+    }
+   },
+   "roads": [
+    [
+     "Agra - Lucknow Expressway",
+     225
+    ],
+    [
+     "NH19",
+     36
+    ],
+    [
+     "-",
+     18
+    ]
+   ],
+   "order": [
+    "-",
+    "NH19",
+    "Agra - Lucknow Expressway"
+   ]
+  },
+  "rampur": {
+   "hq": [
+    28.8014,
+    79.0284
+   ],
+   "km": {
+    "Rampur": {
+     "kgmu": 319,
+     "sgpgi": 334
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     156
+    ],
+    [
+     "NH30",
+     86
+    ],
+    [
+     "NH530",
+     61
+    ]
+   ],
+   "order": [
+    "NH530",
+    "NH30",
+    "NH731"
+   ]
+  },
+  "hamirpur": {
+   "hq": [
+    25.9516,
+    80.1511
+   ],
+   "km": {
+    "Hamirpur": {
+     "kgmu": 150,
+     "sgpgi": 147
+    },
+    "Rath": {
+     "kgmu": 248,
+     "sgpgi": 244
+    },
+    "Maudaha": {
+     "kgmu": 186,
+     "sgpgi": 183
+    }
+   },
+   "roads": [
+    [
+     "NH34",
+     57
+    ],
+    [
+     "NE6",
+     56
+    ],
+    [
+     "NH27",
+     20
+    ]
+   ],
+   "order": [
+    "NH34",
+    "NH27",
+    "NE6"
+   ]
+  },
+  "shahjahanpur": {
+   "hq": [
+    27.8827,
+    79.911
+   ],
+   "km": {
+    "Shahjahanpur": {
+     "kgmu": 169,
+     "sgpgi": 184
+    },
+    "Tilhar": {
+     "kgmu": 188,
+     "sgpgi": 203
+    },
+    "Powayan": {
+     "kgmu": 179,
+     "sgpgi": 202
+    },
+    "Jalalabad": {
+     "kgmu": 190,
+     "sgpgi": 197
+    }
+   },
+   "roads": [
+    [
+     "NH731",
+     162
+    ]
+   ],
+   "order": [
+    "NH731"
+   ]
+  }
+ }
+}

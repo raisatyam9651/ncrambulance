@@ -297,6 +297,12 @@ if (route_is_published($back)): ?>
 <?php endif; ?>
       <li><a href="<?= e($local) ?>">Ambulance service in <?= e($C) ?></a></li>
       <li><a href="/ambulance/uttar-pradesh/">Ambulance service in Uttar Pradesh</a></li>
+<?php require_once __DIR__ . '/../inc/lucknow.php';
+if (isset(lko_data()['districts'][$R['district']])): ?>
+      <li><a href="<?= e(lko_url($R['district'])) ?>"><?= e($C) ?> to Lucknow ambulance</a></li>
+<?php else: ?>
+      <li><a href="<?= e(lko_hub_url()) ?>">Ambulance to Lucknow from UP districts</a></li>
+<?php endif; ?>
 <?php foreach ($R['near'] as [$slug, $name]): ?>
       <li><a href="/ambulance/uttar-pradesh/<?= e($slug) ?>-to-delhi-ambulance/"><?= e($name) ?> to Delhi ambulance</a></li>
 <?php endforeach; ?>

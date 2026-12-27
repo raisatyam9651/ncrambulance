@@ -606,6 +606,30 @@ include __DIR__ . '/../../header.php';
       </div>
 </section>
 
+<section class="lp-section" id="lucknow-routes">
+  <div class="lp-wrap">
+    <div class="lp-head">
+      <h2 class="lp-h2">Ambulance to Lucknow from UP districts</h2>
+      <p class="lp-p">Going to KGMU, SGPGI or a private hospital in Lucknow? <a class="lp-link" href="/ambulance/uttar-pradesh/ambulance-to-lucknow/">See every route with road distances</a>.</p>
+    </div>
+    <ul class="lp-links">
+      <li><a href="/ambulance/uttar-pradesh/gorakhpur-to-lucknow-ambulance/">Gorakhpur to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/varanasi-to-lucknow-ambulance/">Varanasi to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/prayagraj-to-lucknow-ambulance/">Prayagraj to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/kanpur-to-lucknow-ambulance/">Kanpur to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/ayodhya-to-lucknow-ambulance/">Ayodhya to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/azamgarh-to-lucknow-ambulance/">Azamgarh to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/basti-to-lucknow-ambulance/">Basti to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/gonda-to-lucknow-ambulance/">Gonda to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/bahraich-to-lucknow-ambulance/">Bahraich to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/sitapur-to-lucknow-ambulance/">Sitapur to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/lakhimpur-kheri-to-lucknow-ambulance/">Lakhimpur Kheri to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/sultanpur-to-lucknow-ambulance/">Sultanpur to Lucknow ambulance</a></li>
+      <li><a href="/ambulance/uttar-pradesh/raebareli-to-lucknow-ambulance/">Raebareli to Lucknow ambulance</a></li>
+    </ul>
+  </div>
+</section>
+
 <section class="lp-section alt" id="delhi-routes">
   <div class="lp-wrap">
     <div class="lp-head">

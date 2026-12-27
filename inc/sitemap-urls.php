@@ -90,6 +90,16 @@ foreach (AIIMS_STATES as $stSlug) {
     }
 }
 
+// 3a. District-to-Lucknow routes: the hub, plus each route page from its release date (data/routes/to-lucknow-release.php).
+require_once $root . '/inc/lucknow.php';
+$lkoMod = $maxMtime(['templates/to-lucknow-page.php', 'templates/lucknow-form.php', 'inc/lucknow.php', 'data/routes/destinations/to-lucknow-measured.php']);
+$add(lko_hub_url(), max($sharedDate, $lkoMod, $maxMtime([ltrim(lko_hub_url(), '/') . 'index.php'])), '0.8', '/assets/img/icu-ambulance.webp');
+foreach (lko_slugs() as $ls) {
+    if (!lko_is_indexable($ls)) continue;
+    $relStamp = (!defined('STAGED_INDEXING') || !STAGED_INDEXING) ? '' : lko_release_date($ls);
+    $add(lko_url($ls), max($sharedDate, $lkoMod, $relStamp, $maxMtime([ltrim(lko_url($ls), '/') . 'index.php'])), '0.7', '/assets/img/icu-ambulance.webp');
+}
+
 // 2b. Noida sector pages: the directory, plus each sector page from its release date (data/noida/release.php).
 require_once $root . '/inc/noida.php';
 $nsMod = $maxMtime(['templates/noida-sector.php', 'inc/noida.php', 'data/noida/measured.json']);
