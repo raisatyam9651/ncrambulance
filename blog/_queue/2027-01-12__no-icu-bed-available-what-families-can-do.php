@@ -28,7 +28,7 @@ $post = [
     'Pay a stranger who offers to arrange a bed',
   ],
   'faqs' => [
-    ['Can a hospital refuse an emergency patient because there is no bed?', 'Indian courts have said that hospitals should give emergency care to stabilise a patient. A full hospital may still have to refer the patient. Ask for first treatment and a written referral.'],
+    ['Can a hospital refuse an emergency patient because there is no bed?', 'The Supreme Court has held that government hospitals have a duty to give timely emergency treatment. A full hospital may still have to refer the patient once first treatment is given. Ask for first treatment and a written referral.'],
     ['How long does a confirmed bed stay reserved?', 'Often only for a short time. Ask the hospital directly, and tell them when the ambulance is leaving and when it should arrive.'],
     ['Can the patient wait in the ambulance outside a hospital?', 'It is not a good plan. Oxygen and battery are limited, and the ambulance is not a ward. Confirm the bed first.'],
     ['Can you find us an ICU bed?', 'We arrange the ambulance, not the bed. Only the hospital can confirm a bed. If you tell us the hospital, we can plan the right ambulance and crew.'],
