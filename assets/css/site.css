@@ -692,3 +692,21 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
   .dh-pick { padding: 10px; }
 }
 @media (max-width: 370px) { .dh-table td { white-space: normal; } }
+
+/* HTML sitemap (/html-sitemap) */
+.sm-jump { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 14px; }
+.sm-jump a { padding: 6px 0; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.sm-sec { scroll-margin-top: 110px; }
+.sm-sec + .sm-sec { margin-top: 40px; }
+.sm-sec h3 { margin: 22px 0 6px; font-size: 18px; color: var(--ink); }
+.sm-sec h4 { margin: 18px 0 4px; font-size: 15px; color: var(--ink); }
+.sm-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 0 24px; }
+.sm-list a { display: block; padding: 7px 0; font-size: 15px; line-height: 1.4; color: var(--ink-soft); text-decoration: none; overflow-wrap: anywhere; }
+.sm-list a:hover { color: var(--ink); text-decoration: underline; }
+.sm-state { border-bottom: 1px solid rgba(26,17,71,.14); }
+.sm-state[open] { padding-bottom: 18px; }
+.sm-state > summary { padding: 13px 0; cursor: pointer; }
+.sm-state > summary h3 { display: inline; margin: 0; }
+.sm-state > summary span { margin-left: 6px; font-size: 14px; color: var(--ink-soft); }
+.sm-sub > summary { padding: 8px 0; cursor: pointer; font-size: 15px; font-weight: 600; color: var(--ink); }
+.sm-sub .sm-list { padding: 0 0 8px 18px; }

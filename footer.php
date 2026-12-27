@@ -3,7 +3,7 @@ require_once __DIR__ . '/inc/locations.php';
 $static_page = !empty($static_page);
 
 /*
- * Footer: ambulance types only, then the copyright and legal row.
+ * Footer: ambulance types, the Delhi and Delhi to Bihar pages, then the copyright and legal row.
  * On location pages (state, district and service pages, which set $AREAS with
  * loc_areas_for_state()) each type links to that place's service page, the same URL the page
  * body links to. Everywhere else the types link to the services section of the home page.
@@ -44,6 +44,9 @@ foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulanc
 <?php foreach ($_ftrTypes as [$_name, $_href, $_cur]): ?>
         <li><a href="<?= e($_href) ?>"<?= $_cur ? ' aria-current="page"' : '' ?>><?= e($_name) ?></a></li>
 <?php endforeach; ?>
+<?php foreach (['/ambulance/delhi/' => 'Ambulance Service in Delhi', '/ambulance-service-delhi-to-bihar/' => 'Delhi to Bihar Ambulance'] as $_href => $_name): ?>
+        <li><a href="<?= e($_href) ?>"<?= strtok($_SERVER['REQUEST_URI'] ?? '', '?') === $_href ? ' aria-current="page"' : '' ?>><?= e($_name) ?></a></li>
+<?php endforeach; ?>
       </ul>
     </nav>
 
@@ -54,6 +57,7 @@ foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulanc
         <a href="/privacy-policy.php">Privacy Policy</a>
         <a href="/terms-and-conditions.php">Terms &amp; Conditions</a>
         <a href="/disclaimer.php">Disclaimer</a>
+        <a href="/html-sitemap">Sitemap</a>
       </div>
     </div>
     <p class="ftr-disc">This page describes ambulance transportation services only. It does not provide medical advice or diagnosis. In a life-threatening emergency, contact your nearest hospital emergency department.</p>
