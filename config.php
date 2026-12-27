@@ -45,7 +45,7 @@ define('LEGACY_INDEXED_STATES', ['uttar-pradesh', 'haryana']);
  */
 // Set true to release new all-India location batches gradually by RELEASE_START/RELEASE_EVERY_DAYS;
 // false indexes every page in PUBLISHED_STATES immediately (no noindex on live location pages).
-define('STAGED_INDEXING', false);
+define('STAGED_INDEXING', true);
 define('RELEASE_START', '2026-12-08');
 define('RELEASE_EVERY_DAYS', 8);
 // Emergency brake: set to a batch number to stop releasing later batches (they stay noindex). null = no limit.
