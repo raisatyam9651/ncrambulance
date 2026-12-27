@@ -93,7 +93,7 @@ foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulanc
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;brandName&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;NCR Ambulance&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;phone&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;+91 7317564794&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;+91 7317564794&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Business details&quot;},&quot;showFloatingCta&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Conversion&quot;},&quot;showTestimonials&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Conversion&quot;}}">
 class Component extends DCLogic {
-  state = { sent: false };  // the mobile menu is handled by assets/js/site-nav.js, not here
+  // The mobile menu is handled by assets/js/site-nav.js and the booking form by assets/js/route-enquiry.js, not here.
 
   componentDidMount() {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -135,16 +135,13 @@ class Component extends DCLogic {
       phone,
       telHref: 'tel:' + digits(phone),
       waHref: waDigits ? 'https://wa.me/' + waDigits : 'https://wa.me/',
-      sent: this.state.sent,
-      notSent: !this.state.sent,
       showFloatingCta: this.props.showFloatingCta ?? true,
-      showTestimonials: this.props.showTestimonials ?? true,
-      submitBooking: (e) => { e.preventDefault(); this.setState({ sent: true }); },
-      resetBooking: () => this.setState({ sent: false })
+      showTestimonials: this.props.showTestimonials ?? true
     };
   }
 }
 </script>
+<script src="/assets/js/route-enquiry.js?v=<?= filemtime(__DIR__ . '/assets/js/route-enquiry.js') ?>" defer></script>
 <?php endif; ?>
 </body>
 </html>

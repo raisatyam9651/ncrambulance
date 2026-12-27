@@ -100,24 +100,23 @@ include __DIR__ . '/../../header.php';
           </span>
         </div>
 
-        <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
-          <form onSubmit="{{ submitBooking }}" class="hp-form">
+          <form class="hp-form" data-wa="<?= WHATSAPP_DIGITS ?>" method="post" action="<?= e(wa_href()) ?>">
             <div class="hp-form-row">
               <label class="hp-field">
                 <span class="hp-label">Patient Name</span>
-                <input name="name" type="text" required placeholder="Full name" class="hp-input">
+                <input name="name" type="text" required="required" placeholder="Full name" class="hp-input">
               </label>
               <label class="hp-field">
                 <span class="hp-label">Mobile Number</span>
-                <input name="mobile" type="tel" required placeholder="+91 7317564794" class="hp-input">
+                <input name="mobile" type="tel" required="required" placeholder="10-digit mobile number" class="hp-input">
               </label>
               <label class="hp-field">
                 <span class="hp-label">Pickup Location</span>
-                <input name="pickup" type="text" required placeholder="Address, area or hospital" class="hp-input">
+                <input name="pickup" type="text" required="required" placeholder="Address, area or hospital" class="hp-input">
               </label>
               <label class="hp-field">
-                <span class="hp-label">Drop Location</span>
-                <input name="drop" type="text" placeholder="Hospital or destination" class="hp-input">
+                <span class="hp-label">Drop Location / Hospital</span>
+                <input name="drop" type="text" required="required" placeholder="Hospital or destination" class="hp-input">
               </label>
               <label class="hp-field">
                 <span class="hp-label">Ambulance Type</span>
@@ -144,7 +143,7 @@ include __DIR__ . '/../../header.php';
                 <span class="hp-label">Emergency or planned?</span>
                 <div data-seg class="hp-seg">
                   <label class="hp-seg-opt">
-                    <input type="radio" name="urgency" value="Emergency" checked>
+                    <input type="radio" name="urgency" value="Emergency" defaultChecked="checked">
                     <span class="hp-seg-lbl"><span class="hp-dot-red"></span>Emergency</span>
                   </label>
                   <label class="hp-seg-opt">
@@ -159,10 +158,11 @@ include __DIR__ . '/../../header.php';
               </label>
             </div>
 
+            <p class="rt-error" role="alert" hidden="hidden">Please fill in the patient name, mobile number, pickup and drop location.</p>
             <div class="hp-form-actions">
               <button type="submit" class="hp-submit">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5V8.5a1 1 0 0 1 1-1h9v9"></path><path d="M13 10.5h3.6l3.4 3.6v2.4h-2.6"></path><circle cx="7.5" cy="17.5" r="2"></circle><circle cx="16.5" cy="17.5" r="2"></circle></svg>
-                Request Ambulance
+                Send Request on WhatsApp
               </button>
               <a href="tel:<?= PHONE_TEL ?>" class="hp-form-call">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
@@ -170,28 +170,11 @@ include __DIR__ . '/../../header.php';
               </a>
               <a href="<?= e(wa_href()) ?>" target="_blank" rel="noopener" class="hp-form-wa">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"></path></svg>
-                WhatsApp Booking
+                WhatsApp Us
               </a>
             </div>
-            <p class="hp-form-note">Your details are used only to arrange this ambulance request. <span>[Demo form — connect to your CRM or WhatsApp API]</span></p>
+            <p class="hp-form-note">WhatsApp opens with your details filled in — press send there to reach our dispatch desk. Your details are used only to arrange this ambulance request.</p>
           </form>
-        </sc-if>
-
-        <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
-          <div class="hp-sent">
-            <span class="hp-sent-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4 10-10"></path></svg>
-            </span>
-            <div class="hp-sent-body">
-              <h3>Request received</h3>
-              <p>Our dispatch team will call you back on the number you shared. If this is an emergency, please call the helpline now — it is always faster.</p>
-            </div>
-            <div class="hp-sent-actions">
-              <a href="tel:<?= PHONE_TEL ?>" class="hp-sent-call">Call <?= e(PHONE_DISPLAY) ?></a>
-              <button type="button" onClick="{{ resetBooking }}" class="hp-sent-reset">New request</button>
-            </div>
-          </div>
-        </sc-if>
       </div>
     </div>
   </section>
