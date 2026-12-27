@@ -14,6 +14,12 @@ $reqPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 $query   = $_SERVER['QUERY_STRING'] ?? '';
 $preview = isset($_GET['preview']);
 
+if (preg_match('/\{\{|\}\}|%7[bd]%7[bd]/i', (string)($_SERVER['REQUEST_URI'] ?? ''))) {
+    http_response_code(410);
+    header('X-Robots-Tag: noindex, nofollow');
+    exit;
+}
+
 // One canonical form: lowercase + trailing slash.
 $canonPath = strtolower(rtrim($reqPath, '/')) . '/';
 if ($reqPath !== $canonPath) {

@@ -42,11 +42,11 @@ include __DIR__ . '/../../header.php';
         </p>
 
         <div class="hp-hero-ctas">
-          <a href="{{ telHref }}" class="hp-btn-call-lg">
+          <a href="tel:<?= PHONE_TEL ?>" class="hp-btn-call-lg">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
             Call Ambulance Now
           </a>
-          <a href="{{ waHref }}" target="_blank" rel="noopener" class="hp-btn-wa-lg">
+          <a href="<?= e(wa_href()) ?>" target="_blank" rel="noopener" class="hp-btn-wa-lg">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"></path><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"></path></svg>
             WhatsApp Us
           </a>
@@ -75,8 +75,8 @@ include __DIR__ . '/../../header.php';
         <div class="hp-hero-card">
           <p class="hp-hero-card-eyebrow">Need an ambulance now?</p>
           <p class="hp-hero-card-sub">Call our emergency helpline</p>
-          <p class="hp-hero-card-num">{{ phone }}</p>
-          <a href="{{ telHref }}" class="hp-hero-card-btn">
+          <p class="hp-hero-card-num"><?= e(PHONE_DISPLAY) ?></p>
+          <a href="tel:<?= PHONE_TEL ?>" class="hp-hero-card-btn">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
             Call Now
           </a>
@@ -164,11 +164,11 @@ include __DIR__ . '/../../header.php';
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5V8.5a1 1 0 0 1 1-1h9v9"></path><path d="M13 10.5h3.6l3.4 3.6v2.4h-2.6"></path><circle cx="7.5" cy="17.5" r="2"></circle><circle cx="16.5" cy="17.5" r="2"></circle></svg>
                 Request Ambulance
               </button>
-              <a href="{{ telHref }}" class="hp-form-call">
+              <a href="tel:<?= PHONE_TEL ?>" class="hp-form-call">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
                 Call Now
               </a>
-              <a href="{{ waHref }}" target="_blank" rel="noopener" class="hp-form-wa">
+              <a href="<?= e(wa_href()) ?>" target="_blank" rel="noopener" class="hp-form-wa">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"></path></svg>
                 WhatsApp Booking
               </a>
@@ -187,7 +187,7 @@ include __DIR__ . '/../../header.php';
               <p>Our dispatch team will call you back on the number you shared. If this is an emergency, please call the helpline now — it is always faster.</p>
             </div>
             <div class="hp-sent-actions">
-              <a href="{{ telHref }}" class="hp-sent-call">Call {{ phone }}</a>
+              <a href="tel:<?= PHONE_TEL ?>" class="hp-sent-call">Call <?= e(PHONE_DISPLAY) ?></a>
               <button type="button" onClick="{{ resetBooking }}" class="hp-sent-reset">New request</button>
             </div>
           </div>
@@ -203,7 +203,7 @@ include __DIR__ . '/../../header.php';
           <span class="hp-strip-ico hp-strip-ico--red"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"></path></svg></span>
           <h3>Emergency Ambulance</h3>
           <p>Immediate ambulance assistance for urgent medical situations.</p>
-          <a href="{{ telHref }}" class="hp-strip-btn-red">Call Now</a>
+          <a href="tel:<?= PHONE_TEL ?>" class="hp-strip-btn-red">Call Now</a>
         </div>
         <div class="hp-strip-card">
           <span class="hp-strip-ico hp-strip-ico--purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-4 8 4v13"></path><path d="M9 21v-5h6v5"></path><path d="M12 8v4M10 10h4"></path></svg></span>
@@ -235,7 +235,7 @@ include __DIR__ . '/../../header.php';
           <h2 class="hp-h2">Complete Ambulance Services Across Ghaziabad</h2>
           <p class="hp-sec-desc">From a basic patient shift to a ventilator-equipped critical care transfer — one helpline, the right ambulance dispatched for the patient's condition.</p>
         </div>
-        <a href="{{ telHref }}" class="hp-btn-talk">
+        <a href="tel:<?= PHONE_TEL ?>" class="hp-btn-talk">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
           Talk to dispatch
         </a>
@@ -409,7 +409,7 @@ include __DIR__ . '/../../header.php';
       </div>
 
       <div data-reveal class="hp-types-cta">
-        <a href="{{ telHref }}" class="hp-btn-purple-lg">
+        <a href="tel:<?= PHONE_TEL ?>" class="hp-btn-purple-lg">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 1 1 16 0"></path><path d="m12 15 4-4"></path></svg>
           Find My Ambulance
         </a>
@@ -514,7 +514,7 @@ include __DIR__ . '/../../header.php';
       </div>
 
       <div data-reveal class="hp-areas-cta">
-        <a href="{{ telHref }}" class="hp-btn-red-lg">
+        <a href="tel:<?= PHONE_TEL ?>" class="hp-btn-red-lg">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
           Find Ambulance Near Me
         </a>
@@ -582,15 +582,15 @@ include __DIR__ . '/../../header.php';
             <p class="hp-band-tag">Available 24 hours · 7 days a week</p>
           </div>
           <div class="hp-band-ctas">
-            <a href="{{ telHref }}" class="hp-band-call">
+            <a href="tel:<?= PHONE_TEL ?>" class="hp-band-call">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
               Call Ambulance Now
             </a>
-            <a href="{{ waHref }}" target="_blank" rel="noopener" class="hp-band-wa">
+            <a href="<?= e(wa_href()) ?>" target="_blank" rel="noopener" class="hp-band-wa">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"></path></svg>
               WhatsApp Us
             </a>
-            <p class="hp-band-num">{{ phone }}</p>
+            <p class="hp-band-num"><?= e(PHONE_DISPLAY) ?></p>
           </div>
         </div>
       </div>
@@ -613,7 +613,7 @@ include __DIR__ . '/../../header.php';
         </ul>
         <div class="hp-xfer-actions">
           <a href="/#book" class="hp-btn-purple">Book a Transfer</a>
-          <a href="{{ telHref }}" class="hp-btn-line">Discuss the case</a>
+          <a href="tel:<?= PHONE_TEL ?>" class="hp-btn-line">Discuss the case</a>
         </div>
       </div>
       <div data-reveal class="hp-xfer-img">
@@ -740,16 +740,16 @@ include __DIR__ . '/../../header.php';
         <h2 class="hp-contact-h2">Need Safe &amp; Reliable Ambulance Service in Ghaziabad?</h2>
         <p class="hp-contact-p">Call our emergency helpline or WhatsApp us to arrange the right ambulance for your patient.</p>
         <div class="hp-contact-btns">
-          <a href="{{ telHref }}" class="hp-btn-call-xl">
+          <a href="tel:<?= PHONE_TEL ?>" class="hp-btn-call-xl">
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"></path></svg>
             Call Ambulance Now
           </a>
-          <a href="{{ waHref }}" target="_blank" rel="noopener" class="hp-btn-wa-xl">
+          <a href="<?= e(wa_href()) ?>" target="_blank" rel="noopener" class="hp-btn-wa-xl">
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"></path></svg>
             WhatsApp Us
           </a>
         </div>
-        <p class="hp-contact-phone">{{ phone }}</p>
+        <p class="hp-contact-phone"><?= e(PHONE_DISPLAY) ?></p>
         <p class="hp-contact-hours">Available 24 hours · 7 days a week</p>
       </div>
     </div>

@@ -1,8 +1,8 @@
 <?php
 $post = [
   'title' => "Elderly Fall at Home: What to Do Before You Lift Them",
-  'seo_title' => "Elderly Fall at Home: First Aid Steps and When to Call 112",
-  'description' => "Elderly fall at home? Learn how to check for a hip fracture or head injury, when not to lift them, and what to do until the ambulance arrives.",
+  'seo_title' => "Elderly Fall at Home: First Aid Steps (When NOT to Lift)",
+  'description' => "Elderly parent slipped or fell at home? 2-minute hip fracture, spine & head injury check before lifting — when to leave them still and call 112 or 7317564794.",
   'excerpt' => "Your father is on the bathroom floor and wants to get up. Before you pull him to his feet, take two minutes to check for injuries. Here is how to help him safely.",
   'topic' => "First aid after a fall in an elderly person",
   'category' => "accidents-injuries",

@@ -1,10 +1,14 @@
 DirectoryIndex index.php index.html
 RewriteEngine On
 
-# Permanent 301 redirects from removed /ambulance-service/ to unified /ambulance/ folder (no 404s)
+# Reject legacy unrendered template placeholder URLs cleanly with 410 Gone (zero redirect loops)
+RewriteCond %{THE_REQUEST} (?:\{\{|%7B%7B|\}\}|%7D%7D) [NC]
+RewriteRule ^ - [G,L]
+
+# Permanent 301 redirects from removed /ambulance-service/ to unified /ambulance/ folder (1-hop, no 404s)
 RewriteRule ^ambulance-service(?:/index\.php|/)?$ /ambulance/ [R=301,L,NC]
 RewriteRule ^ambulance-service/(.+)/index\.php$ /ambulance/$1/ [R=301,L,NC]
-RewriteRule ^ambulance-service/(.+)$ /ambulance/$1 [R=301,L,NC]
+RewriteRule ^ambulance-service/(.+?)/?$ /ambulance/$1/ [R=301,L,NC]
 
 # Dynamic XML sitemap & RSS feed (static pages + location pages + blog)
 RewriteRule ^sitemap\.xml$ sitemap.php [L]

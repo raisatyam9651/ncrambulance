@@ -1,8 +1,8 @@
 <?php
 $post = [
   'title' => "How to Call an Ambulance in Delhi NCR: Numbers and What to Say",
-  'seo_title' => "How to Call an Ambulance in Delhi NCR (and What to Say)",
-  'description' => "How to call an ambulance in Delhi NCR: which number to dial, what to tell the dispatcher, how to share your location and what to do until it arrives.",
+  'seo_title' => "Ambulance Number Delhi NCR (112 & 24/7 Private) — How to Call",
+  'description' => "Need an ambulance in Delhi NCR fast? Dial 112 (govt) or +91 7317564794 (24/7 private emergency, ICU & cardiac dispatch) and share your exact PIN.",
   'excerpt' => "Panic makes simple things hard. Here are the numbers to dial, the exact words to say and the quickest way to send your location so the ambulance finds you.",
   'topic' => "Calling an ambulance in Delhi NCR",
   'category' => "be-prepared",
