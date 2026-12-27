@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../inc/partials.php';
 $page_title = 'Ambulance Service in Greater Noida - 7317564794';
 $page_desc = '24/7 Ambulance Service in Greater Noida. Call or WhatsApp +91 7317564794 for emergency, ICU, ALS, BLS, cardiac, ventilator & patient transfer ambulances.';
 $page_tagline = 'Ambulance Service · Greater Noida';
-$page_canonical = '/ambulance/greater-noida/';
+$page_canonical = '/ambulance/greater-noida/'; $mob_book_href = '#book';
 $areas_state = 'uttar-pradesh';
 p_crumbs([['Home', '/'], ['Locations', '/ambulance/'], ['Uttar Pradesh', '/ambulance/uttar-pradesh/'], ['Greater Noida', $page_canonical]], $_crumbs);
 $page_schema = array_values(array_filter([
@@ -50,7 +50,7 @@ include __DIR__ . '/../../header.php';
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"></path><path d="M8.8 8.6c.3-.7 1.4-.6 1.7 0l.5 1.1-.7.9c.5 1 1.2 1.7 2.2 2.2l.9-.7 1.1.5c.6.3.7 1.4 0 1.7-1.4.6-3.4-.3-4.6-1.5S8.2 10 8.8 8.6Z"></path></svg>
             WhatsApp Us
           </a>
-          <a href="/#book" class="hp-btn-link">
+          <a href="#book" class="hp-btn-link">
             Book an Ambulance
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg>
           </a>
@@ -192,19 +192,19 @@ include __DIR__ . '/../../header.php';
           <span class="hp-strip-ico hp-strip-ico--purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-4 8 4v13"></path><path d="M9 21v-5h6v5"></path><path d="M12 8v4M10 10h4"></path></svg></span>
           <h3>Hospital Transfer</h3>
           <p>Safe patient transportation between hospitals.</p>
-          <a href="/#book" class="hp-strip-btn-line">Book Transfer</a>
+          <a href="#book" class="hp-strip-btn-line">Book Transfer</a>
         </div>
         <div class="hp-strip-card">
           <span class="hp-strip-ico hp-strip-ico--green"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18V7"></path><path d="M3 12h11a5 5 0 0 1 5 5v1"></path><circle cx="8" cy="9" r="1.6"></circle></svg></span>
           <h3>Patient Transportation</h3>
           <p>Comfortable transportation for non-emergency patients.</p>
-          <a href="/#book" class="hp-strip-btn-line">Book Ambulance</a>
+          <a href="#book" class="hp-strip-btn-line">Book Ambulance</a>
         </div>
         <div class="hp-strip-card">
           <span class="hp-strip-ico hp-strip-ico--gold"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="3"></rect><path d="M6 11h2.5l1.5-3 2 6 1.5-3H18"></path><path d="M9 21h6M12 17v4"></path></svg></span>
           <h3>ICU / Critical Care</h3>
           <p>Advanced life-support ambulance for critical patients.</p>
-          <a href="/#book" class="hp-strip-btn-line">Request ICU Ambulance</a>
+          <a href="#book" class="hp-strip-btn-line">Request ICU Ambulance</a>
         </div>
       </div>
     </div>
@@ -229,91 +229,91 @@ include __DIR__ . '/../../header.php';
           <span class="hp-svc-ico hp-svc-ico--red"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5V8.5a1 1 0 0 1 1-1h9v9"></path><path d="M13 10.5h3.6l3.4 3.6v2.4h-2.6"></path><circle cx="7.5" cy="17.5" r="2"></circle><circle cx="16.5" cy="17.5" r="2"></circle><path d="M6 11h4M8 9v4"></path></svg></span>
           <h3>Emergency Ambulance</h3>
           <p>Rapid dispatch for accidents, cardiac events and sudden medical emergencies.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="3"></rect><path d="M6 11h2.5l1.5-3 2 6 1.5-3H18"></path><path d="M9 21h6M12 17v4"></path></svg></span>
           <h3>ICU Ambulance</h3>
           <p>ICU-level equipment and a critical care team for unstable patients.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"></path></svg></span>
           <h3>ALS Ambulance</h3>
           <p>Advanced life support with cardiac monitoring and emergency medicines.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6l-7-3Z"></path><path d="M12 9v6M9 12h6"></path></svg></span>
           <h3>BLS Ambulance</h3>
           <p>Basic life support with oxygen, stretcher and a trained attendant.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card hover-red">
           <span class="hp-svc-ico hp-svc-ico--red"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 8.5a4.6 4.6 0 0 0-8.5-2.4 4.6 4.6 0 0 0-8.5 2.4c0 4.6 8.5 10 8.5 10s8.5-5.4 8.5-10Z"></path><path d="M3.6 12h3.2l1.4-2.6 2 4.6 1.3-2.4h3"></path></svg></span>
           <h3>Cardiac Ambulance</h3>
           <p>Cardiac monitoring and defibrillator support throughout the transfer.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h9a3 3 0 1 0-3-3"></path><path d="M4 12h13a3 3 0 1 1-3 3"></path><path d="M4 16h6"></path></svg></span>
           <h3>Ventilator Ambulance</h3>
           <p>Ventilator-equipped transport with trained medical staff on board.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--coral"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="4"></rect><path d="M8 7V5h8v2"></path><path d="M12 11v4M10 13h4"></path></svg></span>
           <h3>Neonatal Ambulance</h3>
           <p>Incubator-equipped transport for newborns and infants.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18V7"></path><path d="M3 12h11a5 5 0 0 1 5 5v1"></path><circle cx="8" cy="9" r="1.6"></circle></svg></span>
           <h3>Patient Transfer Ambulance</h3>
           <p>Comfortable, planned transport for stable and recovering patients.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--ink"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="11" rx="3"></rect><path d="M7 8V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"></path><path d="M12 11.5v4"></path></svg></span>
           <h3>Mortuary Ambulance</h3>
           <p>Respectful freezer-box transport, handled with dignity and care.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12 3 20l4-8-4-8 18 8Z"></path></svg></span>
           <h3>Airport Ambulance Transfer</h3>
           <p>Coordinated pickup and drop for air-ambulance and flight connections.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--gold"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-8-8 18-2-8-8-2Z"></path></svg></span>
           <h3>Intercity Ambulance</h3>
           <p>Long-distance transfers beyond NCR with a medical escort on board.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-4 8 4v13"></path><path d="M9 21v-5h6v5"></path><path d="M12 8v4M10 10h4"></path></svg></span>
           <h3>Hospital-to-Hospital Transfer</h3>
           <p>Planned shifting between hospitals anywhere across Greater Noida.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--ink"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="13" rx="3"></rect><path d="M5 10h14"></path><circle cx="9" cy="13" r="1"></circle><circle cx="15" cy="13" r="1"></circle><path d="m7 20 2-3M17 20l-2-3"></path></svg></span>
           <h3>Railway Station Ambulance</h3>
           <p>Platform pickup and drop coordinated with the patient's train timing.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card">
           <span class="hp-svc-ico hp-svc-ico--green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 19a6 6 0 0 1 12 0"></path><path d="M16 6a3 3 0 0 1 0 6M17.5 19a6 6 0 0 0-2-4.4"></path></svg></span>
           <h3>Medical Escort Services</h3>
           <p>Trained medical staff accompanying the patient throughout the journey.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
         <div class="hp-svc-card hover-gold">
           <span class="hp-svc-ico hp-svc-ico--amber"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg></span>
           <h3>Air Ambulance</h3>
           <p>Bed-to-bed medical flights for long-distance critical transfers, with ground ambulances at both ends.</p>
-          <a href="/#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a href="#book">Book Now<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
         </div>
       </div>
     </div>
@@ -595,7 +595,7 @@ include __DIR__ . '/../../header.php';
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4 10-10"></path></svg>Long-distance patient transportation</li>
         </ul>
         <div class="hp-xfer-actions">
-          <a href="/#book" class="hp-btn-purple">Book a Transfer</a>
+          <a href="#book" class="hp-btn-purple">Book a Transfer</a>
           <a href="tel:<?= PHONE_TEL ?>" class="hp-btn-line">Discuss the case</a>
         </div>
       </div>
