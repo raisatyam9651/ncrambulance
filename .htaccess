@@ -6,8 +6,9 @@ RewriteRule ^ambulance-service(?:/index\.php|/)?$ /ambulance/ [R=301,L,NC]
 RewriteRule ^ambulance-service/(.+)/index\.php$ /ambulance/$1/ [R=301,L,NC]
 RewriteRule ^ambulance-service/(.+)$ /ambulance/$1 [R=301,L,NC]
 
-# Dynamic XML sitemap (static pages + location pages + blog)
+# Dynamic XML sitemap & RSS feed (static pages + location pages + blog)
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^(?:blog/)?rss\.xml$ rss.php [L]
 
 # Delhi-to-destination route pages (data/routes/pages/{slug}.php): /ambulance-service-delhi-to-bihar/ etc.
 RewriteRule ^ambulance-service-[a-z0-9-]+-to-[a-z0-9-]+/?$ route.php [L,QSA,NC]

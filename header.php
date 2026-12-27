@@ -74,6 +74,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
 <meta name="author" content="<?= e($page_author) ?>">
 <meta name="publisher" content="<?= e($page_publisher) ?>">
 <link rel="canonical" href="<?= e(SITE_URL . $page_canonical) ?>">
+<link rel="alternate" type="application/rss+xml" title="<?= e(BRAND) ?> — First Aid Blog" href="<?= e(SITE_URL . '/rss.xml') ?>">
 <?php if (!empty($page_robots)): ?><meta name="robots" content="<?= e($page_robots) ?>">
 <?php endif; ?>
 <meta property="og:type" content="website">
