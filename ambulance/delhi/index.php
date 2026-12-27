@@ -656,39 +656,6 @@ include __DIR__ . '/../../header.php';
     </div>
   </section>
 
-  <sc-if value="{{ showTestimonials }}" hint-placeholder-val="{{ true }}">
-  <section class="hp-sec-alt">
-    <div class="hp-wrap">
-      <div data-reveal class="hp-head-52">
-        <span class="hp-eyebrow">Testimonials</span>
-        <h2 class="hp-h2-ink">What Our Patients &amp; Families Say</h2>
-        <p class="hp-testi-note">[PLACEHOLDER — replace with real, verifiable reviews before publishing. Toggle this section off in Tweaks until then.]</p>
-      </div>
-      <div data-reveal class="hp-testi-grid">
-        <figure class="hp-testi-card">
-          <div aria-label="5 out of 5" class="hp-stars"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg></div>
-          <blockquote>"Very quick response and the ambulance was properly equipped. The team was professional and helpful throughout the hospital transfer."</blockquote>
-          <figcaption>— Patient family member <span class="hp-label-opt">· Saket, Delhi</span></figcaption>
-        </figure>
-        <figure class="hp-testi-card">
-          <div aria-label="5 out of 5" class="hp-stars"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg></div>
-          <blockquote>"We needed an ICU ambulance late at night from Noida to Delhi. The coordinator explained everything clearly and stayed on the call until pickup."</blockquote>
-          <figcaption>— Patient family member <span class="hp-label-opt">· Noida</span></figcaption>
-        </figure>
-        <figure class="hp-testi-card">
-          <div aria-label="5 out of 5" class="hp-stars"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg></div>
-          <blockquote>"Booked a planned transfer for my father from Gurgaon. Ambulance arrived on time, the attendant was patient with him, and the vehicle was clean."</blockquote>
-          <figcaption>— Patient family member <span class="hp-label-opt">· Gurgaon</span></figcaption>
-        </figure>
-        <figure class="hp-testi-card">
-          <div aria-label="5 out of 5" class="hp-stars"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.2-5.4-2.9-5.4 2.9 1-6.2L3.2 9.5l6.1-.9Z"></path></svg></div>
-          <blockquote>"Called at 2 am and someone picked up immediately. They asked the right questions and sent the ambulance type they said they would."</blockquote>
-          <figcaption>— Patient family member <span class="hp-label-opt">· Ghaziabad</span></figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-  </sc-if>
 
   <section class="hp-sec-stats">
     <div class="hp-wrap">
