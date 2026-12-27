@@ -1,0 +1,226 @@
+<?php
+// @generated f5f7088f153ef28e521b16b5ff6792b0 by tools/location-pages/materialize.php
+require_once __DIR__ . '/../../../config.php';
+require_once __DIR__ . '/../../../inc/locations.php';
+$static_page = true;
+$page_title = 'Emergency Ambulance in Manipur - ' . PHONE_NUMBER;
+$page_desc = '24/7 Emergency Ambulance in Manipur (all 16 districts). Call or WhatsApp ' . PHONE_DISPLAY . ' for fast dispatch, trained crew & fare confirmed on call.';
+$page_tagline = 'Emergency Ambulance · Manipur';
+$page_og_image = '/assets/img/emergency-ambulance.webp';
+$page_canonical = '/ambulance/manipur/emergency-ambulance/';
+// noindex until this page's release date (data/release-schedule.php)
+$page_robots = loc_is_indexable('manipur', 'state-service', null, 'emergency-ambulance') ? 'index, follow, max-image-preview:large' : 'noindex, follow';
+$page_schema = [
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'BreadcrumbList',
+    '@id' => 'https://ncrambulance.in/ambulance/manipur/emergency-ambulance/#breadcrumb',
+    'itemListElement' => [
+      ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://ncrambulance.in/'],
+      [
+        '@type' => 'ListItem',
+        'position' => 2,
+        'name' => 'Locations',
+        'item' => 'https://ncrambulance.in/ambulance/',
+      ],
+      [
+        '@type' => 'ListItem',
+        'position' => 3,
+        'name' => 'Manipur',
+        'item' => 'https://ncrambulance.in/ambulance/manipur/',
+      ],
+      [
+        '@type' => 'ListItem',
+        'position' => 4,
+        'name' => 'Emergency Ambulance in Manipur',
+        'item' => 'https://ncrambulance.in/ambulance/manipur/emergency-ambulance/',
+      ],
+    ],
+  ],
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'Service',
+    '@id' => 'https://ncrambulance.in/ambulance/manipur/emergency-ambulance/#service',
+    'serviceType' => 'Emergency Ambulance',
+    'name' => 'Emergency Ambulance in Manipur',
+    'url' => 'https://ncrambulance.in/ambulance/manipur/emergency-ambulance/',
+    'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
+    'areaServed' => [
+      ['@type' => 'AdministrativeArea', 'name' => 'Manipur, India'],
+      ['@type' => 'Place', 'name' => 'Bishnupur, Manipur'],
+      ['@type' => 'Place', 'name' => 'Chandel, Manipur'],
+      ['@type' => 'Place', 'name' => 'Churachandpur, Manipur'],
+      ['@type' => 'Place', 'name' => 'Imphal East, Manipur'],
+      ['@type' => 'Place', 'name' => 'Imphal West, Manipur'],
+      ['@type' => 'Place', 'name' => 'Jiribam, Manipur'],
+      ['@type' => 'Place', 'name' => 'Kakching, Manipur'],
+      ['@type' => 'Place', 'name' => 'Kamjong, Manipur'],
+      ['@type' => 'Place', 'name' => 'Kangpokpi, Manipur'],
+      ['@type' => 'Place', 'name' => 'Noney, Manipur'],
+      ['@type' => 'Place', 'name' => 'Pherzawl, Manipur'],
+      ['@type' => 'Place', 'name' => 'Senapati, Manipur'],
+      ['@type' => 'Place', 'name' => 'Tamenglong, Manipur'],
+      ['@type' => 'Place', 'name' => 'Tengnoupal, Manipur'],
+      ['@type' => 'Place', 'name' => 'Thoubal, Manipur'],
+      ['@type' => 'Place', 'name' => 'Ukhrul, Manipur'],
+    ],
+    'hasOfferCatalog' => [
+      '@type' => 'OfferCatalog',
+      'name' => 'Ambulance Services in Manipur',
+      'itemListElement' => [
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Emergency Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'ICU Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Ventilator Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'ALS Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'BLS / Oxygen Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Cardiac Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Neonatal Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Air Ambulance']],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
+        ],
+      ],
+    ],
+    'availableChannel' => [
+      '@type' => 'ServiceChannel',
+      'serviceUrl' => 'https://ncrambulance.in/ambulance/manipur/emergency-ambulance/',
+      'availableLanguage' => ['English', 'Hindi'],
+      'servicePhone' => [
+        '@type' => 'ContactPoint',
+        'telephone' => PHONE_TEL,
+        'contactType' => 'emergency',
+        'areaServed' => 'IN',
+        'availableLanguage' => ['English', 'Hindi'],
+        'hoursAvailable' => [
+          '@type' => 'OpeningHoursSpecification',
+          'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+          'opens' => '00:00',
+          'closes' => '23:59',
+        ],
+      ],
+    ],
+    'description' => '24/7 Emergency Ambulance in Manipur (all 16 districts). Call or WhatsApp ' . PHONE_DISPLAY . ' for fast dispatch, trained crew & fare confirmed on call.',
+  ],
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'FAQPage',
+    'mainEntity' => [
+      [
+        '@type' => 'Question',
+        'name' => 'How do I book an emergency ambulance in Manipur?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'Call ' . PHONE_DISPLAY . ' or message us on WhatsApp with the pickup location. Our dispatch desk confirms the nearest available ambulance and shares the driver\'s contact with you.',
+        ],
+      ],
+      [
+        '@type' => 'Question',
+        'name' => 'What details should I keep ready?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'The exact pickup address or a landmark, the patient\'s condition, the hospital you prefer and a working mobile number. Sharing live location on WhatsApp helps the driver reach you faster.',
+        ],
+      ],
+      [
+        '@type' => 'Question',
+        'name' => 'In which districts of Manipur is the Emergency Ambulance available?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'We arrange the Emergency Ambulance in all 16 districts of Manipur through partner operators. Pick your district from the list above or call ' . PHONE_DISPLAY . ' to check the nearest vehicle.',
+        ],
+      ],
+    ],
+  ],
+];
+$AREAS = ['ctx' => ['state' => 'manipur', 'district' => null, 'svc' => 'emergency-ambulance']];
+include __DIR__ . '/../../../header.php';
+?><main>
+<section class="lp-hero">
+  <div class="lp-wrap">
+    <nav aria-label="Breadcrumb"><ol class="lp-crumbs"><li><a href="/">Home</a></li><li><a href="/ambulance/">Locations</a></li><li><a href="/ambulance/manipur/">Manipur</a></li><li><span aria-current="page">Emergency Ambulance in Manipur</span></li></ol></nav>    <div class="lp-hero-grid">
+      <div>
+        <span class="lp-live"><i></i>Emergency Ambulance · Manipur</span>
+        <h1 class="lp-h1">Emergency Ambulance in Manipur</h1>
+        <p class="lp-lead">Book an Emergency Ambulance anywhere in Manipur through one 24/7 helpline.</p>
+        <p class="lp-p">An emergency ambulance is the fastest way to move a patient who suddenly needs hospital care. One call to our helpline and we locate the nearest available ambulance in Manipur, share the driver&#039;s number with you and stay on the line until the patient is on the way.</p>
+        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= PHONE_DISPLAY ?></a><a class="btn btn-wa" href="https://wa.me/<?= WHATSAPP_DIGITS ?>?text=Hi%2C%20I%20need%20an%20Emergency%20Ambulance%20in%20Manipur" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>        <div class="lp-chips"><span class="lp-chip"><b></b>All 16 districts</span><span class="lp-chip"><b></b>24/7 booking</span><span class="lp-chip"><b></b>Fare confirmed on call</span></div>
+      </div>
+      <div class="lp-hero-img">
+        <img src="/assets/img/emergency-ambulance.webp" alt="Emergency Ambulance in Manipur — Emergency ambulance on the road" fetchpriority="high">
+        <span class="lp-hero-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg> 24/7 dispatch desk</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lp-section alt">
+  <div class="lp-wrap lp-split">
+    <div>
+      <span class="lp-eyebrow">When it is needed</span>
+      <h2 class="lp-h2">When to book an Emergency Ambulance</h2>
+      <ul class="lp-checks"><li>Road accidents and serious injuries</li><li>Chest pain, breathlessness or suspected heart attack</li><li>Signs of stroke — face drooping, arm weakness, slurred speech</li><li>Unconsciousness, seizures or sudden collapse</li><li>Pregnancy emergencies and heavy bleeding</li></ul>
+    </div>
+    <div class="lp-panel">
+      <h3 class="lp-h3">Typically on board</h3>
+      <ul class="lp-checks"><li>Stretcher &amp; scoop</li><li>Oxygen cylinder</li><li>First-aid &amp; trauma kit</li><li>Suction unit</li><li>Trained driver &amp; attendant</li></ul>
+      <p class="lp-note">Equipment varies by vehicle and operator — we confirm it on the call.</p>
+    </div>
+  </div>
+</section>
+
+<section class="lp-section" id="districts">
+  <div class="lp-wrap">
+    <div class="lp-head">
+      <span class="lp-eyebrow">Choose your district</span>
+      <h2 class="lp-h2">Emergency Ambulance in every district of Manipur</h2>
+    </div>
+          <div class="lp-division">
+        <h3>Imphal Valley</h3>        <ul class="lp-dlist">
+          <li><a href="/ambulance/manipur/bishnupur/emergency-ambulance/">Emergency Ambulance in Bishnupur</a></li><li><a href="/ambulance/manipur/imphal-east/emergency-ambulance/">Emergency Ambulance in Imphal East</a></li><li><a href="/ambulance/manipur/imphal-west/emergency-ambulance/">Emergency Ambulance in Imphal West</a></li><li><a href="/ambulance/manipur/kakching/emergency-ambulance/">Emergency Ambulance in Kakching</a></li><li><a href="/ambulance/manipur/thoubal/emergency-ambulance/">Emergency Ambulance in Thoubal</a></li>        </ul>
+      </div>
+          <div class="lp-division">
+        <h3>Northern Hills</h3>        <ul class="lp-dlist">
+          <li><a href="/ambulance/manipur/kamjong/emergency-ambulance/">Emergency Ambulance in Kamjong</a></li><li><a href="/ambulance/manipur/kangpokpi/emergency-ambulance/">Emergency Ambulance in Kangpokpi</a></li><li><a href="/ambulance/manipur/senapati/emergency-ambulance/">Emergency Ambulance in Senapati</a></li><li><a href="/ambulance/manipur/ukhrul/emergency-ambulance/">Emergency Ambulance in Ukhrul</a></li>        </ul>
+      </div>
+          <div class="lp-division">
+        <h3>South-Eastern Hills</h3>        <ul class="lp-dlist">
+          <li><a href="/ambulance/manipur/chandel/emergency-ambulance/">Emergency Ambulance in Chandel</a></li><li><a href="/ambulance/manipur/tengnoupal/emergency-ambulance/">Emergency Ambulance in Tengnoupal</a></li>        </ul>
+      </div>
+          <div class="lp-division">
+        <h3>Southern Hills</h3>        <ul class="lp-dlist">
+          <li><a href="/ambulance/manipur/churachandpur/emergency-ambulance/">Emergency Ambulance in Churachandpur</a></li><li><a href="/ambulance/manipur/pherzawl/emergency-ambulance/">Emergency Ambulance in Pherzawl</a></li>        </ul>
+      </div>
+          <div class="lp-division">
+        <h3>Western Hills and Jiribam</h3>        <ul class="lp-dlist">
+          <li><a href="/ambulance/manipur/jiribam/emergency-ambulance/">Emergency Ambulance in Jiribam</a></li><li><a href="/ambulance/manipur/noney/emergency-ambulance/">Emergency Ambulance in Noney</a></li><li><a href="/ambulance/manipur/tamenglong/emergency-ambulance/">Emergency Ambulance in Tamenglong</a></li>        </ul>
+      </div>
+      </div>
+</section>
+
+<section class="lp-section alt">
+  <div class="lp-wrap">
+    <div class="lp-head"><span class="lp-eyebrow">Other services</span><h2 class="lp-h2">Other ambulance services in Manipur</h2></div>
+    <div class="lp-grid"><a class="lp-card" href="/ambulance/manipur/icu-ambulance/"><div class="lp-card-img"><img src="/assets/img/icu-ambulance.webp" alt="ICU ambulance interior with stretcher and monitoring equipment" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">ICU Ambulance in Manipur</h3><p>Mobile ICU set-up with cardiac monitor, ventilator support and a critical-care team for unstable patients.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/manipur/als-ambulance/"><div class="lp-card-img"><img src="/assets/img/als-ambulance.webp" alt="Paramedics loading a patient into an advanced life support ambulance" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">ALS Ambulance in Manipur</h3><p>Advanced Life Support with monitor, defibrillator and emergency medicines for serious cases.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/manipur/bls-ambulance/"><div class="lp-card-img"><img src="/assets/img/bls-ambulance.webp" alt="Basic life support ambulance with stretcher" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">BLS Ambulance in Manipur</h3><p>Basic Life Support for stable patients — stretcher, oxygen and a trained attendant.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/manipur/cardiac-ambulance/"><div class="lp-card-img"><img src="/assets/img/cardiac-ambulance.webp" alt="ECG monitor showing heart rhythm in a cardiac ambulance" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Cardiac Ambulance in Manipur</h3><p>Cardiac monitor, ECG and defibrillator for heart-attack and heart-rhythm emergencies.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/manipur/ventilator-ambulance/"><div class="lp-card-img"><img src="/assets/img/ventilator-ambulance.webp" alt="Patient on ventilator support attended by a doctor" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Ventilator Ambulance in Manipur</h3><p>Transport ventilator and critical-care crew for patients who need breathing support.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/manipur/air-ambulance/"><div class="lp-card-img"><img src="/assets/img/air-ambulance.webp" alt="Air ambulance helicopter on a helipad at sunset" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Air Ambulance in Manipur</h3><p>Charter aircraft with medical team for long-distance critical transfers, bed-to-bed.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/manipur/patient-transfer-ambulance/"><div class="lp-card-img"><img src="/assets/img/patient-transfer.webp" alt="Hospital stretcher in a corridor ready for patient transfer" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Patient Transfer Ambulance in Manipur</h3><p>Planned hospital-to-hospital, home-to-hospital and inter-city patient transport.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a></div>  </div>
+</section>
+
+<section class="lp-section">
+  <div class="lp-wrap">
+    <div class="lp-head"><span class="lp-eyebrow">FAQs</span><h2 class="lp-h2">Emergency Ambulance in Manipur — FAQs</h2></div>
+    <div class="lp-faq"><details><summary>How do I book an emergency ambulance in Manipur?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Call <?= PHONE_DISPLAY ?> or message us on WhatsApp with the pickup location. Our dispatch desk confirms the nearest available ambulance and shares the driver&#039;s contact with you.</p></details><details><summary>What details should I keep ready?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>The exact pickup address or a landmark, the patient&#039;s condition, the hospital you prefer and a working mobile number. Sharing live location on WhatsApp helps the driver reach you faster.</p></details><details><summary>In which districts of Manipur is the Emergency Ambulance available?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>We arrange the Emergency Ambulance in all 16 districts of Manipur through partner operators. Pick your district from the list above or call <?= PHONE_DISPLAY ?> to check the nearest vehicle.</p></details></div>    <p class="lp-note">We are a 24/7 ambulance booking and dispatch helpline. Ambulances are operated by independent partner providers; vehicle type, crew and fare are confirmed on the call before dispatch. For the free government ambulance, dial 108. In a life-threatening emergency, also contact the nearest hospital.</p>  </div>
+</section>
+
+<section class="lp-section lp-section--tight">
+  <div class="lp-wrap">
+    <div class="lp-band">
+      <div>
+        <span class="lp-live lp-live--dark"><i></i>Emergency desk</span>
+        <h2 class="lp-band-h2">Need an ambulance in Manipur right now?</h2>
+        <p>Call the 24/7 helpline. We will confirm the nearest suitable ambulance and share the driver's details with you.</p>
+        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= PHONE_DISPLAY ?></a><a class="btn btn-wa" href="https://wa.me/<?= WHATSAPP_DIGITS ?>?text=Hi%2C%20I%20need%20an%20Emergency%20Ambulance%20in%20Manipur" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>      </div>
+      <div class="lp-band-img"><img src="/assets/img/ambulance-night.webp" alt="Ambulance with emergency lights on at night" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+<?php include __DIR__ . '/../../../footer.php'; ?>

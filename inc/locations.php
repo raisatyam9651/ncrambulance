@@ -115,12 +115,14 @@ function loc_today() {
     $sim = PHP_SAPI === 'cli' ? getenv('LOC_TODAY') : false;
     return $sim ?: (new DateTime('now', loc_tz()))->format('Y-m-d');
 }
-/** Y-m-d the page loses its noindex tag, or null (legacy page: always indexed; unscheduled: never). */
+/** Y-m-d the page loses its noindex tag, or null (legacy page / staged indexing disabled). */
 function loc_release_date($stateSlug, $type, $districtSlug = null) {
+    if (!defined('STAGED_INDEXING') || !STAGED_INDEXING) return null;
     $b = loc_release_batch($stateSlug, $type, $districtSlug);
     return $b ? loc_batch_date($b) : null;
 }
 function loc_is_released($stateSlug, $type, $districtSlug = null) {
+    if (!defined('STAGED_INDEXING') || !STAGED_INDEXING) return true;
     $b = loc_release_batch($stateSlug, $type, $districtSlug);
     if ($b === null) return false;
     if ($b > 0 && RELEASE_MAX_BATCH !== null && $b > RELEASE_MAX_BATCH) return false;

@@ -1,0 +1,233 @@
+<?php
+// @generated a660d87a591009b3fb697380e625c138 by tools/location-pages/materialize.php
+require_once __DIR__ . '/../../../../config.php';
+require_once __DIR__ . '/../../../../inc/locations.php';
+$static_page = true;
+$page_title = 'Cardiac Ambulance in Palakkad - ' . PHONE_NUMBER;
+$page_desc = '24/7 Cardiac Ambulance in Palakkad, Kerala. Call or WhatsApp ' . PHONE_DISPLAY . ' for fast dispatch, trained crew & fare confirmed on call.';
+$page_tagline = 'Cardiac Ambulance · Palakkad';
+$page_og_image = '/assets/img/cardiac-ambulance.webp';
+$page_canonical = '/ambulance/kerala/palakkad/cardiac-ambulance/';
+// noindex until this page's release date (data/release-schedule.php)
+$page_robots = loc_is_indexable('kerala', 'district-service', 'palakkad', 'cardiac-ambulance') ? 'index, follow, max-image-preview:large' : 'noindex, follow';
+$page_schema = [
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'BreadcrumbList',
+    '@id' => 'https://ncrambulance.in/ambulance/kerala/palakkad/cardiac-ambulance/#breadcrumb',
+    'itemListElement' => [
+      ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://ncrambulance.in/'],
+      [
+        '@type' => 'ListItem',
+        'position' => 2,
+        'name' => 'Locations',
+        'item' => 'https://ncrambulance.in/ambulance/',
+      ],
+      [
+        '@type' => 'ListItem',
+        'position' => 3,
+        'name' => 'Kerala',
+        'item' => 'https://ncrambulance.in/ambulance/kerala/',
+      ],
+      [
+        '@type' => 'ListItem',
+        'position' => 4,
+        'name' => 'Palakkad',
+        'item' => 'https://ncrambulance.in/ambulance/kerala/palakkad/',
+      ],
+      [
+        '@type' => 'ListItem',
+        'position' => 5,
+        'name' => 'Cardiac Ambulance in Palakkad',
+        'item' => 'https://ncrambulance.in/ambulance/kerala/palakkad/cardiac-ambulance/',
+      ],
+    ],
+  ],
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'Service',
+    '@id' => 'https://ncrambulance.in/ambulance/kerala/palakkad/cardiac-ambulance/#service',
+    'serviceType' => 'Cardiac Ambulance',
+    'name' => 'Cardiac Ambulance in Palakkad, Kerala',
+    'url' => 'https://ncrambulance.in/ambulance/kerala/palakkad/cardiac-ambulance/',
+    'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
+    'areaServed' => ['@type' => 'AdministrativeArea', 'name' => 'Palakkad, Kerala, India'],
+    'hasOfferCatalog' => [
+      '@type' => 'OfferCatalog',
+      'name' => 'Ambulance Services in Palakkad, Kerala',
+      'itemListElement' => [
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Emergency Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'ICU Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Ventilator Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'ALS Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'BLS / Oxygen Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Cardiac Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Neonatal Ambulance']],
+        ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Air Ambulance']],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
+        ],
+      ],
+    ],
+    'availableChannel' => [
+      '@type' => 'ServiceChannel',
+      'serviceUrl' => 'https://ncrambulance.in/ambulance/kerala/palakkad/cardiac-ambulance/',
+      'availableLanguage' => ['English', 'Hindi'],
+      'servicePhone' => [
+        '@type' => 'ContactPoint',
+        'telephone' => PHONE_TEL,
+        'contactType' => 'emergency',
+        'areaServed' => 'IN',
+        'availableLanguage' => ['English', 'Hindi'],
+        'hoursAvailable' => [
+          '@type' => 'OpeningHoursSpecification',
+          'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+          'opens' => '00:00',
+          'closes' => '23:59',
+        ],
+      ],
+    ],
+    'description' => '24/7 Cardiac Ambulance in Palakkad, Kerala. Call or WhatsApp ' . PHONE_DISPLAY . ' for fast dispatch, trained crew & fare confirmed on call.',
+  ],
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'FAQPage',
+    'mainEntity' => [
+      [
+        '@type' => 'Question',
+        'name' => 'What should I do while waiting for a cardiac ambulance?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'Keep the patient seated and calm, loosen tight clothing and do not give food. Follow the instructions of the dispatch desk or a doctor on call.',
+        ],
+      ],
+      [
+        '@type' => 'Question',
+        'name' => 'Can you take the patient to a hospital with a cath lab?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'Yes. Tell us your preferred hospital, or ask the dispatch desk for nearby hospitals in and around Palakkad that handle cardiac emergencies.',
+        ],
+      ],
+      [
+        '@type' => 'Question',
+        'name' => 'What is the Cardiac Ambulance fare in Palakkad?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'The fare depends on the distance, the equipment needed and whether a doctor travels with the patient. We share the complete fare on the call before dispatch — there is nothing to pay for asking.',
+        ],
+      ],
+      [
+        '@type' => 'Question',
+        'name' => 'Is Cardiac Ambulance booking available 24/7 in Palakkad?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'Yes, the helpline ' . PHONE_DISPLAY . ' works 24 hours a day, every day. Availability of a specific vehicle depends on partner operators near your pickup point in Palakkad; we confirm it before sending the ambulance.',
+        ],
+      ],
+      [
+        '@type' => 'Question',
+        'name' => 'Can a Cardiac Ambulance take the patient from Palakkad to Kochi?',
+        'acceptedAnswer' => [
+          '@type' => 'Answer',
+          'text' => 'Yes. Transfers from Palakkad to Kochi, Thrissur and Thiruvananthapuram can be arranged. Share the destination hospital and the patient\'s condition so we can plan oxygen, equipment and crew for the journey.',
+        ],
+      ],
+    ],
+  ],
+];
+$AREAS = ['ctx' => ['state' => 'kerala', 'district' => 'palakkad', 'svc' => 'cardiac-ambulance']];
+include __DIR__ . '/../../../../header.php';
+?><main>
+<section class="lp-hero">
+  <div class="lp-wrap">
+    <nav aria-label="Breadcrumb"><ol class="lp-crumbs"><li><a href="/">Home</a></li><li><a href="/ambulance/">Locations</a></li><li><a href="/ambulance/kerala/">Kerala</a></li><li><a href="/ambulance/kerala/palakkad/">Palakkad</a></li><li><span aria-current="page">Cardiac Ambulance in Palakkad</span></li></ol></nav>    <div class="lp-hero-grid">
+      <div>
+        <span class="lp-live"><i></i>Cardiac Ambulance · Palakkad</span>
+        <h1 class="lp-h1">Cardiac Ambulance in Palakkad</h1>
+        <p class="lp-lead">Book a Cardiac Ambulance in Palakkad through our 24/7 helpline — we confirm the vehicle, crew and fare before dispatch.</p>
+        <p class="lp-p">A cardiac ambulance is equipped for heart emergencies. In a suspected heart attack every minute matters, so our dispatch desk in Palakkad sends the nearest ambulance with cardiac monitoring and a defibrillator and guides you on the nearest hospital with cardiac facilities.</p>
+        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= PHONE_DISPLAY ?></a><a class="btn btn-wa" href="https://wa.me/<?= WHATSAPP_DIGITS ?>?text=Hi%2C%20I%20need%20a%20Cardiac%20Ambulance%20in%20Palakkad%2C%20Kerala" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>        <div class="lp-chips"><span class="lp-chip"><b></b>24/7 booking</span><span class="lp-chip"><b></b>Fare confirmed on call</span><span class="lp-chip"><b></b>Trained crew</span><span class="lp-chip"><b></b>Inter-city transfers</span></div>
+      </div>
+      <div class="lp-hero-img">
+        <img src="/assets/img/cardiac-ambulance.webp" alt="Cardiac Ambulance in Palakkad — ECG monitor showing heart rhythm in a cardiac ambulance" fetchpriority="high">
+        <span class="lp-hero-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg> 24/7 dispatch desk</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lp-section alt">
+  <div class="lp-wrap lp-split">
+    <div>
+      <span class="lp-eyebrow">When it is needed</span>
+      <h2 class="lp-h2">When to book a Cardiac Ambulance in Palakkad</h2>
+      <p class="lp-p">Typical situations where families in Palakkad ask for this ambulance:</p>
+      <ul class="lp-checks"><li>Chest pain or pressure, pain spreading to arm or jaw</li><li>Sudden breathlessness with sweating</li><li>Irregular or very fast heartbeat</li><li>Known heart patients who feel unwell</li><li>Transfer to a cath-lab or cardiac hospital</li></ul>
+    </div>
+    <div class="lp-panel">
+      <h3 class="lp-h3">Typically on board</h3>
+      <ul class="lp-checks"><li>12-lead ECG / cardiac monitor</li><li>Defibrillator</li><li>Oxygen</li><li>Emergency cardiac medicines</li><li>Trained paramedic</li></ul>
+      <p class="lp-note">Equipment varies by vehicle and operator. Tell us the patient's condition and we will confirm exactly what will be on board.</p>
+    </div>
+  </div>
+</section>
+
+<section class="lp-section">
+  <div class="lp-wrap lp-split">
+    <div class="lp-photo"><img src="/assets/img/dispatch-desk.webp" alt="Dispatch desk arranging a Cardiac Ambulance in Palakkad" loading="lazy"></div>
+    <div>
+      <span class="lp-eyebrow">Coverage</span>
+      <h2 class="lp-h2">Cardiac Ambulance coverage in Palakkad</h2>
+      <ul class="lp-facts">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><span><strong>Pickup anywhere in Palakkad district</strong> — Palakkad town, hospitals, homes and highways (Central Kerala, Kerala).</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v6M9 10h6M9 21v-4h6v4"/></svg><span><strong>Common destinations:</strong> Kochi: Government Medical College Ernakulam, Amrita Institute of Medical Sciences and Aster Medcity and Thrissur: Government Medical College Thrissur, Jubilee Mission Medical College and Amala Institute of Medical Sciences.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg><span><strong>Nearest airport:</strong> Kochi or Coimbatore.</span></li>        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><strong>Cardiac Ambulance in nearby districts:</strong> <a href="/ambulance/kerala/ernakulam/cardiac-ambulance/" class="lp-link--med">Ernakulam</a>, <a href="/ambulance/kerala/thrissur/cardiac-ambulance/" class="lp-link--med">Thrissur</a>.</span></li>
+      </ul>
+      <p class="lp-p">Also see: <a href="/ambulance/kerala/palakkad/" class="lp-link">all ambulance services in Palakkad</a> · <a href="/ambulance/kerala/cardiac-ambulance/" class="lp-link">Cardiac Ambulance in Kerala</a></p>
+      <p class="lp-note">We are a 24/7 ambulance booking and dispatch helpline. Ambulances are operated by independent partner providers; vehicle type, crew and fare are confirmed on the call before dispatch. For the free government ambulance, dial 108. In a life-threatening emergency, also contact the nearest hospital.</p>    </div>
+  </div>
+</section>
+
+<section class="lp-section alt">
+  <div class="lp-wrap">
+    <div class="lp-head">
+      <span class="lp-eyebrow">Other services</span>
+      <h2 class="lp-h2">Other ambulance services in Palakkad</h2>
+    </div>
+    <div class="lp-grid"><a class="lp-card" href="/ambulance/kerala/palakkad/emergency-ambulance/"><div class="lp-card-img"><img src="/assets/img/emergency-ambulance.webp" alt="Emergency ambulance on the road" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Emergency Ambulance in Palakkad</h3><p>Rapid dispatch for accidents, breathing difficulty, chest pain, stroke signs and sudden collapse.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/kerala/palakkad/icu-ambulance/"><div class="lp-card-img"><img src="/assets/img/icu-ambulance.webp" alt="ICU ambulance interior with stretcher and monitoring equipment" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">ICU Ambulance in Palakkad</h3><p>Mobile ICU set-up with cardiac monitor, ventilator support and a critical-care team for unstable patients.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/kerala/palakkad/als-ambulance/"><div class="lp-card-img"><img src="/assets/img/als-ambulance.webp" alt="Paramedics loading a patient into an advanced life support ambulance" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">ALS Ambulance in Palakkad</h3><p>Advanced Life Support with monitor, defibrillator and emergency medicines for serious cases.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/kerala/palakkad/bls-ambulance/"><div class="lp-card-img"><img src="/assets/img/bls-ambulance.webp" alt="Basic life support ambulance with stretcher" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">BLS Ambulance in Palakkad</h3><p>Basic Life Support for stable patients — stretcher, oxygen and a trained attendant.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/kerala/palakkad/ventilator-ambulance/"><div class="lp-card-img"><img src="/assets/img/ventilator-ambulance.webp" alt="Patient on ventilator support attended by a doctor" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Ventilator Ambulance in Palakkad</h3><p>Transport ventilator and critical-care crew for patients who need breathing support.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/kerala/palakkad/air-ambulance/"><div class="lp-card-img"><img src="/assets/img/air-ambulance.webp" alt="Air ambulance helicopter on a helipad at sunset" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Air Ambulance in Palakkad</h3><p>Charter aircraft with medical team for long-distance critical transfers, bed-to-bed.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a><a class="lp-card" href="/ambulance/kerala/palakkad/patient-transfer-ambulance/"><div class="lp-card-img"><img src="/assets/img/patient-transfer.webp" alt="Hospital stretcher in a corridor ready for patient transfer" loading="lazy"></div><div class="lp-card-body"><h3 class="lp-h3">Patient Transfer Ambulance in Palakkad</h3><p>Planned hospital-to-hospital, home-to-hospital and inter-city patient transport.</p><span class="lp-more">View details<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div></a></div>  </div>
+</section>
+
+<section class="lp-section">
+  <div class="lp-wrap">
+    <div class="lp-head">
+      <span class="lp-eyebrow">How it works</span>
+      <h2 class="lp-h2">How to book a Cardiac Ambulance in Palakkad</h2>
+    </div>
+    <div class="lp-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Palakkad, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
+</section>
+
+<section class="lp-section alt">
+  <div class="lp-wrap">
+    <div class="lp-head">
+      <span class="lp-eyebrow">FAQs</span>
+      <h2 class="lp-h2">Cardiac Ambulance in Palakkad — FAQs</h2>
+    </div>
+    <div class="lp-faq"><details><summary>What should I do while waiting for a cardiac ambulance?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Keep the patient seated and calm, loosen tight clothing and do not give food. Follow the instructions of the dispatch desk or a doctor on call.</p></details><details><summary>Can you take the patient to a hospital with a cath lab?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Yes. Tell us your preferred hospital, or ask the dispatch desk for nearby hospitals in and around Palakkad that handle cardiac emergencies.</p></details><details><summary>What is the Cardiac Ambulance fare in Palakkad?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>The fare depends on the distance, the equipment needed and whether a doctor travels with the patient. We share the complete fare on the call before dispatch — there is nothing to pay for asking.</p></details><details><summary>Is Cardiac Ambulance booking available 24/7 in Palakkad?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Yes, the helpline <?= PHONE_DISPLAY ?> works 24 hours a day, every day. Availability of a specific vehicle depends on partner operators near your pickup point in Palakkad; we confirm it before sending the ambulance.</p></details><details><summary>Can a Cardiac Ambulance take the patient from Palakkad to Kochi?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Yes. Transfers from Palakkad to Kochi, Thrissur and Thiruvananthapuram can be arranged. Share the destination hospital and the patient&#039;s condition so we can plan oxygen, equipment and crew for the journey.</p></details></div>  </div>
+</section>
+
+<section class="lp-section">
+  <div class="lp-wrap">
+    <div class="lp-band">
+      <div>
+        <span class="lp-live lp-live--dark"><i></i>Emergency desk</span>
+        <h2 class="lp-band-h2">Need an ambulance in Palakkad right now?</h2>
+        <p>Call the 24/7 helpline. We will confirm the nearest suitable ambulance and share the driver's details with you.</p>
+        <div class="lp-ctas"><a class="btn btn-red" href="tel:<?= PHONE_TEL ?>"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 4 4.6c-.9.4-1.3 1.4-1 2.3a17 17 0 0 0 11 11c.9.3 1.9-.1 2.3-1l1.1-2.6a1.5 1.5 0 0 0-.7-1.9l-2.6-1.3a1.5 1.5 0 0 0-1.8.4l-.9 1.1a12.6 12.6 0 0 1-4.9-4.9l1.1-.9a1.5 1.5 0 0 0 .4-1.8L8.5 4.2a1.5 1.5 0 0 0-1.9-.7Z"/></svg>Call <?= PHONE_DISPLAY ?></a><a class="btn btn-wa" href="https://wa.me/<?= WHATSAPP_DIGITS ?>?text=Hi%2C%20I%20need%20a%20Cardiac%20Ambulance%20in%20Palakkad%2C%20Kerala" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>WhatsApp us</a></div>      </div>
+      <div class="lp-band-img"><img src="/assets/img/ambulance-night.webp" alt="Ambulance with emergency lights on at night" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+<?php include __DIR__ . '/../../../../footer.php'; ?>
