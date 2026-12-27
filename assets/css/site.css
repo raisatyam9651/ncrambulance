@@ -128,9 +128,9 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .lp-faq details[open] summary svg { transform: rotate(180deg); }
 .lp-faq p { margin: 0 0 18px; font-size: 15px; line-height: 1.65; color: var(--ink-soft); }
 
-.lp-band { position: relative; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: clamp(24px, 3vw, 48px); align-items: center; background: #1a1147; border-radius: 44px; padding: clamp(30px, 5vw, 64px); box-shadow: var(--shadow-lg); color: #fff; }
+.lp-band { position: relative; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: clamp(24px, 3vw, 48px); align-items: center; background: #FFF1F1; border: 1px solid #FBD5D5; border-radius: 44px; padding: clamp(30px, 5vw, 64px); color: var(--ink); }  /* light, so it does not read as a second footer */
 .lp-band h2 { margin: 0 0 12px; font-weight: 900; font-size: clamp(28px, 3.8vw, 46px); letter-spacing: -0.035em; line-height: 1.04; }
-.lp-band p { margin: 0; font-size: 16.5px; line-height: 1.6; color: rgba(255,255,255,.72); max-width: 48ch; }
+.lp-band p { margin: 0; font-size: 16.5px; line-height: 1.6; color: var(--ink-soft); max-width: 48ch; }
 .lp-band-img { border-radius: 28px; overflow: hidden; aspect-ratio: 16/10; }
 .lp-band-img img { width: 100%; height: 100%; object-fit: cover; }
 .lp-note { margin-top: 14px; font-size: 13px; line-height: 1.6; color: var(--ink-muted); }
@@ -537,6 +537,7 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 /* ---------- Location & AIIMS Template Helpers ---------- */
 .lp-section--tight { padding-top: 0; }
 .lp-live--dark { background: rgba(255,255,255,.10); color: #fff; }
+.lp-band .lp-live--dark { background: #fff; color: var(--ink); }
 .lp-live--dark i { background: #EF4444; }
 .lp-band h2.lp-band-h2 { margin-top: 18px; }
 .lp-more--plain { text-decoration: none; }
@@ -589,8 +590,8 @@ a.lp-card:hover .lp-card-img img { transform: scale(1.04); }
 .rt-form button.btn { border: 0; cursor: pointer; font-family: inherit; }
 .pr-notes { resize: vertical; min-height: 96px; line-height: 1.5; }  /* /work-with-us form */
 .rt-cta .lp-note { margin-top: 18px; }
-.rt-cta .lp-band .btn-wa { background: #047857; color: #fff; }
-.rt-cta .lp-band .btn-wa:hover { background: #065F46; }
+.lp-band .btn-wa { background: #047857; color: #fff; }
+.lp-band .btn-wa:hover { background: #065F46; }
 @media (max-width: 720px) { .rt-preview { top: 64px; } }
 
 /* Route pages: district blocks */
