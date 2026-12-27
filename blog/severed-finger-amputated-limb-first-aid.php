@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Industrial lathe, paper-cutter, power-press, door-slam, and bike-chain accidents frequently amputate part of a finger, thumb, hand, or toe. In that frightening rush, families often commit one of two costly errors: they forget the severed piece on the floor in panic, or they drop the finger directly inside an ice-cream tub full of bare ice cubes — ruining reattachment odds before reaching the hospital.</p>
 
 <div class="callout callout-danger">
-  <strong>Two equal priorities in 60 seconds:</strong> First stop heavy bleeding from the victim's stump and call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> (or 112). Second, cool the severed part using the <strong>Double-Bag Method</strong> — dry inside, ice outside — never touching raw ice or disinfectant liquids.
+  <strong>Two equal priorities in 60 seconds:</strong> First stop heavy bleeding from the victim's stump and call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> (or 112). Second, cool the severed part using the <strong>Double-Bag Method</strong> — dry inside, ice outside — never touching raw ice or disinfectant liquids.
 </div>
 
 <h2 id="victim-first">Step 1: Control Stump Bleeding &amp; Treat Shock First</h2>
@@ -89,6 +89,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Remember: never allow a patient with an amputation to eat, chew tobacco, or drink heavy fluids on the way to the hospital — microsurgical reattachment takes 4 to 8 hours under anaesthesia, and an empty stomach prevents surgical delays. Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for rapid <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('emergency') ?>">emergency ambulance dispatch</a>.</p>
+<p>Remember: never allow a patient with an amputation to eat, chew tobacco, or drink heavy fluids on the way to the hospital — microsurgical reattachment takes 4 to 8 hours under anaesthesia, and an empty stomach prevents surgical delays. Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for rapid <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('emergency') ?>">emergency ambulance dispatch</a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

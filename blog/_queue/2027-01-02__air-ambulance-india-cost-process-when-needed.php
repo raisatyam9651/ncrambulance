@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>When a loved one collapses in Patna, Ranchi, Siliguri, Bhopal, or Mumbai needing urgent specialist surgery or transplant evaluation in Delhi NCR, families suddenly hear doctors mention <strong>Air Ambulance transfer</strong>. Beneath glossy ads online, coordinating safe air evacuation in India involves critical medical physiology, DGCA aviation clearances, realistic budgeting, and seamless ground ICU transport at both airports.</p>
 
 <div class="callout callout-info">
-  <strong>Seamless Delhi Airport Ground ICU Transfers:</strong> Arriving via medical charter or commercial medical flight at <strong>Delhi IGI Airport (T1 / T2 / T3 / General Aviation)</strong>? Pre-book our coordinated <a href="<?= link_to('air-ambulance') ?>">Airport &amp; Air Ambulance Ground ICU</a> transfer on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> so our ventilator crew meets your patient seamlessly for AIIMS or Delhi NCR hospitals.
+  <strong>Seamless Delhi Airport Ground ICU Transfers:</strong> Arriving via medical charter or commercial medical flight at <strong>Delhi IGI Airport (T1 / T2 / T3 / General Aviation)</strong>? Pre-book our coordinated <a href="<?= link_to('air-ambulance') ?>">Airport &amp; Air Ambulance Ground ICU</a> transfer on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> so our ventilator crew meets your patient seamlessly for AIIMS or Delhi NCR hospitals.
 </div>
 
 <h2 id="bed-to-bed-chain">The 4 Links of a Genuine Bed-to-Bed Air Evacuation</h2>
@@ -92,6 +92,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Whether you need honest evaluation between Road ICU (<a href="/ambulance/">AIIMS corridors</a>) vs Charter vs <a href="<?= link_to('air-ambulance') ?>">Delhi Airport ICU pickup</a>, call our 24/7 dispatch desk anytime at <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Whether you need honest evaluation between Road ICU (<a href="/ambulance/">AIIMS corridors</a>) vs Charter vs <a href="<?= link_to('air-ambulance') ?>">Delhi Airport ICU pickup</a>, call our 24/7 dispatch desk anytime at <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Most families managing diabetes carry sweets handy for low blood sugar — and rightly so (<a href="<?= post_url('low-blood-sugar-hypoglycemia-emergency') ?>">hypoglycaemia emergency guide</a>). Yet equally dangerous high-sugar emergencies frequently fly under the radar until collapse hits. When insulin runs missing due to missed doses, heavy infections, steroids, or newly appearing Type 1 diabetes, blood fills rapidly with toxic acid ketones in a life-threatening crisis called <strong>Diabetic Ketoacidosis (DKA)</strong> — or severe hyperosmolar dehydration (HHS) in older Type 2 adults.</p>
 
 <div class="callout callout-danger">
-  <strong>Glucometer reading "HI" or over 300 mg/dL + vomiting?</strong> Stomach cramps, persistent vomiting, unusual deep fast breathing, or sluggishness in any diabetic demands immediate emergency care — NOT morning OPD scheduling. Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
+  <strong>Glucometer reading "HI" or over 300 mg/dL + vomiting?</strong> Stomach cramps, persistent vomiting, unusual deep fast breathing, or sluggishness in any diabetic demands immediate emergency care — NOT morning OPD scheduling. Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
 </div>
 
 <h2 id="spot-dka">6 Telltale Signs That High Sugar Has Turned Critical</h2>
@@ -88,6 +88,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Read our companion guide on <a href="<?= post_url('low-blood-sugar-hypoglycemia-emergency') ?>">hypoglycaemia low sugar emergencies</a> so every diabetic household handles both glucose extremes safely. Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> 24/7 whenever vomiting, confusion, or deep panting meets high blood sugar.</p>
+<p>Read our companion guide on <a href="<?= post_url('low-blood-sugar-hypoglycemia-emergency') ?>">hypoglycaemia low sugar emergencies</a> so every diabetic household handles both glucose extremes safely. Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> 24/7 whenever vomiting, confusion, or deep panting meets high blood sugar.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

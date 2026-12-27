@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>While most pregnancies progress peacefully toward scheduled delivery dates, obstetric emergencies can erupt within half an hour inside any home — heavy painless bleeding in month eight, sudden flashing lights and convulsions from skyrocketing blood pressure, sharp early-pregnancy collapse in the washroom, or premature water breaking before 37 weeks. Knowing what to do protects two lives simultaneously.</p>
 
 <div class="callout callout-danger">
-  <strong>CRITICAL rule after 20 weeks pregnant:</strong> Never lay a dizzy, bleeding, or fitting mother flat straight onto her back — roll her comfortably onto her <strong>LEFT SIDE</strong> (or prop a wedge under her right hip), do not give food/water in case urgent C-section anaesthesia is needed, and call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('icu') ?>">ICU ambulance</a>!
+  <strong>CRITICAL rule after 20 weeks pregnant:</strong> Never lay a dizzy, bleeding, or fitting mother flat straight onto her back — roll her comfortably onto her <strong>LEFT SIDE</strong> (or prop a wedge under her right hip), do not give food/water in case urgent C-section anaesthesia is needed, and call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('icu') ?>">ICU ambulance</a>!
 </div>
 
 <h2 id="five-emergencies">5 Home Pregnancy Warnings You Must Never Wait Out</h2>
@@ -72,7 +72,7 @@ require __DIR__ . '/_inc/post-top.php';
   <div class="do">
     <h3>Essential Protection</h3>
     <ul>
-      <li>Save both our emergency number <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> and the target hospital maternity desk inside all family phones before month seven.</li>
+      <li>Save both our emergency number <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> and the target hospital maternity desk inside all family phones before month seven.</li>
       <li>Shift high-risk bleeding, premature (<34–36 week) babies, or pre-eclampsia straight toward multi-specialty centres owning Blood Bank + Adult ICU + Level-III NICU!</li>
       <li>Have <a href="<?= post_url('newborn-baby-turning-blue-neonatal-emergency') ?>">newborn emergency care</a> &amp; neonatal backup contacts close at hand.</li>
     </ul>
@@ -87,6 +87,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Because quick maternity ICU coordination halves maternal and newborn risk smoothly, never hesitate to reach our 24/7 team at <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> whenever high BP, sharp belly pain, or heavy bleeding interrupts pregnancy at home.</p>
+<p>Because quick maternity ICU coordination halves maternal and newborn risk smoothly, never hesitate to reach our 24/7 team at <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> whenever high BP, sharp belly pain, or heavy bleeding interrupts pregnancy at home.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

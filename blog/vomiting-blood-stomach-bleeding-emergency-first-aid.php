@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Suddenly vomiting bright crimson blood, dark brown "coffee-ground" material, or passing coal-black sticky stools terrifies every household — yet families still frequently lose critical hours brewing warm herbal decoctions, pouring cold glassfuls of milk, or waiting inside local pharmacy clinics until the patient drops cold-sweaty on the bathroom floor. Upper gastrointestinal haemorrhage can empty circulating blood volume astonishingly fast — especially in liver patients or regular painkiller users.</p>
 
 <div class="callout callout-danger">
-  <strong>CRITICAL RULE — Nothing by Mouth (Zero Milk / Water / Pills):</strong> Vomiting blood is an immediate medical emergency needing emergency hospital endoscopy and IV resuscitation — NEVER clinic antacids. Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
+  <strong>CRITICAL RULE — Nothing by Mouth (Zero Milk / Water / Pills):</strong> Vomiting blood is an immediate medical emergency needing emergency hospital endoscopy and IV resuscitation — NEVER clinic antacids. Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
 </div>
 
 <h2 id="recognising-bleeds">3 Ways Internal Digestive Bleeding Shows Up</h2>
@@ -85,6 +85,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Because severe bleeds often require urgent blood grouping, cross-matching, ICU resuscitation, and urgent endoscopic banding within hours, swift safe transport via <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> gives doctors crucial early preparation time before shock deepens.</p>
+<p>Because severe bleeds often require urgent blood grouping, cross-matching, ICU resuscitation, and urgent endoscopic banding within hours, swift safe transport via <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> gives doctors crucial early preparation time before shock deepens.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

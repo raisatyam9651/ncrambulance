@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Discharging an elderly parent home to a hometown 300–700 km away — or bringing a chronic lung, cancer, or recovering stroke patient into Delhi NCR for follow-up (<a href="<?= post_url('outstation-patient-transfer-delhi-aiims-road-train-air') ?>">outstation AIIMS corridors</a>) — sounds straightforward when doctors say, <em>"He just needs 4 litres of oxygen on the way."</em> Yet every month, families end up frantically stranded near rural highway tolls at midnight after poorly equipped vehicles run completely out of oxygen or suffer inverter failure.</p>
 
 <div class="callout callout-info">
-  <strong>Before any outstation ambulance pulls out of the gate:</strong> Always physically check pressure gauges on <strong>dual jumbo oxygen tanks</strong>, verify 2x safety reserve hours against total worst-case highway drive time, and pick the right tier (<a href="<?= link_to('bls') ?>">BLS</a> vs <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('icu') ?>">ICU</a>) on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.
+  <strong>Before any outstation ambulance pulls out of the gate:</strong> Always physically check pressure gauges on <strong>dual jumbo oxygen tanks</strong>, verify 2x safety reserve hours against total worst-case highway drive time, and pick the right tier (<a href="<?= link_to('bls') ?>">BLS</a> vs <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('icu') ?>">ICU</a>) on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.
 </div>
 
 <h2 id="oxygen-math">1. Simple Oxygen Math Every Family Should Know</h2>
@@ -62,7 +62,7 @@ require __DIR__ . '/_inc/post-top.php';
   <li><strong>Confirm Dual Drivers for runs >5–6 hours:</strong> Tired solo drivers on night expressways pose real accident risk — verify alternating experienced highway drivers beforehand.</li>
   <li><strong>Verify AC cooling/heating &amp; shock padding:</strong> Stuffy rear cabins trigger fever and breathless distress quickly in May heat; freezing night drafts chill elderly sepsis patients fast in December.</li>
   <li><strong>Check catheter bag, Ryles tube &amp; humidifier bottle:</strong> Keep sterile distilled water inside humidifier bottles cleanly (preventing dried nasal bleeding across 10 hours!), keep Foley bags below hip level, and test suction working before leaving town.</li>
-  <li><strong>Keep original medical records &amp; highway stops noted:</strong> Save <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> and note major medical-college city hubs along the corridor in case sudden IV emergency develops en route.</li>
+  <li><strong>Keep original medical records &amp; highway stops noted:</strong> Save <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> and note major medical-college city hubs along the corridor in case sudden IV emergency develops en route.</li>
 </ol>
 
 <?php inline_cta('Booking an Outstation Oxygen or ALS Highway Transfer?', 'Twin jumbo D-cylinders, dual drivers, cardiac/SpO2 monitors & transparent per-km highway support. Call ' . BLOG_PHONE . '.'); ?>
@@ -86,6 +86,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Compare intra-city and long-haul fleet tiers inside <a href="<?= post_url('how-to-safely-shift-icu-ventilator-patient-between-hospitals') ?>">ICU Hospital Shifting</a> and <a href="<?= post_url('when-patient-needs-ventilator-ambulance-vs-icu') ?>">Ventilator Ambulance Guide</a>, and speak anytime with our 24/7 dispatchers on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Compare intra-city and long-haul fleet tiers inside <a href="<?= post_url('how-to-safely-shift-icu-ventilator-patient-between-hospitals') ?>">ICU Hospital Shifting</a> and <a href="<?= post_url('when-patient-needs-ventilator-ambulance-vs-icu') ?>">Ventilator Ambulance Guide</a>, and speak anytime with our 24/7 dispatchers on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

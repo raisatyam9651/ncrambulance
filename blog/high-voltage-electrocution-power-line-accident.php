@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Monsoon storms snapping overhead cables, kite strings touching rail/feeder lines, truck roofs catching low street transformers, and home roof construction brushing 11kV feeder poles create tragic multi-victim electrocutions in India — mostly because brave onlookers rush straight into the electrified zone and collapse beside the first victim.</p>
 
 <div class="callout callout-danger">
-  <strong>CRITICAL DIFFERENCE — House socket vs Street Power Line:</strong> A dry wooden stick works ONLY for indoor 220V house plugs when main MCB trips. For fallen outdoor power lines, transformers, or sparking poles (<strong>11kV+</strong>), stay back <strong>10+ metres</strong>, shout warnings to traffic, and call <strong>112</strong> + Electricity Board + <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately.
+  <strong>CRITICAL DIFFERENCE — House socket vs Street Power Line:</strong> A dry wooden stick works ONLY for indoor 220V house plugs when main MCB trips. For fallen outdoor power lines, transformers, or sparking poles (<strong>11kV+</strong>), stay back <strong>10+ metres</strong>, shout warnings to traffic, and call <strong>112</strong> + Electricity Board + <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately.
 </div>
 
 <h2 id="standoff-physics">Why High Voltage Kills Without Touching the Wire</h2>
@@ -58,7 +58,7 @@ require __DIR__ . '/_inc/post-top.php';
 <h2 id="before-and-after">Step-by-Step: Before vs After Power Authority Isolates Lines</h2>
 <ol>
   <li><strong>Hold a 10-metre perimeter:</strong> Loudly yell back curious crowds, scooterists, and pets — especially across puddles, wet grass, or metal shop shutters nearby.</li>
-  <li><strong>Dial emergency rescue &amp; utility shutoff:</strong> Call <strong>112</strong> and local power DISCOM emergency immediately while simultaneously summoning an <a href="<?= link_to('als') ?>">ALS/ICU ambulance</a> on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
+  <li><strong>Dial emergency rescue &amp; utility shutoff:</strong> Call <strong>112</strong> and local power DISCOM emergency immediately while simultaneously summoning an <a href="<?= link_to('als') ?>">ALS/ICU ambulance</a> on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
   <li><strong>Wait for official isolation:</strong> Do not touch the patient until line engineers physically turn off feeder supply and verify dead lines (for indoor <a href="<?= post_url('electric-shock-first-aid') ?>">home shock emergencies</a>, flipping the main household breaker off lets you start first aid right away).</li>
   <li><strong>Once safe — check responsiveness, breathing &amp; pulse fast:</strong> High voltage routinely freezes breathing muscles or throws the heart into ventricular fibrillation (<a href="<?= post_url('sudden-cardiac-arrest-home-gym-first-aid') ?>">cardiac arrest</a>). If there is no normal breathing, begin continuous hard, fast chest compressions immediately (<a href="<?= post_url('how-to-do-cpr') ?>">how to do CPR</a>) until defibrillation arrives!</li>
   <li><strong>Check for falls &amp; deep burns:</strong> Violent muscle spasms or falls from poles often fracture neck/back bones alongside charring entry (hand) and exit (foot) burns. Stabilise the neck while dressing dry sterile cloths gently over burn patches without breaking blisters or smearing ice/paste.</li>
@@ -86,6 +86,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Read our companion guide on <a href="<?= post_url('electric-shock-first-aid') ?>">indoor electrical shock first aid</a> and <a href="<?= post_url('burns-first-aid') ?>">burn emergency care</a>. Every second of uninterrupted chest compressions after power shutoff keeps brain cells alive until our <a href="<?= link_to('cardiac') ?>">cardiac/ALS ambulance</a> arrives — call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Read our companion guide on <a href="<?= post_url('electric-shock-first-aid') ?>">indoor electrical shock first aid</a> and <a href="<?= post_url('burns-first-aid') ?>">burn emergency care</a>. Every second of uninterrupted chest compressions after power shutoff keeps brain cells alive until our <a href="<?= link_to('cardiac') ?>">cardiac/ALS ambulance</a> arrives — call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

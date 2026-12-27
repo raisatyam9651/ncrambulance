@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Someone returns from a long flight or train journey, or recovers at home two weeks after hip surgery, caesarean section, or a knee plaster. First one calf swells slightly and aches like a harmless "muscle pull". Hours or days later, they stand up, gasp abruptly for air, feel a sharp knife stab inside their chest on every breath, or collapse dizzy onto the carpet. That sequence is the classic fingerprint of <strong>Deep Vein Thrombosis turning into Pulmonary Embolism</strong>.</p>
 
 <div class="callout callout-danger">
-  <strong>STOP leg massage immediately:</strong> Never press, rub, or apply hot oil massage to a one-sided swollen, warm, aching calf! If sudden shortness of breath, racing heart, sharp inhale pain, or dizzy fainting appears alongside recent immobility or leg swelling, call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away for an oxygen-equipped <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
+  <strong>STOP leg massage immediately:</strong> Never press, rub, or apply hot oil massage to a one-sided swollen, warm, aching calf! If sudden shortness of breath, racing heart, sharp inhale pain, or dizzy fainting appears alongside recent immobility or leg swelling, call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away for an oxygen-equipped <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
 </div>
 
 <h2 id="how-pe-happens">Why a Calf Clot Threatens Life in Seconds</h2>
@@ -83,6 +83,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Rapid hospital CT Pulmonary Angiography (CTPA) and prompt blood-thinner treatment save lives dramatically when initiated fast. Explore <a href="<?= post_url('chest-pain-heart-attack-or-gas') ?>">emergency chest pain comparisons</a> and reach our 24/7 ambulance helpline anytime on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Rapid hospital CT Pulmonary Angiography (CTPA) and prompt blood-thinner treatment save lives dramatically when initiated fast. Explore <a href="<?= post_url('chest-pain-heart-attack-or-gas') ?>">emergency chest pain comparisons</a> and reach our 24/7 ambulance helpline anytime on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

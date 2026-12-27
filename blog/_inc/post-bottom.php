@@ -29,7 +29,7 @@ $services = $post['services'] ?? ['emergency'];
 
       <?php if (!empty($post['steps'])): ?>
       <section class="bp-steps" aria-labelledby="quick-steps">
-        <p class="bp-steps__eyebrow">Until the ambulance arrives</p>
+        <p class="bp-steps__eyebrow"><?= blog_e($post['steps_eyebrow'] ?? 'Until the ambulance arrives') ?></p>
         <h2 id="quick-steps" class="bp-steps__title"><?= blog_e($post['steps_title'] ?? 'What to do right now') ?></h2>
         <ol class="bp-steps__list">
           <?php foreach ($post['steps'] as $s): ?><li><?= blog_e($s) ?></li><?php endforeach; ?>

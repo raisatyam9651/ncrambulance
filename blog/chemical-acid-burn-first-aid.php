@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Strong toilet cleaners, drain openers, factory plating chemicals, car battery acid, paint thinners, and construction lime (<em>chuna</em>) cause thousands of terrifying burns across homes and industrial belts every year. Unlike flame burns that stop scorching once you move away from heat, <strong>chemicals keep eating deeper into flesh or eyeballs every single second they remain undiluted</strong>.</p>
 
 <div class="callout callout-danger">
-  <strong>Start clean water flushing within 10 seconds:</strong> Every second wasted hunting for special sprays or rushing downstairs dry lets corrosive liquid eat deeper. Flood the skin or open eyes under steady gentle tap water for <strong>20 to 30 full minutes</strong> while someone else calls <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for rapid ambulance support.
+  <strong>Start clean water flushing within 10 seconds:</strong> Every second wasted hunting for special sprays or rushing downstairs dry lets corrosive liquid eat deeper. Flood the skin or open eyes under steady gentle tap water for <strong>20 to 30 full minutes</strong> while someone else calls <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for rapid ambulance support.
 </div>
 
 <h2 id="first-protection">1. Protect Yourself Before Assisting</h2>
@@ -92,6 +92,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Once rinsing slows burning and paramedics take over, preserve calm body warmth and ensure airway safety. For standard flame and hot-water scald wounds, also check our <a href="<?= post_url('burns-first-aid') ?>">thermal burns first aid guide</a>, and if any toxic chemical was swallowed accidentally, read <a href="<?= post_url('poisoning-first-aid') ?>">acute poisoning first aid</a> before calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Once rinsing slows burning and paramedics take over, preserve calm body warmth and ensure airway safety. For standard flame and hot-water scald wounds, also check our <a href="<?= post_url('burns-first-aid') ?>">thermal burns first aid guide</a>, and if any toxic chemical was swallowed accidentally, read <a href="<?= post_url('poisoning-first-aid') ?>">acute poisoning first aid</a> before calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

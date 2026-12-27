@@ -42,7 +42,7 @@ $schema = [
     'author' => ['@type' => 'Organization', 'name' => BLOG_AUTHOR, 'url' => $site . '/'],
     'publisher' => ['@id' => $site . '/#organization'],
     'mainEntityOfPage' => ['@id' => $canonical . '#webpage'],
-    'about' => ['@type' => 'MedicalCondition', 'name' => $post['topic'] ?? $post['title']],
+    'about' => ['@type' => $post['category'] === 'be-prepared' ? 'Thing' : 'MedicalCondition', 'name' => $post['topic'] ?? $post['title']],
   ],
   [
     '@context' => 'https://schema.org',

@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>From construction rebar (<em>sariya</em>) mishaps and shattered car windshields to falling onto iron railing spikes or severe kitchen/workshop knife slips, impaled object injuries look terrifying. A bystander's gut reaction is often to grab the sticking-out handle or metal bar and yank it free so the person feels relief. Medically, that single impulse is among the most dangerous mistakes anyone can make in trauma first aid.</p>
 
 <div class="callout callout-danger">
-  <strong>Rule #1 of impalement injuries:</strong> <strong>Leave the object IN.</strong> Whether it is steel rebar, shattered glass, a knife blade, or wood, only an emergency surgical team inside an operating theatre should extract it while blood supply and major arteries are directly visible. Dial <strong>112</strong> or <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away.
+  <strong>Rule #1 of impalement injuries:</strong> <strong>Leave the object IN.</strong> Whether it is steel rebar, shattered glass, a knife blade, or wood, only an emergency surgical team inside an operating theatre should extract it while blood supply and major arteries are directly visible. Dial <strong>112</strong> or <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away.
 </div>
 
 <h2 id="cork-effect">The "Cork Effect": Why Leaving It In Keeps Blood Inside</h2>
@@ -94,6 +94,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Because ambulance bays provide flat space and oxygen/pain monitoring without cramped doorways, calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> ensures the patient travels smoothly to a surgical trauma emergency centre — avoiding preventable extra tearing on the way. Compare our emergency ambulance care levels in <a href="<?= post_url('bls-vs-als-vs-icu-ambulance') ?>">BLS vs ALS vs ICU Ambulance</a> and avoid common street remedies listed in <a href="<?= post_url('first-aid-myths-india') ?>">first aid myths in India</a>.</p>
+<p>Because ambulance bays provide flat space and oxygen/pain monitoring without cramped doorways, calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> ensures the patient travels smoothly to a surgical trauma emergency centre — avoiding preventable extra tearing on the way. Compare our emergency ambulance care levels in <a href="<?= post_url('bls-vs-als-vs-icu-ambulance') ?>">BLS vs ALS vs ICU Ambulance</a> and avoid common street remedies listed in <a href="<?= post_url('first-aid-myths-india') ?>">first aid myths in India</a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

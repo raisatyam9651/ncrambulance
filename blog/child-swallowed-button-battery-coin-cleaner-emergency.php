@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>In less than five quiet seconds, a curious toddler opens a TV remote back cover, grabs a gleaming button battery off a birthday card, scoops up stray coins, or tips a splash of toilet cleaner, floor disinfectant, or liquid mosquito refill into their mouth. What parents do in the first 10 minutes prevents permanent vocal-cord scarring, chest perforations, or fatal choking.</p>
 
 <div class="callout callout-danger">
-  <strong>CRITICAL pediatric rule:</strong> If a child is coughing hard without breathing (<a href="<?= post_url('choking-first-aid') ?>">choking first aid</a>), clear the airway right away. If swallowed quietly: <strong>NEVER force vomiting</strong>. For any suspected <strong>button battery</strong> or <strong>chemical drink</strong>, treat as immediate emergency — call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> or rush to a hospital with 24/7 Paediatrics &amp; Endoscopy!
+  <strong>CRITICAL pediatric rule:</strong> If a child is coughing hard without breathing (<a href="<?= post_url('choking-first-aid') ?>">choking first aid</a>), clear the airway right away. If swallowed quietly: <strong>NEVER force vomiting</strong>. For any suspected <strong>button battery</strong> or <strong>chemical drink</strong>, treat as immediate emergency — call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> or rush to a hospital with 24/7 Paediatrics &amp; Endoscopy!
 </div>
 
 <h2 id="battery-emergency">Scenario 1: Button Battery or Coin — Spot the Deadly Difference</h2>
@@ -86,6 +86,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Whenever drooling, crying refusal to sip, breathless cough, or drowsy poisoning follows household ingestion, dial <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away for prompt supported paediatric emergency dispatch.</p>
+<p>Whenever drooling, crying refusal to sip, breathless cough, or drowsy poisoning follows household ingestion, dial <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away for prompt supported paediatric emergency dispatch.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

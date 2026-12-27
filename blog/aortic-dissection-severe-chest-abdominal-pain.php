@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>In Indian households, nearly every pain between the throat and waist gets labelled casually as <em>"gas"</em> or <em>"bad acidity"</em> for the first dangerous hour — swallowing antacid syrups, baking soda water, or pacing the room. Yet one of medicine's deadliest vascular emergencies — <strong>acute aortic dissection or ruptured aortic aneurysm</strong> — disguises itself right behind sharp chest, upper-back, or deep abdominal pain, and turns fatal within hours without surgical ICU care.</p>
 
 <div class="callout callout-danger">
-  <strong>Red-line aortic alert:</strong> Sudden 10/10 <strong>ripping or tearing</strong> pain in the chest, straight through to the upper back between shoulder blades, or deep abdomen + cold clammy sweat needs zero home antacids. Keep the patient completely still and call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away for a <a href="<?= link_to('cardiac') ?>">Cardiac / ICU ambulance</a>.
+  <strong>Red-line aortic alert:</strong> Sudden 10/10 <strong>ripping or tearing</strong> pain in the chest, straight through to the upper back between shoulder blades, or deep abdomen + cold clammy sweat needs zero home antacids. Keep the patient completely still and call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> right away for a <a href="<?= link_to('cardiac') ?>">Cardiac / ICU ambulance</a>.
 </div>
 
 <h2 id="what-happens">What Happens Inside the Aorta During Dissection or Rupture?</h2>
@@ -83,6 +83,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Compare chest symptoms with our <a href="<?= post_url('heart-attack-first-aid') ?>">heart attack emergency guide</a> and <a href="<?= post_url('chest-pain-heart-attack-or-gas') ?>">chest pain vs gas breakdown</a>, and bookmark <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for rapid 24/7 ambulance mobilisation.</p>
+<p>Compare chest symptoms with our <a href="<?= post_url('heart-attack-first-aid') ?>">heart attack emergency guide</a> and <a href="<?= post_url('chest-pain-heart-attack-or-gas') ?>">chest pain vs gas breakdown</a>, and bookmark <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for rapid 24/7 ambulance mobilisation.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

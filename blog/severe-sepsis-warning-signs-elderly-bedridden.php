@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Elderly grandparents recovering after a fall (<a href="<?= post_url('elderly-fall-at-home') ?>">elderly care risks</a>), relatives living with urinary catheters, feeding tubes, bedsores, poorly controlled diabetes, or recent hospital stays face a stealthy killer every day: <strong>sepsis</strong>. Families expect severe infections to scream through soaring 104°F thermometers — yet in older or frail patients, sepsis frequently steals alertness quietly without extreme fever until blood pressure plummets suddenly into septic shock.</p>
 
 <div class="callout callout-danger">
-  <strong>Every hour of delayed IV antibiotics lowers survival dramatically:</strong> If an older adult fighting a UTI, cough, bedsore, or mild fever grows abruptly confused, refuses to wake easily, breathes fast (>22/min), stops passing urine, or shows dropping BP/SpO2, call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('icu') ?>">ICU</a> or <a href="<?= link_to('als') ?>">ALS ambulance</a>.
+  <strong>Every hour of delayed IV antibiotics lowers survival dramatically:</strong> If an older adult fighting a UTI, cough, bedsore, or mild fever grows abruptly confused, refuses to wake easily, breathes fast (>22/min), stops passing urine, or shows dropping BP/SpO2, call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('icu') ?>">ICU</a> or <a href="<?= link_to('als') ?>">ALS ambulance</a>.
 </div>
 
 <h2 id="silent-clues">6 Subtle Sepsis Clues Every Family Caregiver Must Know</h2>
@@ -83,11 +83,11 @@ require __DIR__ . '/_inc/post-top.php';
     <ul>
       <li>Never keep pushing missed oral pills down an increasingly sleepy drowsy senior — choking pneumonia worsens sepsis immediately!</li>
       <li>Never wrap high-shivering septic patients in thick stifling quilts trying to sweat them out once temperature spikes above 102°F.</li>
-      <li>Never wait till blood pressure drops below 80 systolic or lips turn blue before dialing <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
+      <li>Never wait till blood pressure drops below 80 systolic or lips turn blue before dialing <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
     </ul>
   </div>
 </div>
 
-<p>Because quick early ICU admission for sepsis allows rapid fluids, targeted IV antibiotics, and oxygen stabilisation before multiple organs fail, never hesitate to ask our 24/7 team on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for immediate <a href="<?= link_to('hospital-transfer') ?>">hospital shift</a> or emergency pickup advice.</p>
+<p>Because quick early ICU admission for sepsis allows rapid fluids, targeted IV antibiotics, and oxygen stabilisation before multiple organs fail, never hesitate to ask our 24/7 team on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for immediate <a href="<?= link_to('hospital-transfer') ?>">hospital shift</a> or emergency pickup advice.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

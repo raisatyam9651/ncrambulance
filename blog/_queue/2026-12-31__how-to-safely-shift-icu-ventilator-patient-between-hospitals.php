@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Moving a loved one already fighting in an ICU from a small nursing home to a major multi-specialty hospital, from corporate ICU care to AIIMS / government tertiary centres, or between hospitals across Delhi NCR is one of the highest-stakes decisions a family faces. When rushed angrily or planned blindly, inter-hospital transfers frequently run into empty-bed rejections, snapped tubing, dead oxygen cylinders, and missing medication sheets.</p>
 
 <div class="callout callout-info">
-  <strong>Rule #1 before leaving the ward:</strong> Never untie a single monitor lead until the receiving hospital emergency/ICU desk confirms a reserved bed cleanly AND our matching <a href="<?= link_to('hospital-transfer') ?>">ICU / Ventilator Ambulance</a> sits stocked at the hospital ramp. Coordinate smoothly on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.
+  <strong>Rule #1 before leaving the ward:</strong> Never untie a single monitor lead until the receiving hospital emergency/ICU desk confirms a reserved bed cleanly AND our matching <a href="<?= link_to('hospital-transfer') ?>">ICU / Ventilator Ambulance</a> sits stocked at the hospital ramp. Coordinate smoothly on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.
 </div>
 
 <h2 id="phase-1-confirm">Phase 1: Confirm the Receiving Bed &amp; Team First</h2>
@@ -55,7 +55,7 @@ require __DIR__ . '/_inc/post-top.php';
 </ul>
 
 <h2 id="phase-2-ambulance">Phase 2: Match Ambulance Capability 1:1 With Bedside Equipment</h2>
-<p>Look right beside the ICU bed and count every wire and machine running on your patient — every life-support device must transfer cleanly without interruption inside the ambulance. Review <a href="<?= post_url('when-patient-needs-ventilator-ambulance-vs-icu') ?>">Ventilator vs ICU Ambulance guidelines</a> and send a clear photo of monitors when calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>:</p>
+<p>Look right beside the ICU bed and count every wire and machine running on your patient — every life-support device must transfer cleanly without interruption inside the ambulance. Review <a href="<?= post_url('when-patient-needs-ventilator-ambulance-vs-icu') ?>">Ventilator vs ICU Ambulance guidelines</a> and send a clear photo of monitors when calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>:</p>
 <ol>
   <li><strong>Airway &amp; Breathing:</strong> ET Tube / Tracheostomy / BiPAP mask / High-Flow O2 &rarr; verify portable transport ventilator modes &amp; spare jumbo O2 cylinders!</li>
   <li><strong>Heart &amp; Infusion Drips:</strong> Noradrenaline, Dopamine, Dobutamine, Nitroglycerin, Insulin, or Sedation infusions &rarr; match exact count of battery-charged syringe infusion pumps!</li>
@@ -90,6 +90,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Read our complete vehicle comparison in <a href="<?= post_url('bls-vs-als-vs-icu-ambulance') ?>">BLS vs ALS vs ICU Ambulance</a> and coordinate transparent bed-to-bed <a href="<?= link_to('hospital-transfer') ?>">hospital transfers</a> smoothly across Delhi NCR on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Read our complete vehicle comparison in <a href="<?= post_url('bls-vs-als-vs-icu-ambulance') ?>">BLS vs ALS vs ICU Ambulance</a> and coordinate transparent bed-to-bed <a href="<?= link_to('hospital-transfer') ?>">hospital transfers</a> smoothly across Delhi NCR on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

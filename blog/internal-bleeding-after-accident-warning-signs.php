@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>"There isn't even a scratch on him — he walked straight out of the car!" Families across India say this every day after seemingly mild bumper collisions, scooter skids, or staircase slips. Six hours later, that same person turns icy pale, collapses in the washroom, and requires emergency blood transfusions. Hidden internal bleeding rarely announces itself at minute one; instead, it leaks silently into body cavities until circulation fails.</p>
 
 <div class="callout callout-danger">
-  <strong>Do not judge severity by skin scratches alone:</strong> If anyone involved in a crash, fall from height, or heavy blow shows growing belly tightness, dizziness when sitting up, cold sweat, or racing heartbeat, keep them lying flat and call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS/ICU ambulance</a>.
+  <strong>Do not judge severity by skin scratches alone:</strong> If anyone involved in a crash, fall from height, or heavy blow shows growing belly tightness, dizziness when sitting up, cold sweat, or racing heartbeat, keep them lying flat and call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS/ICU ambulance</a>.
 </div>
 
 <h2 id="where-blood-hides">Where Large Amounts of Blood Can Hide Unseen</h2>
@@ -91,6 +91,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Pair this guide with our <a href="<?= post_url('road-accident-first-aid') ?>">road accident checklist</a> and <a href="<?= post_url('head-injury-first-aid') ?>">head injury red-flag signs</a> so families know exactly when emergency hospital imaging (eFAST ultrasound / CT scan) can save a loved one's life. Need rapid pickup anywhere in Delhi NCR? Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Pair this guide with our <a href="<?= post_url('road-accident-first-aid') ?>">road accident checklist</a> and <a href="<?= post_url('head-injury-first-aid') ?>">head injury red-flag signs</a> so families know exactly when emergency hospital imaging (eFAST ultrasound / CT scan) can save a loved one's life. Need rapid pickup anywhere in Delhi NCR? Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

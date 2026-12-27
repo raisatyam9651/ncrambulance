@@ -72,7 +72,7 @@ function splitTitle(title) {
   return [title, ''];
 }
 
-function featuredHtml({ title, category, color, iconName }) {
+function featuredHtml({ title, category, color, iconName, checklist }) {
   const [main, sub] = splitTitle(title);
   const fs = main.length <= 16 ? 76 : main.length <= 26 ? 66 : main.length <= 36 ? 58 : main.length <= 48 ? 50 : 44;
   return `<!doctype html><html><head><meta charset="utf-8">${FONTS}<style>
@@ -114,7 +114,7 @@ h1{margin-top:18px;font-weight:900;font-size:${fs}px;line-height:1.02;text-wrap:
   <div class="ring"></div>
   <div class="circle">${icon(iconName, 168, 1.6)}</div>
   <div class="chip c1"><span>${icon('list-checks', 18, 2.4)}</span>Step-by-step</div>
-  <div class="chip c2"><span>${icon('clock', 18, 2.4)}</span>Until help arrives</div>
+  <div class="chip c2"><span>${icon('clock', 18, 2.4)}</span>${checklist ? 'Save &amp; share' : 'Until help arrives'}</div>
   <svg class="ecg" viewBox="0 0 530 70" fill="none"><path d="M0 40 H190 L210 40 L226 12 L246 62 L262 4 L280 58 L294 40 H530" stroke="${color}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/></svg>
 </div>
 </body></html>`;
@@ -156,7 +156,7 @@ h1{margin-top:18px;font-size:62px;font-weight:900;letter-spacing:-.04em;line-hei
   <div class="brand"><div class="logo">${AMB}</div><div><div class="bn">${esc(BRAND)}</div><div class="bs">First Aid Guide · Save &amp; Share</div></div></div>
   <div class="pill">${esc(post.category_name)}</div>
   <h1>${esc(post.steps_title || main)}</h1>
-  <div class="lead">What to do until the ambulance arrives</div>
+  <div class="lead">${post.steps_eyebrow ? 'A checklist for families' : 'What to do until the ambulance arrives'}</div>
 </div>
 <div class="body" id="body">
   ${steps.map((s, i) => `<div class="step"><div class="num">${i + 1}</div><div class="txt">${esc(s)}</div></div>`).join('')}
@@ -199,7 +199,7 @@ for (const post of data.posts) {
   if (only.length && !only.includes(post.slug)) continue;
   const base = join(outDir, post.slug);
   if (!force && !only.length && existsSync(`${base}.jpg`) && existsSync(`${base}-steps.jpg`)) continue;
-  await render(page, featuredHtml({ title: post.title, category: post.category_name, color: post.color, iconName: post.icon || 'siren' }), 1200, 630, base);
+  await render(page, featuredHtml({ title: post.title, category: post.category_name, color: post.color, iconName: post.icon || 'siren', checklist: !!post.steps_eyebrow }), 1200, 630, base);
   await render(page, stepsHtml(post), 1080, 1350, `${base}-steps`, true);
   made++;
   console.log('✓', post.slug);

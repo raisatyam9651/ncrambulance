@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Over the last few years, sudden cardiac collapse on gym treadmills, wedding dance floors, badminton courts, and living room sofas has shocked families across India. In almost every tragic video or home story, the pattern repeats painfully: onlookers rush to lift the limp person upright onto a sofa, slap their cheeks, fetch water, or carry them straight down four flights of stairs in arms — wasting the exact 4-minute oxygen window when Hands-Only CPR keeps the brain alive.</p>
 
 <div class="callout callout-danger">
-  <strong>Unresponsive + not breathing normally = Cardiac Arrest until proven otherwise:</strong> Every minute without chest compressions cuts survival by ~10%. Start Hands-Only CPR on a hard flat surface immediately while someone dials <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for a <a href="<?= link_to('cardiac') ?>">Cardiac / ALS ambulance</a> and hunts for any nearby AED.
+  <strong>Unresponsive + not breathing normally = Cardiac Arrest until proven otherwise:</strong> Every minute without chest compressions cuts survival by ~10%. Start Hands-Only CPR on a hard flat surface immediately while someone dials <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for a <a href="<?= link_to('cardiac') ?>">Cardiac / ALS ambulance</a> and hunts for any nearby AED.
 </div>
 
 <h2 id="heart-attack-vs-arrest">Plumbing vs Electricity: Why Both Are Different (And Linked)</h2>
@@ -85,6 +85,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Even if the gym or family doesn't hold an AED on site, uninterrupted bystander Hands-Only CPR doubles or triples survival odds until our <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('cardiac') ?>">cardiac ambulance</a> arrives carrying a defibrillator, bag-valve oxygen mask, and resuscitation team. Keep <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> on speed dial.</p>
+<p>Even if the gym or family doesn't hold an AED on site, uninterrupted bystander Hands-Only CPR doubles or triples survival odds until our <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('cardiac') ?>">cardiac ambulance</a> arrives carrying a defibrillator, bag-valve oxygen mask, and resuscitation team. Keep <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> on speed dial.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

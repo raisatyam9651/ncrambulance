@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Vehicle rollovers on highways, car-under-truck rear-end collisions, factory press mishaps, and boundary wall collapses often leave a victim pinned under heavy metal or concrete. In that frantic moment, the instinct of bystanders is to gather twenty people, lift the beam or car bumper immediately, and drag the person out. Yet medical science teaches a counterintuitive truth: when a heavy weight compresses a limb for a long time, <strong>rushing the final release without medical IV support can be fatal</strong>.</p>
 
 <div class="callout callout-danger">
-  <strong>Important rescue timing distinction:</strong> Chest pressure stopping breathing must be lifted at once. But if an arm or leg has been crushed under heavy weight for <strong>more than 15 minutes</strong>, alert <strong>112</strong> and our <a href="<?= link_to('icu') ?>">ICU ambulance</a> (<a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>) so paramedics can start IV fluids <em>before</em> the final weight is removed.
+  <strong>Important rescue timing distinction:</strong> Chest pressure stopping breathing must be lifted at once. But if an arm or leg has been crushed under heavy weight for <strong>more than 15 minutes</strong>, alert <strong>112</strong> and our <a href="<?= link_to('icu') ?>">ICU ambulance</a> (<a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>) so paramedics can start IV fluids <em>before</em> the final weight is removed.
 </div>
 
 <h2 id="crush-syndrome">What Is Crush Syndrome &amp; Why Timing Matters</h2>
@@ -93,6 +93,6 @@ require __DIR__ . '/_inc/post-top.php';
 </div>
 
 <h2 id="trauma-hospital">Getting to the Right Hospital Matters</h2>
-<p>Severe crush injuries require more than bandages at a small local clinic — they need rapid trauma resuscitation, blood potassium monitoring, IV fluid diuresis, and occasionally emergency orthopaedic decompression (fasciotomy) within the <a href="<?= post_url('golden-hour-emergency') ?>">golden hour</a>. Calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> ensures an ambulance equipped for critical monitoring takes the victim directly to a major trauma centre or tertiary hospital emergency bay.</p>
+<p>Severe crush injuries require more than bandages at a small local clinic — they need rapid trauma resuscitation, blood potassium monitoring, IV fluid diuresis, and occasionally emergency orthopaedic decompression (fasciotomy) within the <a href="<?= post_url('golden-hour-emergency') ?>">golden hour</a>. Calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> ensures an ambulance equipped for critical monitoring takes the victim directly to a major trauma centre or tertiary hospital emergency bay.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

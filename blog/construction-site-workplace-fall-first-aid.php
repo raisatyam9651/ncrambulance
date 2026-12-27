@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Falls from bamboo scaffolding, unguarded roof edges, unfinished elevator shafts, warehouse mezzanine ladders, and factory overhead cranes account for a high share of severe workplace trauma across NCR and Indian cities. What determines whether a worker walks again six months later is rarely just the height of the fall — it is <strong>how coworkers move or protect the spine during the first 10 minutes</strong> on site.</p>
 
 <div class="callout callout-danger">
-  <strong>Stop everyone from lifting the worker right away:</strong> Lifting a fallen person by arms and knees into an auto, Bolero camper, or car folds a broken spine cleanly in half. Keep them completely still on the ground, tell someone to meet the ambulance at the site gate, and call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately.
+  <strong>Stop everyone from lifting the worker right away:</strong> Lifting a fallen person by arms and knees into an auto, Bolero camper, or car folds a broken spine cleanly in half. Keep them completely still on the ground, tell someone to meet the ambulance at the site gate, and call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately.
 </div>
 
 <h2 id="overhead-hazards">1. Secure Overhead Site Danger First</h2>
@@ -72,7 +72,7 @@ require __DIR__ . '/_inc/post-top.php';
   <div class="do">
     <h3>Fastest Site Rescue</h3>
     <ul>
-      <li>Drop an exact WhatsApp live pin immediately after calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
+      <li>Drop an exact WhatsApp live pin immediately after calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
       <li>Post one worker wearing a bright safety vest at the main road turn to wave the siren vehicle inside.</li>
       <li>Clear pallets, tractor trolleys, and rebar stacks blocking the internal dirt road.</li>
       <li>Keep the injured worker covered lightly against winter chill or noon cement heat.</li>
@@ -88,6 +88,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Because falls from height also frequently trigger unseen internal bleeding in the pelvis, liver, or ribs, review our guides on <a href="<?= post_url('internal-bleeding-after-accident-warning-signs') ?>">internal bleeding signs</a> and <a href="<?= post_url('spinal-injury-first-aid') ?>">full spinal immobilisation steps</a>. Always request an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a> on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Because falls from height also frequently trigger unseen internal bleeding in the pelvis, liver, or ribs, review our guides on <a href="<?= post_url('internal-bleeding-after-accident-warning-signs') ?>">internal bleeding signs</a> and <a href="<?= post_url('spinal-injury-first-aid') ?>">full spinal immobilisation steps</a>. Always request an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a> on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

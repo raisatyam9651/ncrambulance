@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Drivers hitting steering wheels, two-wheeler riders striking handles or road dividers, and passengers thrown sideways during high-speed impacts frequently sustain heavy chest trauma. While broken collarbone or forearm bones scream obvious pain, broken ribs and chest bruising carry a far more dangerous risk: the organs directly underneath — lungs, major blood vessels, and the heart — can rapidly lose oxygen efficiency.</p>
 
 <div class="callout callout-danger">
-  <strong>Urgent breathing danger:</strong> If an accident patient is gasping for short breaths, coughing pink frothy sputum, turning bluish around lips, or showing one side of the chest rising unevenly, call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately and specify <strong>"serious chest trauma — send ICU/oxygen ambulance"</strong>.
+  <strong>Urgent breathing danger:</strong> If an accident patient is gasping for short breaths, coughing pink frothy sputum, turning bluish around lips, or showing one side of the chest rising unevenly, call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately and specify <strong>"serious chest trauma — send ICU/oxygen ambulance"</strong>.
 </div>
 
 <h2 id="three-hidden-dangers">3 Life-Threatening Chest Conditions Behind Rib Pain</h2>
@@ -93,6 +93,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Pair chest trauma care with <a href="<?= post_url('sudden-breathlessness-first-aid') ?>">emergency breathlessness checks</a> and <a href="<?= post_url('road-accident-first-aid') ?>">highway crash safety protocols</a>. Our dispatch team on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> can route <a href="<?= link_to('ventilator') ?>">ventilator</a> and <a href="<?= link_to('icu') ?>">ICU ambulances</a> across all Delhi NCR sectors round the clock.</p>
+<p>Pair chest trauma care with <a href="<?= post_url('sudden-breathlessness-first-aid') ?>">emergency breathlessness checks</a> and <a href="<?= post_url('road-accident-first-aid') ?>">highway crash safety protocols</a>. Our dispatch team on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> can route <a href="<?= link_to('ventilator') ?>">ventilator</a> and <a href="<?= link_to('icu') ?>">ICU ambulances</a> across all Delhi NCR sectors round the clock.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

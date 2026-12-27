@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Every North Indian summer, intense May–June heatwaves and monsoon gastroenteritis outbreaks send thousands of children, outdoor workers, and elderly adults into rapid fluid collapse. Most moderate cases recover smoothly at home sipping clean WHO Oral Rehydration Solution (ORS). The danger starts when vomiting keeps returning every sip cleanly, or diarrhoea outpaces drinking silently until <strong>hypovolemic shock</strong> shuts kidneys and brain perfusion down.</p>
 
 <div class="callout callout-danger">
-  <strong>Stop home waiting right here:</strong> If a child or adult passes <strong>zero urine for 8+ hours</strong>, vomits back every tiny spoon of ORS repeatedly, develops sunken eyes and extreme sluggishness/confusion, or feels dizzy fainting upon sitting up, call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('icu') ?>">ICU ambulance</a>!
+  <strong>Stop home waiting right here:</strong> If a child or adult passes <strong>zero urine for 8+ hours</strong>, vomits back every tiny spoon of ORS repeatedly, develops sunken eyes and extreme sluggishness/confusion, or feels dizzy fainting upon sitting up, call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> / <a href="<?= link_to('icu') ?>">ICU ambulance</a>!
 </div>
 
 <h2 id="shock-checklist">6 Unmistakable Red Flags That Oral Fluids Failed</h2>
@@ -86,6 +86,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Because dehydration shock frequently rides alongside summer heatwaves (<a href="<?= post_url('heat-stroke-first-aid') ?>">heat stroke guide</a>) or fragile senior illness, reach our emergency coordination desk anytime via <a href="<?= post_url('how-to-call-ambulance-delhi-ncr') ?>">our Delhi NCR dispatch checklist</a> or by calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> directly.</p>
+<p>Because dehydration shock frequently rides alongside summer heatwaves (<a href="<?= post_url('heat-stroke-first-aid') ?>">heat stroke guide</a>) or fragile senior illness, reach our emergency coordination desk anytime via <a href="<?= post_url('how-to-call-ambulance-delhi-ncr') ?>">our Delhi NCR dispatch checklist</a> or by calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> directly.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

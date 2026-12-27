@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Dense North Indian winter fog pile-ups, highway sleeper-bus rollovers, and multi-car weekend expressway collisions create overwhelming chaos in seconds. Eight or ten passengers sit along broken glass and twisted bumpers — some shouting violently for help over a fractured wrist while three others lie limp inside wrecked cabins quietly losing consciousness. Without simple triage discipline, bystanders lose lives needlessly.</p>
 
 <div class="callout callout-danger">
-  <strong>First phone call rule for pile-ups:</strong> Tell <strong>112</strong> and our dispatch desk (<a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>) the <strong>exact highway km/pillar landmark AND number of critical victims</strong> before starting care, so multiple ambulances (<a href="<?= link_to('als') ?>">ALS</a> + <a href="<?= link_to('bls') ?>">BLS</a>) roll together right away.
+  <strong>First phone call rule for pile-ups:</strong> Tell <strong>112</strong> and our dispatch desk (<a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>) the <strong>exact highway km/pillar landmark AND number of critical victims</strong> before starting care, so multiple ambulances (<a href="<?= link_to('als') ?>">ALS</a> + <a href="<?= link_to('bls') ?>">BLS</a>) roll together right away.
 </div>
 
 <h2 id="fog-safety">Step 1: Prevent Crash #2 From Hitting Rescuers</h2>
@@ -92,6 +92,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Understand why the first 60 minutes determine trauma survival in our <a href="<?= post_url('golden-hour-emergency') ?>">Golden Hour guide</a> and keep our emergency number <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> saved under ICE ("In Case of Emergency") on your phone.</p>
+<p>Understand why the first 60 minutes determine trauma survival in our <a href="<?= post_url('golden-hour-emergency') ?>">Golden Hour guide</a> and keep our emergency number <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> saved under ICE ("In Case of Emergency") on your phone.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

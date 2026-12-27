@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Almost every Indian household with ageing parents now owns a digital arm blood-pressure cuff. Seeing numbers suddenly flash <strong>185/115</strong> or <strong>205/120</strong> on the screen sparks instant panic at midnight — pushing relatives to swallow double tablet doses, put wet towels on foreheads, or wait trembling till morning clinic hours. Knowing when sky-high BP becomes an acute <strong>Hypertensive Emergency</strong> protects brains, hearts, and kidneys cleanly.</p>
 
 <div class="callout callout-danger">
-  <strong>Red-line emergency trigger:</strong> If home BP reads <strong>180/120 mmHg or above</strong> AND the person has <em>any</em> symptom — headache, chest pressure, breathlessness, numbness, vision blurring, or confusion — skip driving clinics and call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for a monitored <a href="<?= link_to('cardiac') ?>">Cardiac</a> or <a href="<?= link_to('als') ?>">ALS ambulance</a>.
+  <strong>Red-line emergency trigger:</strong> If home BP reads <strong>180/120 mmHg or above</strong> AND the person has <em>any</em> symptom — headache, chest pressure, breathlessness, numbness, vision blurring, or confusion — skip driving clinics and call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for a monitored <a href="<?= link_to('cardiac') ?>">Cardiac</a> or <a href="<?= link_to('als') ?>">ALS ambulance</a>.
 </div>
 
 <h2 id="urgency-vs-emergency">Hypertensive Urgency vs Emergency: The Critical Difference</h2>
@@ -85,6 +85,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Read our detailed guides on <a href="<?= post_url('stroke-first-aid-be-fast') ?>">BE-FAST stroke signs</a>, <a href="<?= post_url('chest-pain-heart-attack-or-gas') ?>">telling heart chest pain apart from gas</a>, and <a href="<?= post_url('sudden-brain-haemorrhage-worst-headache-emergency') ?>">sudden brain haemorrhage warnings</a>. Always keep <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> accessible on home phones for 24/7 ambulance backup across Delhi NCR.</p>
+<p>Read our detailed guides on <a href="<?= post_url('stroke-first-aid-be-fast') ?>">BE-FAST stroke signs</a>, <a href="<?= post_url('chest-pain-heart-attack-or-gas') ?>">telling heart chest pain apart from gas</a>, and <a href="<?= post_url('sudden-brain-haemorrhage-worst-headache-emergency') ?>">sudden brain haemorrhage warnings</a>. Always keep <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> accessible on home phones for 24/7 ambulance backup across Delhi NCR.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Families managing known epilepsy get used to short 90-second fits where the patient wakes up tired ten minutes later. That routine familiarity creates a lethal trap: when a seizure refuses to stop at minute three, four, and five — or keeps restarting every few minutes without the patient waking between bouts — families wait far too long expecting it to finish on its own.</p>
 
 <div class="callout callout-danger">
-  <strong>Status Epilepticus Medical Alert:</strong> Any continuous convulsion lasting <strong>more than 5 minutes</strong> — or <strong>two or more fits without full waking in between</strong> — is a full neurological emergency requiring IV/airway stabilization right now. Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
+  <strong>Status Epilepticus Medical Alert:</strong> Any continuous convulsion lasting <strong>more than 5 minutes</strong> — or <strong>two or more fits without full waking in between</strong> — is a full neurological emergency requiring IV/airway stabilization right now. Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>.
 </div>
 
 <h2 id="why-5-mins">Why 5 Minutes Changes Everything in the Brain</h2>
@@ -59,7 +59,7 @@ require __DIR__ . '/_inc/post-top.php';
 <ol>
   <li><strong>Minute 0–1 (Check Time &amp; Protect Body):</strong> Never guess elapsed seconds! Look straight at your mobile clock when shaking starts. Cushion the back of the head onto folded clothing/pillow, loosen tight collars or neckties, take off spectacles, and push hard wooden chairs or glass tables well clear.</li>
   <li><strong>Minute 1–3 (Airway Side Turn &amp; Observation):</strong> As stiffness permits safely without wrenching arms, turn the victim gently onto their <strong>left or right side</strong> so foam, drool, and saliva drain forward onto the floor instead of choking the windpipe. Check out our standard <a href="<?= post_url('seizure-first-aid') ?>">seizure first aid checklist</a>.</li>
-  <li><strong>At Minute 5 — Call Emergency Dispatch Immediately:</strong> If active jerking reaches 5:00 on your watch — OR if a <em>first-ever</em> adult seizure occurs, pregnancy exists, water drowning/head injury happened, or a second seizure triggers before waking up — call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately! Note clearly to the dispatcher: <em>"Continuous seizures past 5 minutes / unconscious — send ALS/ICU ambulance with oxygen &amp; suction."</em></li>
+  <li><strong>At Minute 5 — Call Emergency Dispatch Immediately:</strong> If active jerking reaches 5:00 on your watch — OR if a <em>first-ever</em> adult seizure occurs, pregnancy exists, water drowning/head injury happened, or a second seizure triggers before waking up — call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately! Note clearly to the dispatcher: <em>"Continuous seizures past 5 minutes / unconscious — send ALS/ICU ambulance with oxygen &amp; suction."</em></li>
   <li><strong>Rescue spray ONLY if prescribed beforehand:</strong> Many Indian neurologists prescribe emergency Midazolam nasal spray for known epilepsy patients having prolonged >5-min fits. Administer the pre-prescribed puffs cleanly into nostrils strictly per the patient's own neurologist instructions — never inject or pour unprescribed drops orally while unconscious.</li>
 </ol>
 
@@ -85,6 +85,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Read also our paediatric guide on <a href="<?= post_url('febrile-seizure-child-high-fever') ?>">children’s fever seizures</a> and <a href="<?= post_url('unconscious-person-first-aid') ?>">recovery position care</a>. Keep <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> saved so oxygen and critical emergency care roll fast before irreversible exhaustion sets in.</p>
+<p>Read also our paediatric guide on <a href="<?= post_url('febrile-seizure-child-high-fever') ?>">children’s fever seizures</a> and <a href="<?= post_url('unconscious-person-first-aid') ?>">recovery position care</a>. Keep <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> saved so oxygen and critical emergency care roll fast before irreversible exhaustion sets in.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

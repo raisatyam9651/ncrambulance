@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Within seconds of a motorcycle or scooter crash on an Indian city road or highway, well-meaning bystanders almost always do one thing first: try to yank the rider's helmet off "to let them breathe" or "to splash water on their face". Unfortunately, pulling off a snug full-face helmet without trained stabilisation is one of the fastest ways to turn a recoverable neck fracture into permanent paralysis.</p>
 
 <div class="callout callout-danger">
-  <strong>The golden rule on helmets:</strong> If the rider is awake or unconscious <em>and breathing normally</em>, <strong>leave the helmet ON</strong>. Flip up the visor for air, support the neck, control visible bleeding, and wait for paramedics. Call <strong>112</strong> or our 24/7 dispatch on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately.
+  <strong>The golden rule on helmets:</strong> If the rider is awake or unconscious <em>and breathing normally</em>, <strong>leave the helmet ON</strong>. Flip up the visor for air, support the neck, control visible bleeding, and wait for paramedics. Call <strong>112</strong> or our 24/7 dispatch on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately.
 </div>
 
 <h2 id="why-helmet-stays">Why Keeping the Helmet On Usually Saves Lives</h2>
@@ -100,7 +100,7 @@ require __DIR__ . '/_inc/post-top.php';
 
 <h2 id="moving-rider">When Can You Move the Victim Before the Ambulance Arrives?</h2>
 <p>Wait on the tarmac whenever possible — traffic can be diverted around one lane for 10–15 minutes safely. Only move the victim before emergency medical staff arrive if there is an unavoidable immediate threat: leaking fuel catching fire, high-tension electric wires touching the bike, or blind curve traffic on a foggy highway that cannot be stopped.</p>
-<p>If moving is unavoidable, recruit 3 to 4 people so one person does nothing except hold the helmeted head straight in line with the chest while the others lift shoulders, hips, and legs together like a single wooden plank ("log move"). Read our full <a href="<?= post_url('spinal-injury-first-aid') ?>">spinal injury immobilisation guide</a> and <a href="<?= post_url('good-samaritan-law-india') ?>">Indian Good Samaritan legal protections</a> so fear of police questioning never holds you back from calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>If moving is unavoidable, recruit 3 to 4 people so one person does nothing except hold the helmeted head straight in line with the chest while the others lift shoulders, hips, and legs together like a single wooden plank ("log move"). Read our full <a href="<?= post_url('spinal-injury-first-aid') ?>">spinal injury immobilisation guide</a> and <a href="<?= post_url('good-samaritan-law-india') ?>">Indian Good Samaritan legal protections</a> so fear of police questioning never holds you back from calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <div class="callout callout-tip">
   <strong>Quick details for the ambulance dispatcher:</strong> Share your nearest metro pillar, flyover, or petrol pump landmark, state that it is a two-wheeler crash, say clearly whether the rider is conscious/breathing and bleeding heavily, and ask for a spine-board equipped ambulance.

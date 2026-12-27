@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>When a loved one needs urgent transfer from a smaller nursing home to a tertiary referral centre — or between city ICUs across Delhi NCR — families hear hospital doctors say one crucial phrase: <em>"Don't take a normal ambulance; get a Ventilator / ICU shift."</em> Under panic, many relatives simply call around hunting for the cheapest "ICU ambulance" without realising that <strong>a basic oxygen monitor van is completely unsafe for a ventilator-dependent patient</strong>.</p>
 
 <div class="callout callout-info">
-  <strong>Clarify exact support before dispatch:</strong> When calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>, tell our medical desk cleanly whether the patient is (1) on an <strong>ET breathing tube / Tracheostomy ventilator</strong>, (2) on a tight <strong>BiPAP mask</strong>, or (3) unstable needing a <strong>Ventilator-ready ICU crew</strong> just in case breathing crashes en route!
+  <strong>Clarify exact support before dispatch:</strong> When calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>, tell our medical desk cleanly whether the patient is (1) on an <strong>ET breathing tube / Tracheostomy ventilator</strong>, (2) on a tight <strong>BiPAP mask</strong>, or (3) unstable needing a <strong>Ventilator-ready ICU crew</strong> just in case breathing crashes en route!
 </div>
 
 <h2 id="icu-vs-ventilator">ICU Ambulance vs Ventilator Ambulance: What Actually Changes?</h2>
@@ -72,7 +72,7 @@ require __DIR__ . '/_inc/post-top.php';
     <h3>Speeds Safe Bed-to-Bed Setup</h3>
     <ul>
       <li>Confirm <strong>Receiving ICU Bed Availability</strong> FIRST at the destination hospital so the ventilator team doesn't wait stranded in emergency parking!</li>
-      <li>WhatsApp a clear photo of the bedside <strong>Ventilator screen (FiO2, PEEP, Mode) + Syringe Pump labels</strong> right after calling <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
+      <li>WhatsApp a clear photo of the bedside <strong>Ventilator screen (FiO2, PEEP, Mode) + Syringe Pump labels</strong> right after calling <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</li>
       <li>Inform security and clear hospital stretchers/service lifts ahead of arrival (<a href="<?= post_url('before-ambulance-arrives-checklist') ?>">pre-arrival checklist</a>).</li>
     </ul>
   </div>
@@ -86,6 +86,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Next in this series: follow our full checklist for <a href="<?= post_url('bls-vs-als-vs-icu-ambulance') ?>">understanding BLS vs ALS vs ICU ambulances</a> and coordinate hassle-free <a href="<?= link_to('hospital-transfer') ?>">hospital-to-hospital shifting</a> safely with <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Next in this series: follow our full checklist for <a href="<?= post_url('bls-vs-als-vs-icu-ambulance') ?>">understanding BLS vs ALS vs ICU ambulances</a> and coordinate hassle-free <a href="<?= link_to('hospital-transfer') ?>">hospital-to-hospital shifting</a> safely with <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

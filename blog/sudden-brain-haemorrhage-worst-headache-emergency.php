@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Every family handles ordinary headaches with balm, tea, or an off-the-shelf tablet. Yet certain sudden headaches represent bleeding straight inside the tight cranial skull vault — from either a burst brain aneurysm (subarachnoid haemorrhage) or ruptured deep artery due to high blood pressure (intracerebral haemorrhage). Recognising that <strong>splitting thunderclap quality</strong> separates prompt neurosurgical survival from fatal delay.</p>
 
 <div class="callout callout-danger">
-  <strong>CRITICAL WARNING — Zero Aspirin / Painkillers:</strong> Never hand over aspirin, Disprin, combiflam, or ibuprofen when someone screams of the <em>"worst sudden headache of my life"</em>. Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for an <a href="<?= link_to('icu') ?>">ICU ambulance</a> straight to a 24/7 CT &amp; Neurosurgical hospital.
+  <strong>CRITICAL WARNING — Zero Aspirin / Painkillers:</strong> Never hand over aspirin, Disprin, combiflam, or ibuprofen when someone screams of the <em>"worst sudden headache of my life"</em>. Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for an <a href="<?= link_to('icu') ?>">ICU ambulance</a> straight to a 24/7 CT &amp; Neurosurgical hospital.
 </div>
 
 <h2 id="warning-symptoms">6 Signs Pointing Straight Toward a Brain Haemorrhage</h2>
@@ -89,6 +89,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Read our companion neuro-emergency guides on <a href="<?= post_url('stroke-first-aid-be-fast') ?>">BE-FAST stroke check</a>, <a href="<?= post_url('head-injury-first-aid') ?>">delayed trauma head injury warnings</a>, and <a href="<?= post_url('unconscious-person-first-aid') ?>">safe recovery positioning</a>. Reach our 24/7 dispatch desk on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Read our companion neuro-emergency guides on <a href="<?= post_url('stroke-first-aid-be-fast') ?>">BE-FAST stroke check</a>, <a href="<?= post_url('head-injury-first-aid') ?>">delayed trauma head injury warnings</a>, and <a href="<?= post_url('unconscious-person-first-aid') ?>">safe recovery positioning</a>. Reach our 24/7 dispatch desk on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Hostel parties, weddings, weekend house gatherings, and stressful nights mixing sleeping tablets or painkillers with alcohol share one common tragedy: a young adult drinks too much or swallows excess sedatives, slumps asleep on a bed, and friends chuckle cleanly, toss a blanket over them, and leave the room saying, <em>"Let him sleep it off till morning."</em> By 7:00 AM, silent respiratory arrest or vomit inhalation has already claimed a life.</p>
 
 <div class="callout callout-danger">
-  <strong>CRITICAL life-saving warning:</strong> Never leave someone who cannot be easily woken alone to "sleep off" alcohol or pills. Check breathing rate closely! Slow breaths (<strong>under 8 breaths/minute</strong>), pauses >10s, clammy bluish skin, choking snores, or inability to respond demand an immediate call to <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>!
+  <strong>CRITICAL life-saving warning:</strong> Never leave someone who cannot be easily woken alone to "sleep off" alcohol or pills. Check breathing rate closely! Slow breaths (<strong>under 8 breaths/minute</strong>), pauses >10s, clammy bluish skin, choking snores, or inability to respond demand an immediate call to <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for an <a href="<?= link_to('als') ?>">ALS</a> or <a href="<?= link_to('icu') ?>">ICU ambulance</a>!
 </div>
 
 <h2 id="fatal-signs">CUPS Check: 5 Danger Signs of Acute Poisoning or Overdose</h2>
@@ -87,6 +87,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>If an emergency involves accidental household poisoning (<a href="<?= post_url('poisoning-first-aid') ?>">acute poisoning checklist</a>) or unresponsive airway collapse (<a href="<?= post_url('unconscious-person-first-aid') ?>">unconscious care</a>), stay calmly by their side keeping them on their side until our ambulance crew reaches you on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>If an emergency involves accidental household poisoning (<a href="<?= post_url('poisoning-first-aid') ?>">acute poisoning checklist</a>) or unresponsive airway collapse (<a href="<?= post_url('unconscious-person-first-aid') ?>">unconscious care</a>), stay calmly by their side keeping them on their side until our ambulance crew reaches you on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

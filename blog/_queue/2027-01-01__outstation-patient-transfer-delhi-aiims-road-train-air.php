@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>Every week, thousands of families across North and East India face one urgent journey: shifting a critically unwell father, mother, or child safely to specialist institutes in the capital — above all <strong>AIIMS New Delhi</strong>, AIIMS JPNATC Trauma Centre, RML, Safdarjung, or major tertiary hospitals across Delhi NCR. Choosing blindly between a highway ICU ambulance, an overnight express train, or an expensive charter plane leads to preventable transit stress, unexpected medical pauses, and wasted hours.</p>
 
 <div class="callout callout-info">
-  <strong>Dedicated outstation AIIMS corridor support:</strong> Explore our inter-city route networks covering <a href="/ambulance/">AIIMS Delhi Transfers</a>, <a href="/ambulance/uttar-pradesh/">Uttar Pradesh to AIIMS</a>, <a href="/ambulance/bihar/">Bihar to AIIMS</a>, and <a href="/ambulance/jharkhand/">Jharkhand to AIIMS</a> — or call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> 24/7 for honest mode guidance and instant ground ICU dispatch.
+  <strong>Dedicated outstation AIIMS corridor support:</strong> Explore our inter-city route networks covering <a href="/ambulance/">AIIMS Delhi Transfers</a>, <a href="/ambulance/uttar-pradesh/">Uttar Pradesh to AIIMS</a>, <a href="/ambulance/bihar/">Bihar to AIIMS</a>, and <a href="/ambulance/jharkhand/">Jharkhand to AIIMS</a> — or call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> 24/7 for honest mode guidance and instant ground ICU dispatch.
 </div>
 
 <h2 id="comparing-modes">1. Road ICU vs Train vs Air Ambulance — Honest Comparison</h2>
@@ -92,6 +92,6 @@ require __DIR__ . '/_inc/post-top.php';
 
 <?php inline_cta('Planning an Outstation Transfer or Delhi Airport/Station ICU Pickup?', 'Direct Road ICU corridors plus seamless IGI Airport & Delhi Railway Station bed-to-bed ICU support. Call ' . BLOG_PHONE . '.'); ?>
 
-<p>Read next: learn <a href="<?= post_url('air-ambulance-india-cost-process-when-needed') ?>">how bed-to-bed Air Ambulance coordination actually works in India</a> and verify <a href="<?= post_url('long-distance-oxygen-patient-highway-ambulance-transfer') ?>">safe long-distance oxygen planning</a> before scheduling transit on <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
+<p>Read next: learn <a href="<?= post_url('air-ambulance-india-cost-process-when-needed') ?>">how bed-to-bed Air Ambulance coordination actually works in India</a> and verify <a href="<?= post_url('long-distance-oxygen-patient-highway-ambulance-transfer') ?>">safe long-distance oxygen planning</a> before scheduling transit on <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a>.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

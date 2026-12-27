@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>In the numb grief immediately following a bereavement — whether inside a Delhi NCR hospital ICU, at home, or after a tragic highway crash — grieving families suddenly face confusing practical questions: <em>Where do we get the freezer box? Which doctor paper stops police trouble at state borders? When is Post-Mortem clearance legally mandatory?</em> Keeping a clear, calm checklist ensures your loved one travels home safely and respectfully for final rites.</p>
 
 <div class="callout callout-info">
-  <strong>24/7 Dignified Mortuary &amp; Freezer Box Support:</strong> We provide respectful <a href="<?= link_to('mortuary') ?>">Mortuary Ambulances &amp; Mobile Freezer Boxes</a> from home or any Delhi NCR / AIIMS hospital to local cremation grounds or hometowns across North &amp; East India (<a href="/ambulance/uttar-pradesh/">UP</a>, <a href="/ambulance/bihar/">Bihar</a>, <a href="/ambulance/jharkhand/">Jharkhand</a>, Haryana, Punjab, Uttarakhand, Rajasthan). Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> gently anytime.
+  <strong>24/7 Dignified Mortuary &amp; Freezer Box Support:</strong> We provide respectful <a href="<?= link_to('mortuary') ?>">Mortuary Ambulances &amp; Mobile Freezer Boxes</a> from home or any Delhi NCR / AIIMS hospital to local cremation grounds or hometowns across North &amp; East India (<a href="/ambulance/uttar-pradesh/">UP</a>, <a href="/ambulance/bihar/">Bihar</a>, <a href="/ambulance/jharkhand/">Jharkhand</a>, Haryana, Punjab, Uttarakhand, Rajasthan). Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> gently anytime.
 </div>
 
 <h2 id="three-scenarios">1. Paperwork Depends Completely on Where &amp; How Passing Happened</h2>
@@ -89,6 +89,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>We also support planned <a href="<?= post_url('outstation-patient-transfer-delhi-aiims-road-train-air') ?>">inter-state patient transfers</a> and <a href="<?= post_url('how-to-safely-shift-icu-ventilator-patient-between-hospitals') ?>">hospital-to-hospital shifts</a>. Reach our 24/7 helpline at <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for calm, transparent assistance whenever your family needs support.</p>
+<p>We also support planned <a href="<?= post_url('outstation-patient-transfer-delhi-aiims-road-train-air') ?>">inter-state patient transfers</a> and <a href="<?= post_url('how-to-safely-shift-icu-ventilator-patient-between-hospitals') ?>">hospital-to-hospital shifts</a>. Reach our 24/7 helpline at <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> for calm, transparent assistance whenever your family needs support.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>

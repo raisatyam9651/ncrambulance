@@ -44,7 +44,7 @@ require __DIR__ . '/_inc/post-top.php';
 <p>New parents bring their newborn home from the maternity ward carefully wrapped in blankets — only to panic terribly at 2:00 AM when the baby suddenly looks bluish around the lips after feeding, breathes frantically with ribs pulling inward, pauses breaths silently, or goes strangely limp refusing milk. With infants under 4 weeks old, reserve oxygen and sugar drop within minutes — making prompt recognition and proper <strong>neonatal transport</strong> vital.</p>
 
 <div class="callout callout-danger">
-  <strong>Red-flag newborn signs — Call <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately:</strong> Bluish tongue/lips, ribcage sucking deep under the skin on every inhale, grunting noises, flaring nostrils, pauses in breathing >15–20s, fever >100.4°F (38°C) OR very cold temperature, or floppy limp refusal to wake for feeds. Request a <strong><a href="<?= link_to('neonatal') ?>">Neonatal Incubator Ambulance</a></strong>!
+  <strong>Red-flag newborn signs — Call <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> immediately:</strong> Bluish tongue/lips, ribcage sucking deep under the skin on every inhale, grunting noises, flaring nostrils, pauses in breathing >15–20s, fever >100.4°F (38°C) OR very cold temperature, or floppy limp refusal to wake for feeds. Request a <strong><a href="<?= link_to('neonatal') ?>">Neonatal Incubator Ambulance</a></strong>!
 </div>
 
 <h2 id="recognise-distress">5 unmistakable Breathing Danger Signs in Babies</h2>
@@ -85,6 +85,6 @@ require __DIR__ . '/_inc/post-top.php';
   </div>
 </div>
 
-<p>Read also our essential guides on <a href="<?= post_url('cpr-on-child-and-baby') ?>">Child &amp; Baby CPR</a> and <a href="<?= post_url('emergency-childbirth-at-home') ?>">unplanned home childbirth safety</a>. Keep <a href="tel:<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> ready in parents' phones for 24/7 rapid <a href="<?= link_to('neonatal') ?>">NICU ambulance</a> coordination.</p>
+<p>Read also our essential guides on <a href="<?= post_url('cpr-on-child-and-baby') ?>">Child &amp; Baby CPR</a> and <a href="<?= post_url('emergency-childbirth-at-home') ?>">unplanned home childbirth safety</a>. Keep <a href="<?= BLOG_TEL ?>"><?= BLOG_PHONE ?></a> ready in parents' phones for 24/7 rapid <a href="<?= link_to('neonatal') ?>">NICU ambulance</a> coordination.</p>
 
 <?php require __DIR__ . '/_inc/post-bottom.php'; ?>
