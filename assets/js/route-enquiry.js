@@ -25,6 +25,7 @@
       'Destination: ' + val('drop'),
       'Ambulance: ' + val('type'),
       'Preferred date/time: ' + (when || 'not decided'),
+      val('trip') ? 'Trip: ' + val('trip') : '',
       val('urgency') ? 'Emergency or planned: ' + val('urgency') : '',
       hasNeeds ? 'Needs: ' + (needs.length ? needs.join(', ') : 'none ticked') : '',
       val('notes') ? 'Additional requirements: ' + val('notes') : '',
@@ -34,5 +35,16 @@
     var a = document.createElement('a');
     a.href = url; a.target = '_blank'; a.rel = 'noopener';
     document.body.appendChild(a); a.click(); a.remove();
+  });
+
+  // Links to the form can fill part of it in: data-drop="Patna, Bihar" and data-trip="home" (a radio's data-trip-id).
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[data-trip], a[data-drop]');
+    var form = a && document.querySelector('form[data-wa]');
+    if (!form) return;
+    var drop = a.getAttribute('data-drop'), trip = a.getAttribute('data-trip');
+    if (drop && form.elements.drop) form.elements.drop.value = drop;
+    var radio = trip && form.querySelector('input[data-trip-id="' + trip + '"]');
+    if (radio) radio.checked = true;
   });
 })();
