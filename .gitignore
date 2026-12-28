@@ -6,3 +6,4 @@ Thumbs.db
 # Ambulance finder (/dispatch/): driver data and the login note never go to GitHub
 private/
 dispatch/data/
+logs/
