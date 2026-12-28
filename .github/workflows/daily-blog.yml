@@ -106,6 +106,15 @@ jobs:
             exit 0
           fi
 
+          PREV_SHA="$(git rev-parse HEAD)"
           git commit -m "chore(blog): publish scheduled post(s) for ${{ steps.publish.outputs.today }} (${{ steps.publish.outputs.slugs }})"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "PREV_SHA=${PREV_SHA}" >> "$GITHUB_ENV"
+
+      - name: Notify IndexNow of published blog post(s)
+        if: steps.publish.outputs.count != '0' && inputs.dry_run != true && env.PREV_SHA != ''
+        continue-on-error: true
+        run: |
+          sleep 45
+          php scripts/indexnow-deploy.php --from="$PREV_SHA" --to=HEAD

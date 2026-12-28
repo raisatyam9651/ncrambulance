@@ -1,0 +1,93 @@
+name: IndexNow Post-Deploy Notification
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      from_sha:
+        description: 'Previous deployed commit SHA (leave empty for HEAD~1)'
+        required: false
+        default: ''
+      to_sha:
+        description: 'Current deployed commit SHA (default: HEAD)'
+        required: false
+        default: 'HEAD'
+      bulk:
+        description: 'Submit all currently public indexable URLs (one-time bulk)'
+        type: boolean
+        required: false
+        default: false
+      test_mode:
+        description: 'Dry run without sending HTTP requests to IndexNow'
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: indexnow-notify
+  cancel-in-progress: false
+
+jobs:
+  notify-indexnow:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify PHP CLI & cURL
+        run: |
+          php -v | head -n 1
+          php -m | grep -i curl
+
+      - name: Wait for Hostinger Git auto-deploy
+        if: github.event_name == 'push' && inputs.test_mode != true
+        run: sleep 45
+
+      - name: Submit changed URLs to IndexNow
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          INPUT_FROM: ${{ inputs.from_sha }}
+          INPUT_TO: ${{ inputs.to_sha }}
+          INPUT_BULK: ${{ inputs.bulk }}
+          INPUT_TEST: ${{ inputs.test_mode }}
+        run: |
+          set -euo pipefail
+          EXTRA_ARGS=()
+          if [[ "${INPUT_TEST:-false}" == "true" ]]; then
+            EXTRA_ARGS+=("--test-mode")
+          fi
+
+          if [[ "$EVENT_NAME" == "workflow_dispatch" && "${INPUT_BULK:-false}" == "true" ]]; then
+            php scripts/indexnow-deploy.php --bulk "${EXTRA_ARGS[@]}"
+            exit 0
+          fi
+
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            FROM_SHA="${INPUT_FROM:-$(git rev-parse HEAD~1)}"
+            TO_SHA="${INPUT_TO:-HEAD}"
+          else
+            FROM_SHA="${BEFORE_SHA:-}"
+            TO_SHA="${AFTER_SHA:-HEAD}"
+            if [[ -z "$FROM_SHA" || "$FROM_SHA" == "0000000000000000000000000000000000000000" ]]; then
+              FROM_SHA="$(git rev-parse "${TO_SHA}~1")"
+            fi
+          fi
+
+          echo "Comparing commits: ${FROM_SHA}..${TO_SHA}"
+          php scripts/indexnow-deploy.php --from="$FROM_SHA" --to="$TO_SHA" "${EXTRA_ARGS[@]}"
+
+      - name: Upload IndexNow log artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-log
+          path: logs/indexnow.log
+          if-no-files-found: ignore

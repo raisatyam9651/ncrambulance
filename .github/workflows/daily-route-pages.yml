@@ -88,9 +88,19 @@ jobs:
             echo "Nothing staged to commit."
             exit 0
           fi
+          PREV_SHA="$(git rev-parse HEAD)"
           git commit -m "chore(routes): publish scheduled page(s) for ${TODAY_IST} (${SLUGS})"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "PREV_SHA=${PREV_SHA}" >> "$GITHUB_ENV"
+
+      - name: Notify IndexNow of published route page(s)
+        if: steps.publish.outputs.count != '0' && inputs.dry_run != true && env.PREV_SHA != ''
+        continue-on-error: true
+        shell: bash
+        run: |
+          sleep 45
+          php scripts/indexnow-deploy.php --from="$PREV_SHA" --to=HEAD
 
       - name: Check that every route page loads and renders
         if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
