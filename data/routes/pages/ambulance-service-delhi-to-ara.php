@@ -12,7 +12,8 @@ return [
     'place'     => 'bhojpur',
     'parents'   => ['ambulance-service-delhi-to-bihar'],
     'aliases'   => ['ambulance-service-delhi-to-arrah', 'ambulance-service-delhi-to-bhojpur'],
-    'status'    => 'draft',
+    'status'    => 'published',
+    'published_on' => '2026-12-28',  // set by tools/routes/publish-due.php
     'index'     => true,
     'updated'   => '2026-12-21',
 
