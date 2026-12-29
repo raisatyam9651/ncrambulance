@@ -31,7 +31,7 @@ foreach ($S['faqs'] ?? [] as $f) array_splice($faqs, -1, 0, [$f]);
 $faqHtml = p_faq($faqs, $schemaFaq);
 
 $districtNames = array_map(fn($d) => $d['name'], $S['districts']);
-$page_schema = [$schemaCrumbs, p_service_schema('Ambulance service', $st, $url, $districtNames, $page_desc), $schemaFaq];
+$page_schema = [$schemaCrumbs, p_service_schema('Ambulance service', $st, $url, $districtNames, $page_desc), schema_howto_booking($st, 'Ambulance Service', $url), $schemaFaq];
 $AREAS = loc_areas_for_state($S['slug']);
 
 include __DIR__ . '/../header.php';

@@ -1,5 +1,5 @@
 <?php
-// @generated fd37c6e4f48d5ec3dc9ba5e7b72c7e58 by tools/location-pages/materialize.php
+// @generated 454fb520e98aa8f0a3143e25f9118d72 by tools/location-pages/materialize.php
 require_once __DIR__ . '/../../../config.php';
 require_once __DIR__ . '/../../../inc/locations.php';
 $static_page = true;
@@ -44,9 +44,17 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/#service',
     'serviceType' => 'Ambulance service',
     'name' => 'Ambulance service in Cooch Behar, West Bengal',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => ['@type' => 'AdministrativeArea', 'name' => 'Cooch Behar, West Bengal, India'],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in Cooch Behar, West Bengal',
@@ -63,7 +71,17 @@ $page_schema = [
           '@type' => 'Offer',
           'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
         ],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Dead Body Ambulance (Mortuary Van / Shav Vahan)'],
+        ],
       ],
+    ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/',
     ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
@@ -83,7 +101,50 @@ $page_schema = [
         ],
       ],
     ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Ambulance service in Cooch Behar, West Bengal',
+      'target' => 'tel:' . PHONE_TEL,
+    ],
     'description' => '24/7 Ambulance Service in Cooch Behar, West Bengal. Call or WhatsApp ' . PHONE_DISPLAY . ' for emergency, ICU, ALS, BLS, cardiac & ventilator ambulances.',
+  ],
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'HowTo',
+    '@id' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/#howto',
+    'name' => 'How to book Ambulance Service in Cooch Behar',
+    'description' => 'Step-by-step guide to booking a 24/7 Ambulance Service in Cooch Behar via NCR Ambulance (' . PHONE_DISPLAY . ').',
+    'totalTime' => 'PT5M',
+    'step' => [
+      [
+        '@type' => 'HowToStep',
+        'position' => 1,
+        'name' => 'Call or WhatsApp',
+        'text' => 'Call ' . PHONE_DISPLAY . ' or send a WhatsApp message. The helpline is answered 24 hours a day.',
+        'url' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 2,
+        'name' => 'Share location & condition',
+        'text' => 'Tell us the pickup point in Cooch Behar, the patient\'s condition and the destination hospital.',
+        'url' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 3,
+        'name' => 'Ambulance confirmed',
+        'text' => 'We confirm the nearest suitable ambulance, the fare and the driver\'s contact number before dispatch.',
+        'url' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 4,
+        'name' => 'Safe transfer',
+        'text' => 'The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.',
+        'url' => 'https://ncrambulance.in/ambulance/west-bengal/cooch-behar/#book-steps',
+      ],
+    ],
   ],
   [
     '@context' => 'https://schema.org',
@@ -216,7 +277,7 @@ include __DIR__ . '/../../../header.php';
       <span class="lp-eyebrow">How it works</span>
       <h2 class="lp-h2">How to book an ambulance in Cooch Behar</h2>
     </div>
-    <div class="lp-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Cooch Behar, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
+    <div class="lp-steps" id="book-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Cooch Behar, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
 </section>
 
 <section class="lp-section">

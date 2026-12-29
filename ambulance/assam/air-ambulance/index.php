@@ -1,5 +1,5 @@
 <?php
-// @generated 42a93a6bd52dbe925651f80402583b5b by tools/location-pages/materialize.php
+// @generated 60f763ad1a67d04bea72d460452151ac by tools/location-pages/materialize.php
 require_once __DIR__ . '/../../../config.php';
 require_once __DIR__ . '/../../../inc/locations.php';
 $static_page = true;
@@ -43,6 +43,7 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/#service',
     'serviceType' => 'Air Ambulance',
     'name' => 'Air Ambulance in Assam',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => [
@@ -83,6 +84,13 @@ $page_schema = [
       ['@type' => 'Place', 'name' => 'Udalguri, Assam'],
       ['@type' => 'Place', 'name' => 'West Karbi Anglong, Assam'],
     ],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in Assam',
@@ -99,7 +107,17 @@ $page_schema = [
           '@type' => 'Offer',
           'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
         ],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Dead Body Ambulance (Mortuary Van / Shav Vahan)'],
+        ],
       ],
+    ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/',
     ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
@@ -119,7 +137,50 @@ $page_schema = [
         ],
       ],
     ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Air Ambulance in Assam',
+      'target' => 'tel:' . PHONE_TEL,
+    ],
     'description' => '24/7 Air Ambulance in Assam (all 35 districts). Call or WhatsApp ' . PHONE_DISPLAY . ' for fast dispatch, trained crew & fare confirmed on call.',
+  ],
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'HowTo',
+    '@id' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/#howto',
+    'name' => 'How to book Air Ambulance in Assam',
+    'description' => 'Step-by-step guide to booking a 24/7 Air Ambulance in Assam via NCR Ambulance (' . PHONE_DISPLAY . ').',
+    'totalTime' => 'PT5M',
+    'step' => [
+      [
+        '@type' => 'HowToStep',
+        'position' => 1,
+        'name' => 'Call or WhatsApp',
+        'text' => 'Call ' . PHONE_DISPLAY . ' or send a WhatsApp message. The helpline is answered 24 hours a day.',
+        'url' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 2,
+        'name' => 'Share location & condition',
+        'text' => 'Tell us the pickup point in Assam, the patient\'s condition and the destination hospital.',
+        'url' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 3,
+        'name' => 'Ambulance confirmed',
+        'text' => 'We confirm the nearest suitable ambulance, the fare and the driver\'s contact number before dispatch.',
+        'url' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 4,
+        'name' => 'Safe transfer',
+        'text' => 'The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.',
+        'url' => 'https://ncrambulance.in/ambulance/assam/air-ambulance/#book-steps',
+      ],
+    ],
   ],
   [
     '@context' => 'https://schema.org',

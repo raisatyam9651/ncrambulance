@@ -53,7 +53,7 @@ $faqs = [
 ];
 $faqHtml = p_faq($faqs, $schemaFaq);
 
-$page_schema = [$schemaCrumbs, p_service_schema('Ambulance service', "$name, {$S['name']}", $url, $localAreas, $page_desc), $schemaFaq];
+$page_schema = [$schemaCrumbs, p_service_schema('Ambulance service', "$name, {$S['name']}", $url, $localAreas, $page_desc), schema_howto_booking($name, 'Ambulance Service', $url), $schemaFaq];
 $AREAS = loc_areas_for_state($S['slug'], null, $D['slug']);
 
 include __DIR__ . '/../header.php';

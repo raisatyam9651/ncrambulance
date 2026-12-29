@@ -1,5 +1,5 @@
 <?php
-// @generated 589c6d0ef327e2ce39aa58377030b615 by tools/location-pages/materialize.php
+// @generated bdf53e34a9d3f0ccb6f2ef1a5e5e694e by tools/location-pages/materialize.php
 require_once __DIR__ . '/../../../config.php';
 require_once __DIR__ . '/../../../inc/locations.php';
 $static_page = true;
@@ -41,6 +41,7 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/jharkhand/khunti-to-delhi-ambulance/#service',
     'serviceType' => 'Khunti to Delhi Ambulance',
     'name' => 'Khunti to Delhi Ambulance in Khunti, Jharkhand to Delhi NCR',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/jharkhand/khunti-to-delhi-ambulance/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => [
@@ -56,6 +57,13 @@ $page_schema = [
       ['@type' => 'Place', 'name' => 'Fortis Hospital Delhi NCR, Delhi NCR'],
       ['@type' => 'Place', 'name' => 'Medanta – The Medicity, Delhi NCR'],
     ],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in Khunti, Jharkhand to Delhi NCR',
@@ -94,6 +102,12 @@ $page_schema = [
         ],
       ],
     ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/jharkhand/khunti-to-delhi-ambulance/',
+    ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
       'serviceUrl' => 'https://ncrambulance.in/ambulance/jharkhand/khunti-to-delhi-ambulance/',
@@ -111,6 +125,11 @@ $page_schema = [
           'closes' => '23:59',
         ],
       ],
+    ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Khunti to Delhi Ambulance in Khunti, Jharkhand to Delhi NCR',
+      'target' => 'tel:' . PHONE_TEL,
     ],
     'description' => '24/7 Khunti to Delhi Ambulance. Call or WhatsApp ' . PHONE_DISPLAY . ' for ICU, ventilator, oxygen & air ambulance to AIIMS, Safdarjung, RML, Medanta & Max.',
   ],
@@ -351,7 +370,7 @@ include __DIR__ . '/../../../header.php';
       <span class="lp-eyebrow">How it works</span>
       <h2 class="lp-h2">How to book Khunti to Delhi patient transport</h2>
     </div>
-    <div class="lp-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Khunti, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
+    <div class="lp-steps" id="book-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Khunti, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
 </section>
 
 <section class="lp-section alt">

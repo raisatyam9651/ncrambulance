@@ -88,14 +88,19 @@ function p_types_table() {
     return $h . '</tbody></table></div>';
 }
 
-function p_steps($place) {
-    $steps = [
+function p_steps($place, $isDeadBody = false) {
+    $steps = $isDeadBody ? [
+        ['Call or WhatsApp', 'Call ' . PHONE_DISPLAY . ' or send a WhatsApp message. Our Dead Body Ambulance helpline is answered 24 hours a day.'],
+        ['Share pickup & destination', 'Tell us the pickup point in ' . $place . ', whether a freezer box or AC mortuary van is needed, and the destination.'],
+        ['Vehicle & fare confirmed', 'We confirm the nearest available Dead Body Ambulance, the transparent fare and the driver\'s contact number before dispatch.'],
+        ['Respectful transport', 'The vehicle arrives with trained staff to transport the mortal remains safely and respectfully to the destination.'],
+    ] : [
         ['Call or WhatsApp', 'Call ' . PHONE_DISPLAY . ' or send a WhatsApp message. The helpline is answered 24 hours a day.'],
         ['Share location & condition', 'Tell us the pickup point in ' . $place . ', the patient\'s condition and the destination hospital.'],
         ['Ambulance confirmed', 'We confirm the nearest suitable ambulance, the fare and the driver\'s contact number before dispatch.'],
         ['Safe transfer', 'The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.'],
     ];
-    $h = '<div class="lp-steps">';
+    $h = '<div class="lp-steps" id="book-steps">';
     foreach ($steps as $s) $h .= '<div class="lp-step"><h3 class="lp-h3">' . e($s[0]) . '</h3><p>' . e($s[1]) . '</p></div>';
     return $h . '</div>';
 }
@@ -148,10 +153,19 @@ function p_service_schema($serviceName, $areaName, $url, array $localAreas = [],
         '@id'              => $fullUrl . '#service',
         'serviceType'      => $serviceName,
         'name'             => $serviceName . ' in ' . $areaName,
+        'category'         => (stripos($serviceName, 'Dead Body') !== false || stripos($serviceName, 'Shav') !== false) ? 'Dead Body Transport & Mortuary Van Service' : 'Emergency Medical Transportation',
         'url'              => $fullUrl,
         'provider'         => ['@id' => SITE_URL . '/#organization'],
         'areaServed'       => count($areaServed) === 1 ? $areaServed[0] : $areaServed,
+        'hoursAvailable'   => schema_hours_24x7(),
+        'termsOfService'   => SITE_URL . '/terms-and-conditions.php',
         'hasOfferCatalog'  => schema_offer_catalog($areaName, $offerItems),
+        'offers'           => [
+            '@type'         => 'Offer',
+            'priceCurrency' => 'INR',
+            'availability'  => 'https://schema.org/InStock',
+            'url'           => $fullUrl,
+        ],
         'availableChannel' => [
             '@type'             => 'ServiceChannel',
             'serviceUrl'        => $fullUrl,
@@ -164,6 +178,11 @@ function p_service_schema($serviceName, $areaName, $url, array $localAreas = [],
                 'availableLanguage' => ['English', 'Hindi'],
                 'hoursAvailable'    => schema_hours_24x7(),
             ],
+        ],
+        'potentialAction' => [
+            '@type'  => 'ReserveAction',
+            'name'   => 'Book ' . $serviceName . ' in ' . $areaName,
+            'target' => 'tel:' . PHONE_TEL,
         ],
     ];
     if ($desc !== '') $schema['description'] = $desc;

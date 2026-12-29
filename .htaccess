@@ -9,6 +9,10 @@ RewriteRule ^ - [G,L]
 RewriteRule ^ambulance-service(?:/index\.php|/)?$ /ambulance/ [R=301,L,NC]
 RewriteRule ^ambulance-service/(.+)/index\.php$ /ambulance/$1/ [R=301,L,NC]
 RewriteRule ^ambulance-service/(.+?)/?$ /ambulance/$1/ [R=301,L,NC]
+RewriteRule ^shav-vahan(?:/index\.php|/)?$ /dead-body-ambulance/ [R=301,L,NC]
+RewriteRule ^ambulance/(?:shav-vahan|dead-body-ambulance)/?$ /dead-body-ambulance/ [R=301,L,NC]
+RewriteRule ^ambulance/([^/]+)/(?:shav-vahan|dead-body-ambulance)/?$ /dead-body-ambulance/$1/ [R=301,L,NC]
+RewriteRule ^ambulance/([^/]+)/([^/]+)/(?:shav-vahan|dead-body-ambulance)/?$ /dead-body-ambulance/$1/$2/ [R=301,L,NC]
 
 # Dynamic XML sitemap & RSS feed (static pages + location pages + blog)
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
@@ -17,11 +21,14 @@ RewriteRule ^(?:blog/)?rss\.xml$ rss.php [L]
 # Delhi-to-destination route pages (data/routes/pages/{slug}.php): /ambulance-service-delhi-to-bihar/ etc.
 RewriteRule ^ambulance-service-[a-z0-9-]+-to-[a-z0-9-]+/?$ route.php [L,QSA,NC]
 
-# Unified /ambulance/ fallback: physical folders are served directly; previews (?preview=1) and
-# legacy corridor aliases fallback cleanly to ambulance.php / location.php.
+# Unified /ambulance/ and /dead-body-ambulance/ fallbacks: physical folders are served directly.
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ambulance(/.*)?$ ambulance.php [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^dead-body-ambulance(/.*)?$ dead-body-ambulance.php [L,QSA]
 
 # Keep internal helper folders private
 RewriteRule ^(data|inc|includes|logs|scripts|templates|blog/_inc|blog/_queue|dispatch/data)/ - [F,L]

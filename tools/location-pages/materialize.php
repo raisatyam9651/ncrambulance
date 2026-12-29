@@ -46,7 +46,7 @@ function tpl_code($name, $split) {
 /** Same variables location.php / ambulance.php hand to a template. */
 function run_tpl(array $p, $split) {
     $S = $p['S']; $D = $p['D']; $R = $p['R']; $svcSlug = $p['svc'];
-    $stateSlug = $S['slug'] ?? null; $SVC = loc_services(); $type = $p['type']; $preview = false; $static_page = true;
+    $stateSlug = $S['slug'] ?? null; $SVC = ($svcSlug === 'dead-body-ambulance' ? ['dead-body-ambulance' => loc_dead_body_service()] : []) + loc_services(); $type = $p['type']; $preview = false; $static_page = true;
     $page_canonical = $canonPath = $p['url'];
     $_SERVER['REQUEST_URI'] = $p['url'];
     if ($p['engine'] === 'loc') $page_robots = p_robots($p);
@@ -124,18 +124,23 @@ $pages = [];
 $add = function ($engine, $tpl, $type, $url, $S = null, $D = null, $svc = null, $R = null) use (&$pages) {
     $pages[$url] ??= compact('engine', 'tpl', 'type', 'url', 'S', 'D', 'svc', 'R');
 };
-if (!$only) $add('loc', 'loc-india', 'india', url_india());
+if (!$only) {
+    $add('loc', 'loc-india', 'india', url_india());
+    $add('loc', 'loc-dead-body-ambulance', 'dead-body-ambulance', url_dead_body_india());
+}
 foreach (loc_published_states() as $s) {
     if ($only && !in_array($s['slug'], $only, true)) continue;
     $hubUrl = '/ambulance/' . $s['slug'] . '/';
     if (in_array($s['slug'], ['bihar', 'jharkhand'], true)) $add('aiims', 'aiims-state', 'state', $hubUrl, $s);
     elseif (url_state($s) === $hubUrl) $add('loc', 'loc-state', 'state', $hubUrl, $s);
     foreach (loc_services() as $slug => $_) $add('loc', 'loc-state-service', 'state-service', url_state_service($s, $slug), $s, null, $slug);
+    $add('loc', 'loc-state-service', 'state-service', url_dead_body_state($s), $s, null, 'dead-body-ambulance');
     if (in_array($s['slug'], AIIMS_STATES, true)) foreach (aiims_routes_for_state($s['slug']) as $r) $add('aiims', 'aiims-route', 'route', $r['url'], $s, null, null, $r);
     if (loc_single_district($s)) continue;                       // district URLs redirect to the hub
     foreach ($s['districts'] as $d) {
         if (!isset($s['override'][$d['slug']])) $add('loc', 'loc-district', 'district', url_district($s, $d), $s, $d);   // overrides 301 to a hand-built page
         foreach (loc_services() as $slug => $_) $add('loc', 'loc-district-service', 'district-service', url_district_service($s, $d, $slug), $s, $d, $slug);
+        $add('loc', 'loc-district-service', 'district-service', url_dead_body_district($s, $d), $s, $d, 'dead-body-ambulance');
     }
 }
 

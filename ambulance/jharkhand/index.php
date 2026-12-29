@@ -1,5 +1,5 @@
 <?php
-// @generated 52f67b066604c5f52f57daf5411fd01b by tools/location-pages/materialize.php
+// @generated 100a176249f4aeab149b5cd8c7288588 by tools/location-pages/materialize.php
 require_once __DIR__ . '/../../config.php';
 require_once __DIR__ . '/../../inc/locations.php';
 $static_page = true;
@@ -35,6 +35,7 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/jharkhand/#service',
     'serviceType' => 'Jharkhand to Delhi Ambulance',
     'name' => 'Jharkhand to Delhi Ambulance in Jharkhand',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/jharkhand/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => [
@@ -64,6 +65,13 @@ $page_schema = [
       ['@type' => 'Place', 'name' => 'Simdega, Jharkhand'],
       ['@type' => 'Place', 'name' => 'West Singhbhum, Jharkhand'],
     ],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in Jharkhand',
@@ -80,7 +88,17 @@ $page_schema = [
           '@type' => 'Offer',
           'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
         ],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Dead Body Ambulance (Mortuary Van / Shav Vahan)'],
+        ],
       ],
+    ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/jharkhand/',
     ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
@@ -99,6 +117,11 @@ $page_schema = [
           'closes' => '23:59',
         ],
       ],
+    ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Jharkhand to Delhi Ambulance in Jharkhand',
+      'target' => 'tel:' . PHONE_TEL,
     ],
     'description' => '24/7 Jharkhand to Delhi Ambulance (all 24 districts). Call or WhatsApp ' . PHONE_DISPLAY . ' for ICU, ventilator & air ambulance to AIIMS, Safdarjung, RML & Medanta.',
   ],

@@ -51,6 +51,7 @@ $folderDate = fn($urlPath, $fallback) => max($sharedDate, is_file($root . $urlPa
 $relDate = fn($u, $st, $type, $ds = null) => max($folderDate($u, $locMod), (string)loc_release_date($st, $type, $ds));
 $svcs = loc_services();
 $add(url_india(), $folderDate(url_india(), $locMod), '0.9', '/assets/img/emergency-ambulance.webp');
+$add(url_dead_body_india(), $folderDate(url_dead_body_india(), $locMod), '0.9', '/assets/img/patient-transfer.webp');
 foreach (loc_published_states() as $s) {
     if (loc_is_indexable($s['slug'], 'state')) {
         $prio = $s['slug'] === 'uttar-pradesh' ? '0.9' : '0.8';
@@ -61,6 +62,10 @@ foreach (loc_published_states() as $s) {
             $u = url_state_service($s, $slug);
             $add($u, $relDate($u, $s['slug'], 'state-service'), '0.6', $sv['image'] ?? null);
         }
+    }
+    if (loc_is_indexable($s['slug'], 'state-service', null, 'dead-body-ambulance')) {
+        $u = url_dead_body_state($s);
+        $add($u, $relDate($u, $s['slug'], 'state-service'), '0.7', '/assets/img/patient-transfer.webp');
     }
     if (loc_single_district($s)) continue;   // district URLs redirect to the hub
     foreach ($s['districts'] as $d) {
@@ -73,6 +78,10 @@ foreach (loc_published_states() as $s) {
                 $u = url_district_service($s, $d, $slug);
                 $add($u, $relDate($u, $s['slug'], 'district-service', $d['slug']), '0.5', $sv['image'] ?? null);
             }
+        }
+        if (loc_is_indexable($s['slug'], 'district-service', $d['slug'], 'dead-body-ambulance')) {
+            $u = url_dead_body_district($s, $d);
+            $add($u, $relDate($u, $s['slug'], 'district-service', $d['slug']), '0.6', '/assets/img/patient-transfer.webp');
         }
     }
 }

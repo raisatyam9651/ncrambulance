@@ -1,5 +1,5 @@
 <?php
-// @generated 056db35bb0540da7485c2b42912fe8e2 by tools/location-pages/materialize.php
+// @generated 71253334137b406f6d3ec6d7eb1b1286 by tools/location-pages/materialize.php
 require_once __DIR__ . '/../config.php';
 require_once __DIR__ . '/../inc/locations.php';
 $static_page = true;
@@ -21,6 +21,7 @@ $page_schema = [
     'about' => ['@id' => 'https://ncrambulance.in/#organization'],
     'author' => ['@id' => 'https://ncrambulance.in/#organization'],
     'publisher' => ['@id' => 'https://ncrambulance.in/#organization'],
+    'speakable' => ['@type' => 'SpeakableSpecification', 'cssSelector' => ['h1', '.hp-lead', '.lp-lead', '.lp-faq']],
     'primaryImageOfPage' => ['@type' => 'ImageObject', 'url' => 'https://ncrambulance.in/assets/img/emergency-ambulance.webp'],
     'mainEntity' => [
       '@type' => 'ItemList',
@@ -306,6 +307,7 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/#service',
     'serviceType' => 'Ambulance Service',
     'name' => 'Ambulance Service in India & Delhi NCR',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => [
@@ -347,6 +349,13 @@ $page_schema = [
       ['@type' => 'Place', 'name' => 'Lakshadweep, India & Delhi NCR'],
       ['@type' => 'Place', 'name' => 'Puducherry, India & Delhi NCR'],
     ],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in India & Delhi NCR',
@@ -363,7 +372,17 @@ $page_schema = [
           '@type' => 'Offer',
           'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
         ],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Dead Body Ambulance (Mortuary Van / Shav Vahan)'],
+        ],
       ],
+    ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/',
     ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
@@ -382,6 +401,11 @@ $page_schema = [
           'closes' => '23:59',
         ],
       ],
+    ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Ambulance Service in India & Delhi NCR',
+      'target' => 'tel:' . PHONE_TEL,
     ],
     'description' => 'Ambulance service in all 36 states & UTs and 793 districts of India. Pick your state for local pages, or call ' . PHONE_DISPLAY . ' 24/7.',
   ],
@@ -408,8 +432,8 @@ include __DIR__ . '/../header.php';
 
 <section class="lp-section alt">
   <div class="lp-wrap">
-    <div class="lp-head"><span class="lp-eyebrow">Delhi NCR</span><h2 class="lp-h2">Ambulance service in Delhi NCR</h2></div>
-    <ul class="lp-links"><li><a href="/ambulance/delhi/">Ambulance Service in Delhi</a></li><li><a href="/ambulance/delhi/dwarka/">Ambulance Service in Dwarka, Delhi</a></li><li><a href="/ambulance/noida/">Ambulance Service in Noida</a></li><li><a href="/ambulance/greater-noida/">Ambulance Service in Greater Noida</a></li><li><a href="/ambulance/ghaziabad/">Ambulance Service in Ghaziabad</a></li><li><a href="/ambulance/gurgaon/">Ambulance Service in Gurgaon</a></li><li><a href="/ambulance/faridabad/">Ambulance Service in Faridabad</a></li></ul>
+    <div class="lp-head"><span class="lp-eyebrow">Delhi NCR &amp; Special Services</span><h2 class="lp-h2">Ambulance service in Delhi NCR &amp; Dead Body Ambulance</h2></div>
+    <ul class="lp-links"><li><a href="/ambulance/delhi/">Ambulance Service in Delhi</a></li><li><a href="/ambulance/delhi/dwarka/">Ambulance Service in Dwarka, Delhi</a></li><li><a href="/ambulance/noida/">Ambulance Service in Noida</a></li><li><a href="/ambulance/greater-noida/">Ambulance Service in Greater Noida</a></li><li><a href="/ambulance/ghaziabad/">Ambulance Service in Ghaziabad</a></li><li><a href="/ambulance/gurgaon/">Ambulance Service in Gurgaon</a></li><li><a href="/ambulance/faridabad/">Ambulance Service in Faridabad</a></li><li><a href="/dead-body-ambulance/">Dead Body Ambulance Service in India</a></li></ul>
   </div>
 </section>
 

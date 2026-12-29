@@ -6,14 +6,19 @@ $an     = loc_an($svName);
 $st     = $S['name'];
 $count  = count($S['districts']);
 $wa     = "Hi, I need $an $svName in $st";
-$url    = url_state_service($S, $svcSlug);
+$isDeadBody = $svcSlug === 'dead-body-ambulance';
+$url        = $isDeadBody ? url_dead_body_state($S) : url_state_service($S, $svcSlug);
 
 $page_title    = "$svName in $st - " . PHONE_NUMBER;
-$page_desc     = "24/7 $svName in $st (all $count districts). Call or WhatsApp " . PHONE_DISPLAY . " for fast dispatch, trained crew & fare confirmed on call.";
+$page_desc     = $isDeadBody
+    ? "24/7 Dead Body Ambulance & Mortuary Van (Shav Vahan) in $st (all $count districts). Call or WhatsApp " . PHONE_DISPLAY . " for AC mortuary van, freezer box & inter-state transport."
+    : "24/7 $svName in $st (all $count districts). Call or WhatsApp " . PHONE_DISPLAY . " for fast dispatch, trained crew & fare confirmed on call.";
 $page_tagline  = "$svName · $st";
 $page_og_image = $sv['image'];
 
-$crumbs = p_crumbs([['Home', '/'], ['Locations', url_india()], [$st, url_state($S)], ["$svName in $st", $url]], $schemaCrumbs);
+$crumbs = $isDeadBody
+    ? p_crumbs([['Home', '/'], ['Dead Body Ambulance', url_dead_body_india()], [$st, $url]], $schemaCrumbs)
+    : p_crumbs([['Home', '/'], ['Locations', url_india()], [$st, url_state($S)], ["$svName in $st", $url]], $schemaCrumbs);
 
 $others = [];
 foreach ($SVC as $slug => $s) if ($slug !== $svcSlug) $others[] = [url_state_service($S, $slug), $slug, $s['name'] . ' in ' . $st];
@@ -28,13 +33,18 @@ $faqs[] = ["In which districts of $st is the $svName available?", "We arrange th
 $faqHtml = p_faq($faqs, $schemaFaq);
 
 $districtNames = array_map(fn($d) => $d['name'], $S['districts']);
-$page_schema = [$schemaCrumbs, p_service_schema($svName, $st, $url, $districtNames, $page_desc), $schemaFaq];
+$page_schema = [
+    $schemaCrumbs,
+    p_service_schema($isDeadBody ? 'Dead Body Ambulance (Mortuary Van / Shav Vahan)' : $svName, $st, $url, $districtNames, $page_desc),
+    schema_howto_booking($st, $svName, $url, $isDeadBody),
+    $schemaFaq,
+];
 $AREAS = loc_areas_for_state($S['slug'], $svcSlug);
 
 include __DIR__ . '/../header.php';
 ?>
 <main>
-<?= p_hero($crumbs, "$svName · $st", "$svName in $st", "Book $an $svName anywhere in $st through one 24/7 helpline.", loc_fill($sv['intro'], $st), $wa, $sv['image'], "$svName in $st — " . $sv['alt'], ["All $count districts", '24/7 booking', 'Fare confirmed on call']) ?>
+<?= p_hero($crumbs, "$svName · $st", "$svName in $st", $isDeadBody ? "Book a respectful Dead Body Ambulance (mortuary van / Shav Vahan) anywhere in $st through our 24/7 helpline." : "Book $an $svName anywhere in $st through one 24/7 helpline.", loc_fill($sv['intro'], $st), $wa, $sv['image'], "$svName in $st — " . $sv['alt'], $isDeadBody ? ["All $count districts", '24/7 booking', 'AC & freezer box'] : ["All $count districts", '24/7 booking', 'Fare confirmed on call']) ?>
 
 <section class="lp-section alt">
   <div class="lp-wrap lp-split">

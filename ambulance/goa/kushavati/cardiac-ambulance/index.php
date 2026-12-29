@@ -1,5 +1,5 @@
 <?php
-// @generated ce68eb7c10a9726819be8a17cf32271c by tools/location-pages/materialize.php
+// @generated cd1a26cf6fd446bcba0bf3b7a934e368 by tools/location-pages/materialize.php
 require_once __DIR__ . '/../../../../config.php';
 require_once __DIR__ . '/../../../../inc/locations.php';
 $static_page = true;
@@ -49,9 +49,17 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/#service',
     'serviceType' => 'Cardiac Ambulance',
     'name' => 'Cardiac Ambulance in Kushavati, Goa',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => ['@type' => 'AdministrativeArea', 'name' => 'Kushavati, Goa, India'],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in Kushavati, Goa',
@@ -68,7 +76,17 @@ $page_schema = [
           '@type' => 'Offer',
           'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
         ],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Dead Body Ambulance (Mortuary Van / Shav Vahan)'],
+        ],
       ],
+    ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/',
     ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
@@ -88,7 +106,50 @@ $page_schema = [
         ],
       ],
     ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Cardiac Ambulance in Kushavati, Goa',
+      'target' => 'tel:' . PHONE_TEL,
+    ],
     'description' => '24/7 Cardiac Ambulance in Kushavati, Goa. Call or WhatsApp ' . PHONE_DISPLAY . ' for fast dispatch, trained crew & fare confirmed on call.',
+  ],
+  [
+    '@context' => 'https://schema.org',
+    '@type' => 'HowTo',
+    '@id' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/#howto',
+    'name' => 'How to book Cardiac Ambulance in Kushavati',
+    'description' => 'Step-by-step guide to booking a 24/7 Cardiac Ambulance in Kushavati via NCR Ambulance (' . PHONE_DISPLAY . ').',
+    'totalTime' => 'PT5M',
+    'step' => [
+      [
+        '@type' => 'HowToStep',
+        'position' => 1,
+        'name' => 'Call or WhatsApp',
+        'text' => 'Call ' . PHONE_DISPLAY . ' or send a WhatsApp message. The helpline is answered 24 hours a day.',
+        'url' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 2,
+        'name' => 'Share location & condition',
+        'text' => 'Tell us the pickup point in Kushavati, the patient\'s condition and the destination hospital.',
+        'url' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 3,
+        'name' => 'Ambulance confirmed',
+        'text' => 'We confirm the nearest suitable ambulance, the fare and the driver\'s contact number before dispatch.',
+        'url' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/#book-steps',
+      ],
+      [
+        '@type' => 'HowToStep',
+        'position' => 4,
+        'name' => 'Safe transfer',
+        'text' => 'The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.',
+        'url' => 'https://ncrambulance.in/ambulance/goa/kushavati/cardiac-ambulance/#book-steps',
+      ],
+    ],
   ],
   [
     '@context' => 'https://schema.org',
@@ -205,7 +266,7 @@ include __DIR__ . '/../../../../header.php';
       <span class="lp-eyebrow">How it works</span>
       <h2 class="lp-h2">How to book a Cardiac Ambulance in Kushavati</h2>
     </div>
-    <div class="lp-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Kushavati, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
+    <div class="lp-steps" id="book-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Kushavati, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
 </section>
 
 <section class="lp-section alt">

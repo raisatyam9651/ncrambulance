@@ -50,8 +50,8 @@ include __DIR__ . '/../header.php';
 
 <section class="lp-section alt">
   <div class="lp-wrap">
-    <div class="lp-head"><span class="lp-eyebrow">Delhi NCR</span><h2 class="lp-h2">Ambulance service in Delhi NCR</h2></div>
-    <ul class="lp-links"><?php foreach ($ncr as [$h, $t]): ?><li><a href="<?= e($h) ?>">Ambulance Service in <?= e($t) ?></a></li><?php endforeach; ?></ul>
+    <div class="lp-head"><span class="lp-eyebrow">Delhi NCR &amp; Special Services</span><h2 class="lp-h2">Ambulance service in Delhi NCR &amp; Dead Body Ambulance</h2></div>
+    <ul class="lp-links"><?php foreach ($ncr as [$h, $t]): ?><li><a href="<?= e($h) ?>">Ambulance Service in <?= e($t) ?></a></li><?php endforeach; ?><li><a href="/dead-body-ambulance/">Dead Body Ambulance Service in India</a></li></ul>
   </div>
 </section>
 

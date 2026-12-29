@@ -11,6 +11,7 @@ $page_keywords = 'Ambulance Service in India, Private Ambulance Service in India
 $_byRegion = loc_published_by_region();
 $page_schema = array_values(array_filter([
     p_service_schema('Private Ambulance Service', 'India', '/', array_map(fn($s) => $s['name'], array_merge(...array_values($_byRegion))), $page_desc),
+    schema_howto_booking('India', 'Private Ambulance Service', '/'),
     schema_faq_items(schema_extract_faqs_from_file(__FILE__)),
 ]));
 include __DIR__ . '/header.php';
@@ -68,7 +69,7 @@ include __DIR__ . '/header.php';
 
       <div class="hp-pos-rel">
         <div class="hp-hero-photo">
-          <img id="hero-ambulance" src="/assets/img/hero_ambulance.webp" alt="Private ambulance service in India">
+          <img id="hero-ambulance" src="/assets/img/hero_ambulance.webp" alt="Private ambulance service in India" fetchpriority="high">
         </div>
         <span class="hp-hero-status">
           <span class="hp-hero-status-dot"></span>Dispatch desk online

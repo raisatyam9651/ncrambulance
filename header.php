@@ -29,7 +29,9 @@ if (empty($page_keywords)) {
     } elseif (preg_match('/^(.+?)\s+in\s+(.+)$/i', $_core, $_km)) {
         $_svc = trim($_km[1]);
         $_place = trim(str_replace(',', '', $_km[2]));
-        if (stripos($_svc, 'Ambulance Service') !== false) {
+        if (stripos($_svc, 'Dead Body') !== false || stripos($_svc, 'Shav Vahan') !== false) {
+            $page_keywords = "$_kwCore, Dead Body Ambulance $_place, Mortuary Van $_place, Shav Vahan $_place, Freezer Box Ambulance $_place, Dead Body Ambulance Number " . PHONE_NUMBER;
+        } elseif (stripos($_svc, 'Ambulance Service') !== false) {
             $page_keywords = "$_kwCore, $_place Ambulance Number " . PHONE_NUMBER . ", 24/7 Emergency Ambulance $_place, ICU Ambulance $_place, Ventilator Ambulance $_place, Cardiac Ambulance $_place";
         } else {
             $page_keywords = "$_kwCore, $_svc $_place Number " . PHONE_NUMBER . ", 24/7 Emergency Ambulance $_place, Ambulance Service $_place";
@@ -43,28 +45,45 @@ if (!isset($page_schema)) {
 }
 if (strpos((string)$page_robots, 'noindex') === false) {
     $hasOrg = false; $hasSite = false; $hasPage = false;
+    $crumbId = null; $serviceId = null;
+    foreach ($page_schema as $_scCheck) {
+        $_tCheck = (array)($_scCheck['@type'] ?? []);
+        if (in_array('BreadcrumbList', $_tCheck, true) && !empty($_scCheck['@id'])) $crumbId = $_scCheck['@id'];
+        if (in_array('Service', $_tCheck, true) && !empty($_scCheck['@id'])) $serviceId = $_scCheck['@id'];
+    }
     foreach ($page_schema as &$_sc) {
         $_types = (array)($_sc['@type'] ?? []);
         if (array_intersect($_types, ['MedicalBusiness', 'EmergencyService', 'Organization'])) $hasOrg = true;
         if (in_array('WebSite', $_types, true)) $hasSite = true;
         if (array_intersect($_types, ['WebPage', 'CollectionPage', 'ContactPage', 'MedicalWebPage'])) {
             $hasPage = true;
-            if (empty($_sc['author']))    $_sc['author']    = ['@id' => SITE_URL . '/#organization'];
-            if (empty($_sc['publisher'])) $_sc['publisher'] = ['@id' => SITE_URL . '/#organization'];
+            if (empty($_sc['author']))     $_sc['author']     = ['@id' => SITE_URL . '/#organization'];
+            if (empty($_sc['publisher']))  $_sc['publisher']  = ['@id' => SITE_URL . '/#organization'];
+            if (empty($_sc['breadcrumb']) && $crumbId) $_sc['breadcrumb'] = ['@id' => $crumbId];
+            if (empty($_sc['mainEntity']) && $serviceId) $_sc['mainEntity'] = ['@id' => $serviceId];
         }
     }
     unset($_sc);
     $baseSchemas = [];
     if (!$hasOrg)  $baseSchemas[] = schema_organization();
     if (!$hasSite) $baseSchemas[] = schema_website();
-    if (!$hasPage) $baseSchemas[] = schema_webpage($page_canonical, $page_title, $page_desc, 'WebPage', $page_og_image);
+    if (!$hasPage) {
+        $_wpExtra = [];
+        if ($crumbId) $_wpExtra['breadcrumb'] = ['@id' => $crumbId];
+        if ($serviceId) $_wpExtra['mainEntity'] = ['@id' => $serviceId];
+        $baseSchemas[] = schema_webpage($page_canonical, $page_title, $page_desc, 'WebPage', $page_og_image, $_wpExtra);
+    }
     $page_schema = array_merge($baseSchemas, $page_schema);
 }
 ?><!DOCTYPE html>
 <html lang="en-IN">
 <head>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1944461281103212"
-     crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T584C9LC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1944461281103212"
      crossorigin="anonymous"></script>
 <meta charset="utf-8">
@@ -79,12 +98,16 @@ if (strpos((string)$page_robots, 'noindex') === false) {
 <?php if (!empty($page_robots)): ?><meta name="robots" content="<?= e($page_robots) ?>">
 <?php endif; ?>
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
 <meta property="og:site_name" content="<?= e(BRAND) ?>">
 <meta property="og:title" content="<?= e($page_og_title ?? $page_title) ?>">
 <meta property="og:description" content="<?= e($page_og_desc ?? $page_desc) ?>">
 <meta property="og:url" content="<?= e(SITE_URL . $page_canonical) ?>">
 <meta property="og:image" content="<?= e(SITE_URL . $page_og_image) ?>">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<?= e($page_og_title ?? $page_title) ?>">
+<meta name="twitter:description" content="<?= e($page_og_desc ?? $page_desc) ?>">
+<meta name="twitter:image" content="<?= e(SITE_URL . $page_og_image) ?>">
 <meta name="theme-color" content="#1a1147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">

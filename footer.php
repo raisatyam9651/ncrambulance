@@ -34,7 +34,12 @@ unset($_ftrStates['/ambulance/dadra-and-nagar-haveli-and-daman-and-diu/']);   //
 asort($_ftrStates);
 $_ftrTypes = [];
 foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulance', 'cardiac-ambulance',
-          'ventilator-ambulance', 'neonatal', 'patient-transfer-ambulance', 'air-ambulance'] as $_t) {
+          'ventilator-ambulance', 'neonatal', 'patient-transfer-ambulance', 'air-ambulance', 'dead-body-ambulance'] as $_t) {
+    if ($_t === 'dead-body-ambulance') {
+        $_href = $_ftrState ? ($_ftrDist ? url_dead_body_district($_ftrState, $_ftrDist) : url_dead_body_state($_ftrState)) : url_dead_body_india();
+        $_ftrTypes[] = ['Dead Body Ambulance', $_href, $_ftrState && ($_ftrCtx['svc'] ?? null) === 'dead-body-ambulance'];
+        continue;
+    }
     if (!isset($_ftrSvc[$_t])) { $_ftrTypes[] = ['Neonatal Ambulance', '/#types', false]; continue; }
     $_href = '/#services';
     if ($_ftrState) $_href = $_ftrDist ? url_district_service($_ftrState, $_ftrDist, $_t) : url_state_service($_ftrState, $_t);

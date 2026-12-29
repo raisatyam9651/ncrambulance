@@ -1,5 +1,5 @@
 <?php
-// @generated 809fc34be0681979484259f3cc641b18 by tools/location-pages/materialize.php
+// @generated e1644f99c14106003974185fde857dfb by tools/location-pages/materialize.php
 require_once __DIR__ . '/../../../config.php';
 require_once __DIR__ . '/../../../inc/locations.php';
 $static_page = true;
@@ -41,6 +41,7 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/bihar/gopalganj-to-delhi-ambulance/#service',
     'serviceType' => 'Gopalganj to Delhi Ambulance',
     'name' => 'Gopalganj to Delhi Ambulance in Gopalganj, Bihar to Delhi NCR',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/bihar/gopalganj-to-delhi-ambulance/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => [
@@ -56,6 +57,13 @@ $page_schema = [
       ['@type' => 'Place', 'name' => 'Fortis Hospital Delhi NCR, Delhi NCR'],
       ['@type' => 'Place', 'name' => 'Medanta – The Medicity, Delhi NCR'],
     ],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in Gopalganj, Bihar to Delhi NCR',
@@ -94,6 +102,12 @@ $page_schema = [
         ],
       ],
     ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/bihar/gopalganj-to-delhi-ambulance/',
+    ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
       'serviceUrl' => 'https://ncrambulance.in/ambulance/bihar/gopalganj-to-delhi-ambulance/',
@@ -111,6 +125,11 @@ $page_schema = [
           'closes' => '23:59',
         ],
       ],
+    ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Gopalganj to Delhi Ambulance in Gopalganj, Bihar to Delhi NCR',
+      'target' => 'tel:' . PHONE_TEL,
     ],
     'description' => '24/7 Gopalganj to Delhi Ambulance. Call or WhatsApp ' . PHONE_DISPLAY . ' for ICU, ventilator, oxygen & air ambulance to AIIMS, Safdarjung, RML, Medanta & Max.',
   ],
@@ -351,7 +370,7 @@ include __DIR__ . '/../../../header.php';
       <span class="lp-eyebrow">How it works</span>
       <h2 class="lp-h2">How to book Gopalganj to Delhi patient transport</h2>
     </div>
-    <div class="lp-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Gopalganj, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
+    <div class="lp-steps" id="book-steps"><div class="lp-step"><h3 class="lp-h3">Call or WhatsApp</h3><p>Call <?= PHONE_DISPLAY ?> or send a WhatsApp message. The helpline is answered 24 hours a day.</p></div><div class="lp-step"><h3 class="lp-h3">Share location &amp; condition</h3><p>Tell us the pickup point in Gopalganj, the patient&#039;s condition and the destination hospital.</p></div><div class="lp-step"><h3 class="lp-h3">Ambulance confirmed</h3><p>We confirm the nearest suitable ambulance, the fare and the driver&#039;s contact number before dispatch.</p></div><div class="lp-step"><h3 class="lp-h3">Safe transfer</h3><p>The crew takes the patient to the hospital. Our desk stays reachable until the trip is complete.</p></div></div>  </div>
 </section>
 
 <section class="lp-section alt">

@@ -194,6 +194,12 @@ function loc_services() {
     return $svc;
 }
 
+function loc_dead_body_service() {
+    static $db = null;
+    if ($db === null) $db = require __DIR__ . '/../data/dead-body-ambulance.php';
+    return $db;
+}
+
 /** "Sant Kabir Nagar (Khalilabad)" — used in H1/titles so both names rank. */
 function loc_label($d) {
     return $d['hq'] && stripos($d['name'], $d['hq']) === false ? $d['name'] . ' (' . $d['hq'] . ')' : $d['name'];
@@ -210,10 +216,20 @@ function url_district($s, $d) {
     if (loc_single_district($s)) return url_state($s);
     return $s['override'][$d['slug']] ?? '/ambulance/' . $s['slug'] . '/' . $d['slug'] . '/';
 }
-function url_state_service($s, $svcSlug) { return '/ambulance/' . $s['slug'] . '/' . $svcSlug . '/'; }
+function url_state_service($s, $svcSlug) {
+    if ($svcSlug === 'dead-body-ambulance') return url_dead_body_state($s);
+    return '/ambulance/' . $s['slug'] . '/' . $svcSlug . '/';
+}
 function url_district_service($s, $d, $svcSlug) {
+    if ($svcSlug === 'dead-body-ambulance') return url_dead_body_district($s, $d);
     if (loc_single_district($s)) return url_state_service($s, $svcSlug);
     return '/ambulance/' . $s['slug'] . '/' . $d['slug'] . '/' . $svcSlug . '/';
+}
+function url_dead_body_india() { return '/dead-body-ambulance/'; }
+function url_dead_body_state($s) { return '/dead-body-ambulance/' . $s['slug'] . '/'; }
+function url_dead_body_district($s, $d) {
+    if (loc_single_district($s)) return url_dead_body_state($s);
+    return '/dead-body-ambulance/' . $s['slug'] . '/' . $d['slug'] . '/';
 }
 /** Free government ambulance number of a state (data/states 'govt_number'; 108 in most states, 102 in Delhi). */
 function loc_govt_number($s) { return $s['govt_number'] ?? '108'; }

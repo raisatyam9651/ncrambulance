@@ -1,5 +1,5 @@
 <?php
-// @generated 1c35bdc4117ed5b98097d5596e032b65 by tools/location-pages/materialize.php
+// @generated ea1820aa0d001988e060e4632811cac8 by tools/location-pages/materialize.php
 require_once __DIR__ . '/../../config.php';
 require_once __DIR__ . '/../../inc/locations.php';
 $static_page = true;
@@ -35,6 +35,7 @@ $page_schema = [
     '@id' => 'https://ncrambulance.in/ambulance/bihar/#service',
     'serviceType' => 'Bihar to Delhi Ambulance',
     'name' => 'Bihar to Delhi Ambulance in Bihar',
+    'category' => 'Emergency Medical Transportation',
     'url' => 'https://ncrambulance.in/ambulance/bihar/',
     'provider' => ['@id' => 'https://ncrambulance.in/#organization'],
     'areaServed' => [
@@ -78,6 +79,13 @@ $page_schema = [
       ['@type' => 'Place', 'name' => 'Supaul, Bihar'],
       ['@type' => 'Place', 'name' => 'Vaishali, Bihar'],
     ],
+    'hoursAvailable' => [
+      '@type' => 'OpeningHoursSpecification',
+      'dayOfWeek' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens' => '00:00',
+      'closes' => '23:59',
+    ],
+    'termsOfService' => 'https://ncrambulance.in/terms-and-conditions.php',
     'hasOfferCatalog' => [
       '@type' => 'OfferCatalog',
       'name' => 'Ambulance Services in Bihar',
@@ -94,7 +102,17 @@ $page_schema = [
           '@type' => 'Offer',
           'itemOffered' => ['@type' => 'Service', 'name' => 'Patient Transfer Ambulance'],
         ],
+        [
+          '@type' => 'Offer',
+          'itemOffered' => ['@type' => 'Service', 'name' => 'Dead Body Ambulance (Mortuary Van / Shav Vahan)'],
+        ],
       ],
+    ],
+    'offers' => [
+      '@type' => 'Offer',
+      'priceCurrency' => 'INR',
+      'availability' => 'https://schema.org/InStock',
+      'url' => 'https://ncrambulance.in/ambulance/bihar/',
     ],
     'availableChannel' => [
       '@type' => 'ServiceChannel',
@@ -113,6 +131,11 @@ $page_schema = [
           'closes' => '23:59',
         ],
       ],
+    ],
+    'potentialAction' => [
+      '@type' => 'ReserveAction',
+      'name' => 'Book Bihar to Delhi Ambulance in Bihar',
+      'target' => 'tel:' . PHONE_TEL,
     ],
     'description' => '24/7 Bihar to Delhi Ambulance (all 38 districts). Call or WhatsApp ' . PHONE_DISPLAY . ' for ICU, ventilator & air ambulance to AIIMS, Safdarjung, RML & Medanta.',
   ],
