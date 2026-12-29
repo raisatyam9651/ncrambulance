@@ -152,6 +152,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
       <a href="/" class="nav-link">Home</a>
       <a href="/#about" class="nav-link">About Us</a>
       <a href="/ambulance/" class="nav-link">Locations</a>
+      <a href="/dead-body-ambulance/" class="nav-link">Dead Body Ambulance</a>
       <a href="/blog/" class="nav-link">Blog</a>
       <a href="/work-with-us" class="nav-link">Partner</a>
       <a href="/contact" class="nav-link">Contact</a>
@@ -183,6 +184,7 @@ if (strpos((string)$page_robots, 'noindex') === false) {
       <a href="/" class="hdr-mob-link">Home</a>
       <a href="/#about" class="hdr-mob-link">About Us</a>
       <a href="/ambulance/" class="hdr-mob-link">Locations</a>
+      <a href="/dead-body-ambulance/" class="hdr-mob-link">Dead Body Ambulance</a>
       <a href="/blog/" class="hdr-mob-link">Blog</a>
       <a href="/work-with-us" class="hdr-mob-link">Work With Us</a>
       <a href="/contact" class="hdr-mob-link">Contact</a>

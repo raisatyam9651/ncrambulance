@@ -86,7 +86,7 @@ foreach (['emergency-ambulance', 'icu-ambulance', 'als-ambulance', 'bls-ambulanc
     <nav class="ftr-areas" aria-labelledby="ftr-areas-title">
       <h2 id="ftr-areas-title" class="ftr-col-title">Service Areas</h2>
       <ul class="ftr-areas-list"><?= $_ftrLinks($_ftrStates) ?></ul>
-      <p class="ftr-more"><a href="/ambulance/">All locations in India</a> <a href="/html-sitemap">All districts and routes</a></p>
+      <p class="ftr-more"><a href="/ambulance/">All locations in India</a> <a href="/dead-body-ambulance/">Dead Body Ambulance in India</a> <a href="/html-sitemap">All districts and routes</a></p>
     </nav>
 
     <div class="ftr-bottom">
