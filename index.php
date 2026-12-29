@@ -441,28 +441,40 @@ include __DIR__ . '/header.php';
   <section id="areas" class="hp-sec">
     <div class="hp-wrap">
       <div data-reveal class="hp-head-58">
-        <span class="hp-eyebrow">Areas We Serve</span>
-        <h2 class="hp-h2">Ambulance Service Across Delhi NCR</h2>
-        <p class="hp-sec-desc">Delhi, Gurgaon, Noida, Ghaziabad, Faridabad and Greater Noida — one number for the whole region.</p>
+        <span class="hp-eyebrow">Pan-India Coverage</span>
+        <h2 class="hp-h2">Ambulance Service Across All India</h2>
+        <p class="hp-sec-desc">All 36 states &amp; union territories — from Delhi NCR to Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, Patna and Guwahati, one helpline for the whole country.</p>
       </div>
 
       <div data-reveal class="hp-map">
         <div class="hp-map-grid"></div>
         <div class="hp-map-glow"></div>
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" class="hp-map-svg">
-          <line x1="48" y1="42" x2="26" y2="70" stroke="#DDD6FE" stroke-width="0.5" stroke-dasharray="2 2"></line>
-          <line x1="48" y1="42" x2="70" y2="62" stroke="#DDD6FE" stroke-width="0.5" stroke-dasharray="2 2"></line>
-          <line x1="48" y1="42" x2="72" y2="24" stroke="#DDD6FE" stroke-width="0.5" stroke-dasharray="2 2"></line>
-          <line x1="48" y1="42" x2="50" y2="82" stroke="#DDD6FE" stroke-width="0.5" stroke-dasharray="2 2"></line>
-          <line x1="70" y1="62" x2="84" y2="76" stroke="#DDD6FE" stroke-width="0.5" stroke-dasharray="2 2"></line>
+          <line x1="44" y1="34" x2="36" y2="18" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="44" y1="34" x2="30" y2="38" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="44" y1="34" x2="56" y2="32" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="56" y1="32" x2="68" y2="36" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="68" y1="36" x2="78" y2="48" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="68" y1="36" x2="86" y2="28" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="44" y1="34" x2="46" y2="52" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="46" y1="52" x2="24" y2="60" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="46" y1="52" x2="50" y2="68" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="50" y1="68" x2="40" y2="82" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
+          <line x1="50" y1="68" x2="64" y2="82" stroke="#DDD6FE" stroke-width="0.45" stroke-dasharray="2 2"></line>
         </svg>
-        <span class="hp-pin-hub"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>Delhi</span>
-        <span class="hp-pin is-ggn">Gurgaon</span>
-        <span class="hp-pin is-noida">Noida</span>
-        <span class="hp-pin is-gzb">Ghaziabad</span>
-        <span class="hp-pin is-fbd">Faridabad</span>
-        <span class="hp-pin is-gn">Greater Noida</span>
-        <span class="hp-map-note">Stylised coverage map — not to scale</span>
+        <a href="/ambulance/" class="hp-pin-hub hp-pin-hub--india"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>All India · Delhi HQ</a>
+        <a href="/ambulance/chandigarh/" class="hp-pin is-in-chd">Chandigarh</a>
+        <a href="/ambulance/rajasthan/" class="hp-pin is-in-raj">Jaipur</a>
+        <a href="/ambulance/uttar-pradesh/" class="hp-pin is-in-up">Lucknow</a>
+        <a href="/ambulance/bihar/" class="hp-pin is-in-br">Patna</a>
+        <a href="/ambulance/west-bengal/" class="hp-pin is-in-wb">Kolkata</a>
+        <a href="/ambulance/assam/" class="hp-pin is-in-as">Guwahati</a>
+        <a href="/ambulance/madhya-pradesh/" class="hp-pin is-in-mp">Bhopal</a>
+        <a href="/ambulance/maharashtra/" class="hp-pin is-in-mh">Mumbai</a>
+        <a href="/ambulance/telangana/" class="hp-pin is-in-ts">Hyderabad</a>
+        <a href="/ambulance/karnataka/" class="hp-pin is-in-ka">Bengaluru</a>
+        <a href="/ambulance/tamil-nadu/" class="hp-pin is-in-tn">Chennai</a>
+        <span class="hp-map-note">Stylised All-India coverage map — 36 states &amp; UTs, 790+ districts (not to scale)</span>
       </div>
 
       <div data-reveal class="hp-cities-grid">
